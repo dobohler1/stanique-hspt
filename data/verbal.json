@@ -1,0 +1,6941 @@
+{
+ "words": [
+  {
+   "w": "abundant",
+   "pos": "adj",
+   "cluster": "large",
+   "opp": "small",
+   "syn": [
+    "plentiful",
+    "ample"
+   ],
+   "ant": [
+    "scarce"
+   ],
+   "phrase": "an abundant harvest",
+   "level": 1
+  },
+  {
+   "w": "immense",
+   "pos": "adj",
+   "cluster": "large",
+   "opp": "small",
+   "syn": [
+    "huge",
+    "enormous"
+   ],
+   "ant": [
+    "tiny"
+   ],
+   "phrase": "an immense desert",
+   "level": 1
+  },
+  {
+   "w": "colossal",
+   "pos": "adj",
+   "cluster": "large",
+   "opp": "small",
+   "syn": [
+    "huge",
+    "gigantic"
+   ],
+   "ant": [
+    "tiny"
+   ],
+   "phrase": "a colossal statue",
+   "level": 2
+  },
+  {
+   "w": "minuscule",
+   "pos": "adj",
+   "cluster": "small",
+   "opp": "large",
+   "syn": [
+    "tiny"
+   ],
+   "ant": [
+    "huge"
+   ],
+   "phrase": "a minuscule speck",
+   "level": 2
+  },
+  {
+   "w": "diminutive",
+   "pos": "adj",
+   "cluster": "small",
+   "opp": "large",
+   "syn": [
+    "tiny",
+    "small"
+   ],
+   "ant": [
+    "huge"
+   ],
+   "phrase": "a diminutive figure",
+   "level": 3
+  },
+  {
+   "w": "meager",
+   "pos": "adj",
+   "cluster": "small",
+   "opp": "large",
+   "syn": [
+    "scanty",
+    "skimpy"
+   ],
+   "ant": [
+    "plentiful"
+   ],
+   "phrase": "a meager meal",
+   "level": 2
+  },
+  {
+   "w": "candid",
+   "pos": "adj",
+   "cluster": "honest",
+   "opp": "dishonest",
+   "syn": [
+    "honest",
+    "frank"
+   ],
+   "ant": [
+    "dishonest"
+   ],
+   "phrase": "a candid answer",
+   "level": 2
+  },
+  {
+   "w": "sincere",
+   "pos": "adj",
+   "cluster": "honest",
+   "opp": "dishonest",
+   "syn": [
+    "genuine",
+    "truthful"
+   ],
+   "ant": [
+    "insincere"
+   ],
+   "phrase": "a sincere apology",
+   "level": 1
+  },
+  {
+   "w": "deceitful",
+   "pos": "adj",
+   "cluster": "dishonest",
+   "opp": "honest",
+   "syn": [
+    "dishonest",
+    "untruthful"
+   ],
+   "ant": [
+    "honest"
+   ],
+   "phrase": "a deceitful scheme",
+   "level": 2
+  },
+  {
+   "w": "devious",
+   "pos": "adj",
+   "cluster": "dishonest",
+   "opp": "honest",
+   "syn": [
+    "sneaky",
+    "dishonest"
+   ],
+   "ant": [
+    "honest"
+   ],
+   "phrase": "a devious plan",
+   "level": 2
+  },
+  {
+   "w": "serene",
+   "pos": "adj",
+   "cluster": "calm",
+   "opp": "agitated",
+   "syn": [
+    "calm",
+    "peaceful"
+   ],
+   "ant": [
+    "troubled"
+   ],
+   "phrase": "a serene lake",
+   "level": 2
+  },
+  {
+   "w": "tranquil",
+   "pos": "adj",
+   "cluster": "calm",
+   "opp": "agitated",
+   "syn": [
+    "calm",
+    "peaceful"
+   ],
+   "ant": [
+    "restless"
+   ],
+   "phrase": "a tranquil garden",
+   "level": 2
+  },
+  {
+   "w": "hushed",
+   "pos": "adj",
+   "cluster": "calm",
+   "opp": "agitated",
+   "syn": [
+    "quiet",
+    "silent"
+   ],
+   "ant": [
+    "loud"
+   ],
+   "phrase": "a hushed room",
+   "level": 1
+  },
+  {
+   "w": "muted",
+   "pos": "adj",
+   "cluster": "calm",
+   "opp": "agitated",
+   "syn": [
+    "muffled",
+    "quiet"
+   ],
+   "ant": [
+    "loud"
+   ],
+   "phrase": "a muted sound",
+   "level": 2
+  },
+  {
+   "w": "anxious",
+   "pos": "adj",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "worried",
+    "uneasy"
+   ],
+   "ant": [
+    "calm"
+   ],
+   "phrase": "an anxious glance",
+   "level": 1
+  },
+  {
+   "w": "apprehensive",
+   "pos": "adj",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "worried",
+    "uneasy"
+   ],
+   "ant": [
+    "confident"
+   ],
+   "phrase": "an apprehensive traveler",
+   "level": 3
+  },
+  {
+   "w": "irate",
+   "pos": "adj",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "angry",
+    "furious"
+   ],
+   "ant": [
+    "calm"
+   ],
+   "phrase": "an irate customer",
+   "level": 3
+  },
+  {
+   "w": "boisterous",
+   "pos": "adj",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "noisy",
+    "rowdy"
+   ],
+   "ant": [
+    "quiet"
+   ],
+   "phrase": "a boisterous crowd",
+   "level": 2
+  },
+  {
+   "w": "deafening",
+   "pos": "adj",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "loud"
+   ],
+   "ant": [
+    "quiet"
+   ],
+   "phrase": "a deafening roar",
+   "level": 1
+  },
+  {
+   "w": "timid",
+   "pos": "adj",
+   "cluster": "timid",
+   "opp": "bold",
+   "syn": [
+    "shy"
+   ],
+   "ant": [
+    "bold"
+   ],
+   "phrase": "a timid kitten",
+   "level": 1
+  },
+  {
+   "w": "courageous",
+   "pos": "adj",
+   "cluster": "bold",
+   "opp": "timid",
+   "syn": [
+    "brave"
+   ],
+   "ant": [
+    "cowardly"
+   ],
+   "phrase": "a courageous firefighter",
+   "level": 1
+  },
+  {
+   "w": "valiant",
+   "pos": "adj",
+   "cluster": "bold",
+   "opp": "timid",
+   "syn": [
+    "brave",
+    "heroic"
+   ],
+   "ant": [
+    "cowardly"
+   ],
+   "phrase": "a valiant effort",
+   "level": 2
+  },
+  {
+   "w": "audacious",
+   "pos": "adj",
+   "cluster": "bold",
+   "opp": "timid",
+   "syn": [
+    "bold",
+    "daring"
+   ],
+   "ant": [
+    "timid"
+   ],
+   "phrase": "an audacious plan",
+   "level": 3
+  },
+  {
+   "w": "obstinate",
+   "pos": "adj",
+   "cluster": "rigid",
+   "opp": "flexible",
+   "syn": [
+    "stubborn"
+   ],
+   "ant": [
+    "flexible"
+   ],
+   "phrase": "an obstinate mule",
+   "level": 3
+  },
+  {
+   "w": "rigid",
+   "pos": "adj",
+   "cluster": "rigid",
+   "opp": "flexible",
+   "syn": [
+    "stiff",
+    "unbending"
+   ],
+   "ant": [
+    "flexible"
+   ],
+   "phrase": "a rigid board",
+   "level": 2
+  },
+  {
+   "w": "pliable",
+   "pos": "adj",
+   "cluster": "flexible",
+   "opp": "rigid",
+   "syn": [
+    "flexible",
+    "bendable"
+   ],
+   "ant": [
+    "stiff"
+   ],
+   "phrase": "pliable clay",
+   "level": 2
+  },
+  {
+   "w": "lucid",
+   "pos": "adj",
+   "cluster": "clear",
+   "opp": "unclear",
+   "syn": [
+    "clear",
+    "understandable"
+   ],
+   "ant": [
+    "confusing"
+   ],
+   "phrase": "a lucid explanation",
+   "level": 3
+  },
+  {
+   "w": "evident",
+   "pos": "adj",
+   "cluster": "clear",
+   "opp": "unclear",
+   "syn": [
+    "obvious",
+    "clear"
+   ],
+   "ant": [
+    "unclear"
+   ],
+   "phrase": "an evident mistake",
+   "level": 2
+  },
+  {
+   "w": "conspicuous",
+   "pos": "adj",
+   "cluster": "clear",
+   "opp": "unclear",
+   "syn": [
+    "obvious",
+    "noticeable"
+   ],
+   "ant": [
+    "hidden"
+   ],
+   "phrase": "a conspicuous sign",
+   "level": 3
+  },
+  {
+   "w": "vague",
+   "pos": "adj",
+   "cluster": "unclear",
+   "opp": "clear",
+   "syn": [
+    "unclear",
+    "fuzzy"
+   ],
+   "ant": [
+    "clear"
+   ],
+   "phrase": "a vague memory",
+   "level": 1
+  },
+  {
+   "w": "ambiguous",
+   "pos": "adj",
+   "cluster": "unclear",
+   "opp": "clear",
+   "syn": [
+    "unclear"
+   ],
+   "ant": [
+    "clear"
+   ],
+   "phrase": "an ambiguous answer",
+   "level": 3
+  },
+  {
+   "w": "obscure",
+   "pos": "adj",
+   "cluster": "unclear",
+   "opp": "clear",
+   "syn": [
+    "unclear",
+    "hidden"
+   ],
+   "ant": [
+    "clear"
+   ],
+   "phrase": "an obscure reference",
+   "level": 3
+  },
+  {
+   "w": "concise",
+   "pos": "adj",
+   "cluster": "quick",
+   "opp": "slow",
+   "syn": [
+    "brief"
+   ],
+   "ant": [
+    "wordy"
+   ],
+   "phrase": "a concise summary",
+   "level": 2
+  },
+  {
+   "w": "fleeting",
+   "pos": "adj",
+   "cluster": "quick",
+   "opp": "slow",
+   "syn": [
+    "brief",
+    "passing"
+   ],
+   "ant": [
+    "lasting"
+   ],
+   "phrase": "a fleeting glimpse",
+   "level": 2
+  },
+  {
+   "w": "temporary",
+   "pos": "adj",
+   "cluster": "quick",
+   "opp": "slow",
+   "syn": [
+    "passing",
+    "brief"
+   ],
+   "ant": [
+    "permanent"
+   ],
+   "phrase": "a temporary shelter",
+   "level": 1
+  },
+  {
+   "w": "swift",
+   "pos": "adj",
+   "cluster": "quick",
+   "opp": "slow",
+   "syn": [
+    "fast",
+    "quick"
+   ],
+   "ant": [
+    "slow"
+   ],
+   "phrase": "a swift current",
+   "level": 1
+  },
+  {
+   "w": "hasty",
+   "pos": "adj",
+   "cluster": "quick",
+   "opp": "slow",
+   "syn": [
+    "hurried",
+    "rushed"
+   ],
+   "ant": [
+    "unhurried"
+   ],
+   "phrase": "a hasty decision",
+   "level": 1
+  },
+  {
+   "w": "abrupt",
+   "pos": "adj",
+   "cluster": "quick",
+   "opp": "slow",
+   "syn": [
+    "sudden",
+    "unexpected"
+   ],
+   "ant": [
+    "gradual"
+   ],
+   "phrase": "an abrupt stop",
+   "level": 2
+  },
+  {
+   "w": "verbose",
+   "pos": "adj",
+   "cluster": "slow",
+   "opp": "quick",
+   "syn": [
+    "wordy"
+   ],
+   "ant": [
+    "concise"
+   ],
+   "phrase": "a verbose speech",
+   "level": 3
+  },
+  {
+   "w": "permanent",
+   "pos": "adj",
+   "cluster": "slow",
+   "opp": "quick",
+   "syn": [
+    "lasting"
+   ],
+   "ant": [
+    "temporary"
+   ],
+   "phrase": "a permanent home",
+   "level": 1
+  },
+  {
+   "w": "enduring",
+   "pos": "adj",
+   "cluster": "slow",
+   "opp": "quick",
+   "syn": [
+    "lasting"
+   ],
+   "ant": [
+    "brief"
+   ],
+   "phrase": "an enduring friendship",
+   "level": 2
+  },
+  {
+   "w": "gradual",
+   "pos": "adj",
+   "cluster": "slow",
+   "opp": "quick",
+   "syn": [
+    "slow"
+   ],
+   "ant": [
+    "sudden"
+   ],
+   "phrase": "a gradual change",
+   "level": 1
+  },
+  {
+   "w": "leisurely",
+   "pos": "adj",
+   "cluster": "slow",
+   "opp": "quick",
+   "syn": [
+    "unhurried",
+    "slow"
+   ],
+   "ant": [
+    "rushed"
+   ],
+   "phrase": "a leisurely stroll",
+   "level": 2
+  },
+  {
+   "w": "jovial",
+   "pos": "adj",
+   "cluster": "happy",
+   "opp": "sad",
+   "syn": [
+    "cheerful",
+    "jolly"
+   ],
+   "ant": [
+    "gloomy"
+   ],
+   "phrase": "a jovial host",
+   "level": 2
+  },
+  {
+   "w": "elated",
+   "pos": "adj",
+   "cluster": "happy",
+   "opp": "sad",
+   "syn": [
+    "joyful",
+    "thrilled"
+   ],
+   "ant": [
+    "miserable"
+   ],
+   "phrase": "an elated winner",
+   "level": 2
+  },
+  {
+   "w": "melancholy",
+   "pos": "adj",
+   "cluster": "sad",
+   "opp": "happy",
+   "syn": [
+    "sad",
+    "gloomy"
+   ],
+   "ant": [
+    "cheerful"
+   ],
+   "phrase": "a melancholy tune",
+   "level": 3
+  },
+  {
+   "w": "somber",
+   "pos": "adj",
+   "cluster": "sad",
+   "opp": "happy",
+   "syn": [
+    "gloomy",
+    "grim"
+   ],
+   "ant": [
+    "cheerful"
+   ],
+   "phrase": "a somber mood",
+   "level": 2
+  },
+  {
+   "w": "dejected",
+   "pos": "adj",
+   "cluster": "sad",
+   "opp": "happy",
+   "syn": [
+    "sad",
+    "downcast"
+   ],
+   "ant": [
+    "cheerful"
+   ],
+   "phrase": "a dejected player",
+   "level": 3
+  },
+  {
+   "w": "amiable",
+   "pos": "adj",
+   "cluster": "kind",
+   "opp": "unkind",
+   "syn": [
+    "friendly",
+    "agreeable"
+   ],
+   "ant": [
+    "unfriendly"
+   ],
+   "phrase": "an amiable neighbor",
+   "level": 3
+  },
+  {
+   "w": "courteous",
+   "pos": "adj",
+   "cluster": "kind",
+   "opp": "unkind",
+   "syn": [
+    "polite",
+    "respectful"
+   ],
+   "ant": [
+    "rude"
+   ],
+   "phrase": "a courteous driver",
+   "level": 1
+  },
+  {
+   "w": "benevolent",
+   "pos": "adj",
+   "cluster": "kind",
+   "opp": "unkind",
+   "syn": [
+    "kind",
+    "caring"
+   ],
+   "ant": [
+    "cruel"
+   ],
+   "phrase": "a benevolent ruler",
+   "level": 3
+  },
+  {
+   "w": "compassionate",
+   "pos": "adj",
+   "cluster": "kind",
+   "opp": "unkind",
+   "syn": [
+    "caring",
+    "sympathetic"
+   ],
+   "ant": [
+    "heartless"
+   ],
+   "phrase": "a compassionate nurse",
+   "level": 2
+  },
+  {
+   "w": "lenient",
+   "pos": "adj",
+   "cluster": "kind",
+   "opp": "unkind",
+   "syn": [
+    "forgiving",
+    "merciful"
+   ],
+   "ant": [
+    "strict"
+   ],
+   "phrase": "a lenient judge",
+   "level": 3
+  },
+  {
+   "w": "hostile",
+   "pos": "adj",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "unfriendly"
+   ],
+   "ant": [
+    "friendly"
+   ],
+   "phrase": "a hostile crowd",
+   "level": 2
+  },
+  {
+   "w": "insolent",
+   "pos": "adj",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "rude",
+    "disrespectful"
+   ],
+   "ant": [
+    "polite"
+   ],
+   "phrase": "an insolent remark",
+   "level": 3
+  },
+  {
+   "w": "ruthless",
+   "pos": "adj",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "cruel",
+    "merciless"
+   ],
+   "ant": [
+    "merciful"
+   ],
+   "phrase": "a ruthless pirate",
+   "level": 2
+  },
+  {
+   "w": "malicious",
+   "pos": "adj",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "spiteful",
+    "mean"
+   ],
+   "ant": [
+    "kind"
+   ],
+   "phrase": "a malicious rumor",
+   "level": 2
+  },
+  {
+   "w": "stern",
+   "pos": "adj",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "harsh",
+    "severe"
+   ],
+   "ant": [
+    "gentle"
+   ],
+   "phrase": "a stern warning",
+   "level": 1
+  },
+  {
+   "w": "frugal",
+   "pos": "adj",
+   "cluster": "thrifty",
+   "opp": "generous",
+   "syn": [
+    "thrifty",
+    "economical"
+   ],
+   "ant": [
+    "wasteful"
+   ],
+   "phrase": "a frugal shopper",
+   "level": 2
+  },
+  {
+   "w": "miserly",
+   "pos": "adj",
+   "cluster": "thrifty",
+   "opp": "generous",
+   "syn": [
+    "stingy",
+    "cheap"
+   ],
+   "ant": [
+    "generous"
+   ],
+   "phrase": "a miserly landlord",
+   "level": 2
+  },
+  {
+   "w": "extravagant",
+   "pos": "adj",
+   "cluster": "generous",
+   "opp": "thrifty",
+   "syn": [
+    "wasteful",
+    "lavish"
+   ],
+   "ant": [
+    "thrifty"
+   ],
+   "phrase": "an extravagant party",
+   "level": 2
+  },
+  {
+   "w": "charitable",
+   "pos": "adj",
+   "cluster": "generous",
+   "opp": "thrifty",
+   "syn": [
+    "generous",
+    "giving"
+   ],
+   "ant": [
+    "stingy"
+   ],
+   "phrase": "a charitable gift",
+   "level": 2
+  },
+  {
+   "w": "astute",
+   "pos": "adj",
+   "cluster": "wise",
+   "opp": "foolish",
+   "syn": [
+    "clever",
+    "perceptive"
+   ],
+   "ant": [
+    "foolish"
+   ],
+   "phrase": "an astute observer",
+   "level": 3
+  },
+  {
+   "w": "shrewd",
+   "pos": "adj",
+   "cluster": "wise",
+   "opp": "foolish",
+   "syn": [
+    "clever",
+    "smart"
+   ],
+   "ant": [
+    "foolish"
+   ],
+   "phrase": "a shrewd trader",
+   "level": 2
+  },
+  {
+   "w": "absurd",
+   "pos": "adj",
+   "cluster": "foolish",
+   "opp": "wise",
+   "syn": [
+    "ridiculous",
+    "silly"
+   ],
+   "ant": [
+    "reasonable"
+   ],
+   "phrase": "an absurd excuse",
+   "level": 1
+  },
+  {
+   "w": "plausible",
+   "pos": "adj",
+   "cluster": "believable",
+   "opp": "foolish",
+   "syn": [
+    "believable",
+    "likely"
+   ],
+   "ant": [
+    "unlikely"
+   ],
+   "phrase": "a plausible excuse",
+   "level": 3
+  },
+  {
+   "w": "feasible",
+   "pos": "adj",
+   "cluster": "believable",
+   "opp": "foolish",
+   "syn": [
+    "possible",
+    "workable"
+   ],
+   "ant": [
+    "impossible"
+   ],
+   "phrase": "a feasible plan",
+   "level": 3
+  },
+  {
+   "w": "naive",
+   "pos": "adj",
+   "cluster": "trusting",
+   "opp": "doubtful",
+   "syn": [
+    "trusting",
+    "innocent"
+   ],
+   "ant": [],
+   "phrase": "a naive newcomer",
+   "level": 2
+  },
+  {
+   "w": "gullible",
+   "pos": "adj",
+   "cluster": "trusting",
+   "opp": "doubtful",
+   "syn": [
+    "trusting",
+    "naive"
+   ],
+   "ant": [
+    "suspicious"
+   ],
+   "phrase": "a gullible shopper",
+   "level": 2
+  },
+  {
+   "w": "skeptical",
+   "pos": "adj",
+   "cluster": "doubtful",
+   "opp": "trusting",
+   "syn": [
+    "doubtful",
+    "unconvinced"
+   ],
+   "ant": [
+    "trusting"
+   ],
+   "phrase": "a skeptical listener",
+   "level": 3
+  },
+  {
+   "w": "dubious",
+   "pos": "adj",
+   "cluster": "doubtful",
+   "opp": "trusting",
+   "syn": [
+    "doubtful",
+    "questionable"
+   ],
+   "ant": [
+    "certain"
+   ],
+   "phrase": "a dubious claim",
+   "level": 3
+  },
+  {
+   "w": "cautious",
+   "pos": "adj",
+   "cluster": "careful",
+   "opp": "reckless",
+   "syn": [
+    "careful",
+    "watchful"
+   ],
+   "ant": [
+    "careless"
+   ],
+   "phrase": "a cautious driver",
+   "level": 1
+  },
+  {
+   "w": "wary",
+   "pos": "adj",
+   "cluster": "careful",
+   "opp": "reckless",
+   "syn": [
+    "cautious",
+    "watchful"
+   ],
+   "ant": [
+    "careless"
+   ],
+   "phrase": "a wary glance",
+   "level": 2
+  },
+  {
+   "w": "meticulous",
+   "pos": "adj",
+   "cluster": "careful",
+   "opp": "reckless",
+   "syn": [
+    "careful",
+    "thorough"
+   ],
+   "ant": [
+    "careless"
+   ],
+   "phrase": "a meticulous editor",
+   "level": 3
+  },
+  {
+   "w": "vigilant",
+   "pos": "adj",
+   "cluster": "careful",
+   "opp": "reckless",
+   "syn": [
+    "watchful",
+    "alert"
+   ],
+   "ant": [
+    "careless"
+   ],
+   "phrase": "a vigilant guard",
+   "level": 3
+  },
+  {
+   "w": "prudent",
+   "pos": "adj",
+   "cluster": "careful",
+   "opp": "reckless",
+   "syn": [
+    "careful",
+    "cautious"
+   ],
+   "ant": [
+    "reckless"
+   ],
+   "phrase": "a prudent decision",
+   "level": 3
+  },
+  {
+   "w": "accurate",
+   "pos": "adj",
+   "cluster": "careful",
+   "opp": "reckless",
+   "syn": [
+    "correct",
+    "exact"
+   ],
+   "ant": [
+    "wrong"
+   ],
+   "phrase": "an accurate map",
+   "level": 1
+  },
+  {
+   "w": "precise",
+   "pos": "adj",
+   "cluster": "careful",
+   "opp": "reckless",
+   "syn": [
+    "exact"
+   ],
+   "ant": [],
+   "phrase": "a precise measurement",
+   "level": 1
+  },
+  {
+   "w": "reckless",
+   "pos": "adj",
+   "cluster": "reckless",
+   "opp": "careful",
+   "syn": [
+    "careless",
+    "rash"
+   ],
+   "ant": [
+    "careful"
+   ],
+   "phrase": "a reckless driver",
+   "level": 2
+  },
+  {
+   "w": "impulsive",
+   "pos": "adj",
+   "cluster": "reckless",
+   "opp": "careful",
+   "syn": [
+    "rash",
+    "spontaneous"
+   ],
+   "ant": [
+    "cautious"
+   ],
+   "phrase": "an impulsive purchase",
+   "level": 2
+  },
+  {
+   "w": "crucial",
+   "pos": "adj",
+   "cluster": "important",
+   "opp": "trivial",
+   "syn": [
+    "important",
+    "critical"
+   ],
+   "ant": [
+    "unimportant"
+   ],
+   "phrase": "a crucial decision",
+   "level": 2
+  },
+  {
+   "w": "vital",
+   "pos": "adj",
+   "cluster": "important",
+   "opp": "trivial",
+   "syn": [
+    "important",
+    "necessary"
+   ],
+   "ant": [
+    "unimportant"
+   ],
+   "phrase": "a vital organ",
+   "level": 1
+  },
+  {
+   "w": "essential",
+   "pos": "adj",
+   "cluster": "important",
+   "opp": "trivial",
+   "syn": [
+    "necessary",
+    "needed"
+   ],
+   "ant": [
+    "optional"
+   ],
+   "phrase": "an essential ingredient",
+   "level": 1
+  },
+  {
+   "w": "renowned",
+   "pos": "adj",
+   "cluster": "important",
+   "opp": "trivial",
+   "syn": [
+    "famous",
+    "celebrated"
+   ],
+   "ant": [
+    "unknown"
+   ],
+   "phrase": "a renowned chef",
+   "level": 3
+  },
+  {
+   "w": "prominent",
+   "pos": "adj",
+   "cluster": "important",
+   "opp": "trivial",
+   "syn": [
+    "famous",
+    "leading"
+   ],
+   "ant": [
+    "unknown"
+   ],
+   "phrase": "a prominent scientist",
+   "level": 2
+  },
+  {
+   "w": "trivial",
+   "pos": "adj",
+   "cluster": "trivial",
+   "opp": "important",
+   "syn": [
+    "unimportant"
+   ],
+   "ant": [
+    "important"
+   ],
+   "phrase": "a trivial detail",
+   "level": 2
+  },
+  {
+   "w": "petty",
+   "pos": "adj",
+   "cluster": "trivial",
+   "opp": "important",
+   "syn": [
+    "unimportant"
+   ],
+   "ant": [
+    "major"
+   ],
+   "phrase": "a petty complaint",
+   "level": 2
+  },
+  {
+   "w": "diligent",
+   "pos": "adj",
+   "cluster": "hardworking",
+   "opp": "lazy",
+   "syn": [
+    "hardworking"
+   ],
+   "ant": [
+    "lazy"
+   ],
+   "phrase": "a diligent student",
+   "level": 2
+  },
+  {
+   "w": "industrious",
+   "pos": "adj",
+   "cluster": "hardworking",
+   "opp": "lazy",
+   "syn": [
+    "hardworking",
+    "busy"
+   ],
+   "ant": [
+    "lazy"
+   ],
+   "phrase": "an industrious worker",
+   "level": 2
+  },
+  {
+   "w": "indolent",
+   "pos": "adj",
+   "cluster": "lazy",
+   "opp": "hardworking",
+   "syn": [
+    "lazy",
+    "idle"
+   ],
+   "ant": [
+    "hardworking"
+   ],
+   "phrase": "an indolent student",
+   "level": 3
+  },
+  {
+   "w": "lethargic",
+   "pos": "adj",
+   "cluster": "lazy",
+   "opp": "hardworking",
+   "syn": [
+    "drowsy",
+    "tired"
+   ],
+   "ant": [
+    "energetic"
+   ],
+   "phrase": "a lethargic cat",
+   "level": 3
+  },
+  {
+   "w": "weary",
+   "pos": "adj",
+   "cluster": "lazy",
+   "opp": "hardworking",
+   "syn": [
+    "tired",
+    "exhausted"
+   ],
+   "ant": [
+    "energetic"
+   ],
+   "phrase": "a weary traveler",
+   "level": 1
+  },
+  {
+   "w": "sturdy",
+   "pos": "adj",
+   "cluster": "strong",
+   "opp": "weak",
+   "syn": [
+    "strong",
+    "solid"
+   ],
+   "ant": [
+    "flimsy"
+   ],
+   "phrase": "a sturdy table",
+   "level": 1
+  },
+  {
+   "w": "robust",
+   "pos": "adj",
+   "cluster": "strong",
+   "opp": "weak",
+   "syn": [
+    "strong",
+    "healthy"
+   ],
+   "ant": [
+    "weak"
+   ],
+   "phrase": "a robust plant",
+   "level": 2
+  },
+  {
+   "w": "durable",
+   "pos": "adj",
+   "cluster": "strong",
+   "opp": "weak",
+   "syn": [
+    "tough",
+    "sturdy"
+   ],
+   "ant": [
+    "fragile"
+   ],
+   "phrase": "a durable fabric",
+   "level": 1
+  },
+  {
+   "w": "frail",
+   "pos": "adj",
+   "cluster": "weak",
+   "opp": "strong",
+   "syn": [
+    "weak",
+    "delicate"
+   ],
+   "ant": [
+    "strong"
+   ],
+   "phrase": "a frail patient",
+   "level": 1
+  },
+  {
+   "w": "fragile",
+   "pos": "adj",
+   "cluster": "weak",
+   "opp": "strong",
+   "syn": [
+    "breakable",
+    "delicate"
+   ],
+   "ant": [
+    "sturdy"
+   ],
+   "phrase": "a fragile vase",
+   "level": 1
+  },
+  {
+   "w": "flimsy",
+   "pos": "adj",
+   "cluster": "weak",
+   "opp": "strong",
+   "syn": [
+    "weak",
+    "rickety"
+   ],
+   "ant": [
+    "sturdy"
+   ],
+   "phrase": "a flimsy ladder",
+   "level": 1
+  },
+  {
+   "w": "arrogant",
+   "pos": "adj",
+   "cluster": "proud",
+   "opp": "humble",
+   "syn": [
+    "proud",
+    "boastful"
+   ],
+   "ant": [
+    "humble"
+   ],
+   "phrase": "an arrogant champion",
+   "level": 1
+  },
+  {
+   "w": "haughty",
+   "pos": "adj",
+   "cluster": "proud",
+   "opp": "humble",
+   "syn": [
+    "proud",
+    "snobbish"
+   ],
+   "ant": [
+    "humble"
+   ],
+   "phrase": "a haughty tone",
+   "level": 3
+  },
+  {
+   "w": "humble",
+   "pos": "adj",
+   "cluster": "humble",
+   "opp": "proud",
+   "syn": [
+    "modest"
+   ],
+   "ant": [
+    "proud"
+   ],
+   "phrase": "a humble hero",
+   "level": 1
+  },
+  {
+   "w": "modest",
+   "pos": "adj",
+   "cluster": "humble",
+   "opp": "proud",
+   "syn": [
+    "humble"
+   ],
+   "ant": [
+    "boastful"
+   ],
+   "phrase": "a modest winner",
+   "level": 1
+  },
+  {
+   "w": "avid",
+   "pos": "adj",
+   "cluster": "eager",
+   "opp": "reluctant",
+   "syn": [
+    "enthusiastic",
+    "eager"
+   ],
+   "ant": [
+    "uninterested"
+   ],
+   "phrase": "an avid reader",
+   "level": 2
+  },
+  {
+   "w": "reluctant",
+   "pos": "adj",
+   "cluster": "reluctant",
+   "opp": "eager",
+   "syn": [
+    "unwilling",
+    "hesitant"
+   ],
+   "ant": [
+    "willing"
+   ],
+   "phrase": "a reluctant helper",
+   "level": 1
+  },
+  {
+   "w": "indifferent",
+   "pos": "adj",
+   "cluster": "reluctant",
+   "opp": "eager",
+   "syn": [
+    "uncaring",
+    "unconcerned"
+   ],
+   "ant": [
+    "interested"
+   ],
+   "phrase": "an indifferent shrug",
+   "level": 2
+  },
+  {
+   "w": "novel",
+   "pos": "adj",
+   "cluster": "new",
+   "opp": "old",
+   "syn": [
+    "new",
+    "original"
+   ],
+   "ant": [
+    "familiar"
+   ],
+   "phrase": "a novel idea",
+   "level": 2
+  },
+  {
+   "w": "innovative",
+   "pos": "adj",
+   "cluster": "new",
+   "opp": "old",
+   "syn": [
+    "original",
+    "inventive"
+   ],
+   "ant": [
+    "outdated"
+   ],
+   "phrase": "an innovative design",
+   "level": 2
+  },
+  {
+   "w": "ancient",
+   "pos": "adj",
+   "cluster": "old",
+   "opp": "new",
+   "syn": [
+    "old"
+   ],
+   "ant": [
+    "modern"
+   ],
+   "phrase": "an ancient ruin",
+   "level": 1
+  },
+  {
+   "w": "archaic",
+   "pos": "adj",
+   "cluster": "old",
+   "opp": "new",
+   "syn": [
+    "outdated"
+   ],
+   "ant": [
+    "modern"
+   ],
+   "phrase": "an archaic law",
+   "level": 3
+  },
+  {
+   "w": "typical",
+   "pos": "adj",
+   "cluster": "ordinary",
+   "opp": "unusual",
+   "syn": [
+    "usual",
+    "normal"
+   ],
+   "ant": [
+    "unusual"
+   ],
+   "phrase": "a typical morning",
+   "level": 1
+  },
+  {
+   "w": "conventional",
+   "pos": "adj",
+   "cluster": "ordinary",
+   "opp": "unusual",
+   "syn": [
+    "traditional",
+    "standard"
+   ],
+   "ant": [
+    "unusual"
+   ],
+   "phrase": "a conventional wedding",
+   "level": 2
+  },
+  {
+   "w": "prevalent",
+   "pos": "adj",
+   "cluster": "ordinary",
+   "opp": "unusual",
+   "syn": [
+    "common",
+    "widespread"
+   ],
+   "ant": [
+    "rare"
+   ],
+   "phrase": "a prevalent belief",
+   "level": 3
+  },
+  {
+   "w": "peculiar",
+   "pos": "adj",
+   "cluster": "unusual",
+   "opp": "ordinary",
+   "syn": [
+    "strange",
+    "odd"
+   ],
+   "ant": [
+    "normal"
+   ],
+   "phrase": "a peculiar smell",
+   "level": 2
+  },
+  {
+   "w": "extraordinary",
+   "pos": "adj",
+   "cluster": "unusual",
+   "opp": "ordinary",
+   "syn": [
+    "remarkable",
+    "amazing"
+   ],
+   "ant": [
+    "ordinary"
+   ],
+   "phrase": "an extraordinary talent",
+   "level": 1
+  },
+  {
+   "w": "tedious",
+   "pos": "adj",
+   "cluster": "boring",
+   "opp": "interesting",
+   "syn": [
+    "boring",
+    "tiresome"
+   ],
+   "ant": [
+    "exciting"
+   ],
+   "phrase": "a tedious chore",
+   "level": 2
+  },
+  {
+   "w": "monotonous",
+   "pos": "adj",
+   "cluster": "boring",
+   "opp": "interesting",
+   "syn": [
+    "boring",
+    "repetitive"
+   ],
+   "ant": [
+    "varied"
+   ],
+   "phrase": "a monotonous voice",
+   "level": 2
+  },
+  {
+   "w": "captivating",
+   "pos": "adj",
+   "cluster": "interesting",
+   "opp": "boring",
+   "syn": [
+    "fascinating",
+    "enchanting"
+   ],
+   "ant": [
+    "boring"
+   ],
+   "phrase": "a captivating story",
+   "level": 2
+  },
+  {
+   "w": "intriguing",
+   "pos": "adj",
+   "cluster": "interesting",
+   "opp": "boring",
+   "syn": [
+    "interesting",
+    "fascinating"
+   ],
+   "ant": [
+    "boring"
+   ],
+   "phrase": "an intriguing puzzle",
+   "level": 2
+  },
+  {
+   "w": "radiant",
+   "pos": "adj",
+   "cluster": "bright",
+   "opp": "dim",
+   "syn": [
+    "glowing",
+    "shining"
+   ],
+   "ant": [
+    "dim"
+   ],
+   "phrase": "a radiant smile",
+   "level": 2
+  },
+  {
+   "w": "vivid",
+   "pos": "adj",
+   "cluster": "bright",
+   "opp": "dim",
+   "syn": [
+    "colorful",
+    "intense"
+   ],
+   "ant": [
+    "dull"
+   ],
+   "phrase": "vivid colors",
+   "level": 1
+  },
+  {
+   "w": "dim",
+   "pos": "adj",
+   "cluster": "dim",
+   "opp": "bright",
+   "syn": [
+    "faint",
+    "shadowy"
+   ],
+   "ant": [
+    "bright"
+   ],
+   "phrase": "a dim hallway",
+   "level": 1
+  },
+  {
+   "w": "drab",
+   "pos": "adj",
+   "cluster": "dim",
+   "opp": "bright",
+   "syn": [
+    "colorless",
+    "dingy"
+   ],
+   "ant": [
+    "colorful"
+   ],
+   "phrase": "a drab uniform",
+   "level": 2
+  },
+  {
+   "w": "immaculate",
+   "pos": "adj",
+   "cluster": "clean",
+   "opp": "dirty",
+   "syn": [
+    "spotless",
+    "clean"
+   ],
+   "ant": [
+    "filthy"
+   ],
+   "phrase": "an immaculate kitchen",
+   "level": 2
+  },
+  {
+   "w": "orderly",
+   "pos": "adj",
+   "cluster": "clean",
+   "opp": "dirty",
+   "syn": [
+    "neat",
+    "tidy"
+   ],
+   "ant": [
+    "messy"
+   ],
+   "phrase": "an orderly desk",
+   "level": 1
+  },
+  {
+   "w": "squalid",
+   "pos": "adj",
+   "cluster": "dirty",
+   "opp": "clean",
+   "syn": [
+    "filthy",
+    "dirty"
+   ],
+   "ant": [
+    "clean"
+   ],
+   "phrase": "a squalid alley",
+   "level": 3
+  },
+  {
+   "w": "grimy",
+   "pos": "adj",
+   "cluster": "dirty",
+   "opp": "clean",
+   "syn": [
+    "dirty",
+    "sooty"
+   ],
+   "ant": [
+    "clean"
+   ],
+   "phrase": "grimy hands",
+   "level": 1
+  },
+  {
+   "w": "affluent",
+   "pos": "adj",
+   "cluster": "wealthy",
+   "opp": "poor",
+   "syn": [
+    "wealthy",
+    "rich"
+   ],
+   "ant": [
+    "poor"
+   ],
+   "phrase": "an affluent suburb",
+   "level": 3
+  },
+  {
+   "w": "destitute",
+   "pos": "adj",
+   "cluster": "poor",
+   "opp": "wealthy",
+   "syn": [
+    "poor",
+    "penniless"
+   ],
+   "ant": [
+    "wealthy"
+   ],
+   "phrase": "a destitute family",
+   "level": 3
+  },
+  {
+   "w": "hazardous",
+   "pos": "adj",
+   "cluster": "dangerous",
+   "opp": "safe",
+   "syn": [
+    "dangerous",
+    "unsafe"
+   ],
+   "ant": [
+    "safe"
+   ],
+   "phrase": "a hazardous road",
+   "level": 2
+  },
+  {
+   "w": "toxic",
+   "pos": "adj",
+   "cluster": "dangerous",
+   "opp": "safe",
+   "syn": [
+    "poisonous",
+    "deadly"
+   ],
+   "ant": [
+    "harmless"
+   ],
+   "phrase": "toxic fumes",
+   "level": 1
+  },
+  {
+   "w": "secure",
+   "pos": "adj",
+   "cluster": "safe",
+   "opp": "dangerous",
+   "syn": [
+    "safe",
+    "protected"
+   ],
+   "ant": [
+    "unsafe"
+   ],
+   "phrase": "a secure harbor",
+   "level": 1
+  },
+  {
+   "w": "benign",
+   "pos": "adj",
+   "cluster": "safe",
+   "opp": "dangerous",
+   "syn": [
+    "harmless"
+   ],
+   "ant": [
+    "harmful"
+   ],
+   "phrase": "a benign remark",
+   "level": 3
+  },
+  {
+   "w": "beneficial",
+   "pos": "adj",
+   "cluster": "useful",
+   "opp": "useless",
+   "syn": [
+    "helpful",
+    "useful"
+   ],
+   "ant": [
+    "useless"
+   ],
+   "phrase": "a beneficial habit",
+   "level": 2
+  },
+  {
+   "w": "practical",
+   "pos": "adj",
+   "cluster": "useful",
+   "opp": "useless",
+   "syn": [
+    "useful",
+    "functional"
+   ],
+   "ant": [
+    "impractical"
+   ],
+   "phrase": "a practical gift",
+   "level": 1
+  },
+  {
+   "w": "futile",
+   "pos": "adj",
+   "cluster": "useless",
+   "opp": "useful",
+   "syn": [
+    "useless",
+    "pointless"
+   ],
+   "ant": [
+    "useful"
+   ],
+   "phrase": "a futile attempt",
+   "level": 3
+  },
+  {
+   "w": "arduous",
+   "pos": "adj",
+   "cluster": "difficult",
+   "opp": "easy",
+   "syn": [
+    "difficult",
+    "demanding"
+   ],
+   "ant": [
+    "easy"
+   ],
+   "phrase": "an arduous climb",
+   "level": 3
+  },
+  {
+   "w": "complex",
+   "pos": "adj",
+   "cluster": "difficult",
+   "opp": "easy",
+   "syn": [
+    "complicated"
+   ],
+   "ant": [
+    "simple"
+   ],
+   "phrase": "a complex puzzle",
+   "level": 1
+  },
+  {
+   "w": "intricate",
+   "pos": "adj",
+   "cluster": "difficult",
+   "opp": "easy",
+   "syn": [
+    "complicated",
+    "elaborate"
+   ],
+   "ant": [
+    "simple"
+   ],
+   "phrase": "an intricate design",
+   "level": 2
+  },
+  {
+   "w": "effortless",
+   "pos": "adj",
+   "cluster": "easy",
+   "opp": "difficult",
+   "syn": [
+    "easy",
+    "simple"
+   ],
+   "ant": [
+    "difficult"
+   ],
+   "phrase": "an effortless victory",
+   "level": 1
+  },
+  {
+   "w": "elementary",
+   "pos": "adj",
+   "cluster": "easy",
+   "opp": "difficult",
+   "syn": [
+    "basic",
+    "simple"
+   ],
+   "ant": [
+    "advanced"
+   ],
+   "phrase": "an elementary mistake",
+   "level": 1
+  },
+  {
+   "w": "arid",
+   "pos": "adj",
+   "cluster": "dry",
+   "opp": "wet",
+   "syn": [
+    "dry",
+    "parched"
+   ],
+   "ant": [
+    "wet"
+   ],
+   "phrase": "an arid desert",
+   "level": 2
+  },
+  {
+   "w": "damp",
+   "pos": "adj",
+   "cluster": "wet",
+   "opp": "dry",
+   "syn": [
+    "moist",
+    "wet"
+   ],
+   "ant": [
+    "dry"
+   ],
+   "phrase": "a damp towel",
+   "level": 1
+  },
+  {
+   "w": "saturated",
+   "pos": "adj",
+   "cluster": "wet",
+   "opp": "dry",
+   "syn": [
+    "soaked",
+    "drenched"
+   ],
+   "ant": [
+    "dry"
+   ],
+   "phrase": "a saturated sponge",
+   "level": 2
+  },
+  {
+   "w": "vacant",
+   "pos": "adj",
+   "cluster": "empty",
+   "opp": "crowded",
+   "syn": [
+    "empty",
+    "unoccupied"
+   ],
+   "ant": [
+    "occupied"
+   ],
+   "phrase": "a vacant lot",
+   "level": 2
+  },
+  {
+   "w": "sparse",
+   "pos": "adj",
+   "cluster": "empty",
+   "opp": "crowded",
+   "syn": [
+    "scattered",
+    "thin"
+   ],
+   "ant": [
+    "dense"
+   ],
+   "phrase": "a sparse crowd",
+   "level": 2
+  },
+  {
+   "w": "congested",
+   "pos": "adj",
+   "cluster": "crowded",
+   "opp": "empty",
+   "syn": [
+    "crowded",
+    "jammed"
+   ],
+   "ant": [
+    "empty"
+   ],
+   "phrase": "a congested highway",
+   "level": 2
+  },
+  {
+   "w": "dense",
+   "pos": "adj",
+   "cluster": "crowded",
+   "opp": "empty",
+   "syn": [
+    "thick",
+    "packed"
+   ],
+   "ant": [
+    "sparse"
+   ],
+   "phrase": "a dense forest",
+   "level": 1
+  },
+  {
+   "w": "exquisite",
+   "pos": "adj",
+   "cluster": "beautiful",
+   "opp": "ugly",
+   "syn": [
+    "beautiful",
+    "lovely"
+   ],
+   "ant": [
+    "ugly"
+   ],
+   "phrase": "an exquisite necklace",
+   "level": 3
+  },
+  {
+   "w": "hideous",
+   "pos": "adj",
+   "cluster": "ugly",
+   "opp": "beautiful",
+   "syn": [
+    "ugly"
+   ],
+   "ant": [
+    "beautiful"
+   ],
+   "phrase": "a hideous mask",
+   "level": 1
+  },
+  {
+   "w": "proficient",
+   "pos": "adj",
+   "cluster": "skillful",
+   "opp": "clumsy",
+   "syn": [
+    "skilled",
+    "capable"
+   ],
+   "ant": [
+    "unskilled"
+   ],
+   "phrase": "a proficient typist",
+   "level": 3
+  },
+  {
+   "w": "adept",
+   "pos": "adj",
+   "cluster": "skillful",
+   "opp": "clumsy",
+   "syn": [
+    "skilled",
+    "capable"
+   ],
+   "ant": [
+    "unskilled"
+   ],
+   "phrase": "an adept climber",
+   "level": 3
+  },
+  {
+   "w": "awkward",
+   "pos": "adj",
+   "cluster": "clumsy",
+   "opp": "skillful",
+   "syn": [
+    "clumsy"
+   ],
+   "ant": [
+    "graceful"
+   ],
+   "phrase": "an awkward dancer",
+   "level": 1
+  },
+  {
+   "w": "inept",
+   "pos": "adj",
+   "cluster": "clumsy",
+   "opp": "skillful",
+   "syn": [
+    "unskilled",
+    "clumsy"
+   ],
+   "ant": [
+    "capable"
+   ],
+   "phrase": "an inept cook",
+   "level": 2
+  },
+  {
+   "w": "consistent",
+   "pos": "adj",
+   "cluster": "steady",
+   "opp": "changeable",
+   "syn": [
+    "steady",
+    "reliable"
+   ],
+   "ant": [
+    "irregular"
+   ],
+   "phrase": "a consistent effort",
+   "level": 2
+  },
+  {
+   "w": "steadfast",
+   "pos": "adj",
+   "cluster": "steady",
+   "opp": "changeable",
+   "syn": [
+    "loyal",
+    "faithful"
+   ],
+   "ant": [
+    "disloyal"
+   ],
+   "phrase": "a steadfast friend",
+   "level": 3
+  },
+  {
+   "w": "fickle",
+   "pos": "adj",
+   "cluster": "changeable",
+   "opp": "steady",
+   "syn": [
+    "changeable",
+    "flighty"
+   ],
+   "ant": [
+    "loyal"
+   ],
+   "phrase": "a fickle friend",
+   "level": 3
+  },
+  {
+   "w": "erratic",
+   "pos": "adj",
+   "cluster": "changeable",
+   "opp": "steady",
+   "syn": [
+    "unpredictable",
+    "irregular"
+   ],
+   "ant": [
+    "steady"
+   ],
+   "phrase": "erratic behavior",
+   "level": 3
+  },
+  {
+   "w": "hinder",
+   "pos": "verb",
+   "cluster": "hinder",
+   "opp": "help",
+   "syn": [
+    "block",
+    "obstruct"
+   ],
+   "ant": [
+    "help"
+   ],
+   "phrase": "to hinder progress",
+   "level": 2
+  },
+  {
+   "w": "impede",
+   "pos": "verb",
+   "cluster": "hinder",
+   "opp": "help",
+   "syn": [
+    "block",
+    "hamper"
+   ],
+   "ant": [
+    "assist"
+   ],
+   "phrase": "to impede traffic",
+   "level": 3
+  },
+  {
+   "w": "deter",
+   "pos": "verb",
+   "cluster": "hinder",
+   "opp": "help",
+   "syn": [
+    "discourage"
+   ],
+   "ant": [
+    "encourage"
+   ],
+   "phrase": "to deter crime",
+   "level": 2
+  },
+  {
+   "w": "aid",
+   "pos": "verb",
+   "cluster": "help",
+   "opp": "hinder",
+   "syn": [
+    "help",
+    "assist"
+   ],
+   "ant": [
+    "hinder"
+   ],
+   "phrase": "to aid a neighbor",
+   "level": 1
+  },
+  {
+   "w": "facilitate",
+   "pos": "verb",
+   "cluster": "help",
+   "opp": "hinder",
+   "syn": [
+    "ease",
+    "help"
+   ],
+   "ant": [
+    "block"
+   ],
+   "phrase": "to facilitate learning",
+   "level": 3
+  },
+  {
+   "w": "augment",
+   "pos": "verb",
+   "cluster": "increase",
+   "opp": "decrease",
+   "syn": [
+    "increase",
+    "enlarge"
+   ],
+   "ant": [
+    "decrease"
+   ],
+   "phrase": "to augment income",
+   "level": 3
+  },
+  {
+   "w": "expand",
+   "pos": "verb",
+   "cluster": "increase",
+   "opp": "decrease",
+   "syn": [
+    "grow",
+    "enlarge"
+   ],
+   "ant": [
+    "shrink"
+   ],
+   "phrase": "to expand a business",
+   "level": 1
+  },
+  {
+   "w": "amplify",
+   "pos": "verb",
+   "cluster": "increase",
+   "opp": "decrease",
+   "syn": [
+    "increase",
+    "magnify"
+   ],
+   "ant": [
+    "reduce"
+   ],
+   "phrase": "to amplify sound",
+   "level": 2
+  },
+  {
+   "w": "bolster",
+   "pos": "verb",
+   "cluster": "increase",
+   "opp": "decrease",
+   "syn": [
+    "strengthen",
+    "boost"
+   ],
+   "ant": [
+    "weaken"
+   ],
+   "phrase": "to bolster confidence",
+   "level": 3
+  },
+  {
+   "w": "enhance",
+   "pos": "verb",
+   "cluster": "increase",
+   "opp": "decrease",
+   "syn": [
+    "improve",
+    "upgrade"
+   ],
+   "ant": [
+    "worsen"
+   ],
+   "phrase": "to enhance flavor",
+   "level": 2
+  },
+  {
+   "w": "restore",
+   "pos": "verb",
+   "cluster": "increase",
+   "opp": "decrease",
+   "syn": [
+    "repair",
+    "renew"
+   ],
+   "ant": [
+    "ruin"
+   ],
+   "phrase": "to restore a painting",
+   "level": 1
+  },
+  {
+   "w": "diminish",
+   "pos": "verb",
+   "cluster": "decrease",
+   "opp": "increase",
+   "syn": [
+    "lessen",
+    "shrink"
+   ],
+   "ant": [
+    "increase"
+   ],
+   "phrase": "to diminish pain",
+   "level": 2
+  },
+  {
+   "w": "dwindle",
+   "pos": "verb",
+   "cluster": "decrease",
+   "opp": "increase",
+   "syn": [
+    "shrink",
+    "fade"
+   ],
+   "ant": [
+    "grow"
+   ],
+   "phrase": "to dwindle away",
+   "level": 2
+  },
+  {
+   "w": "deteriorate",
+   "pos": "verb",
+   "cluster": "decrease",
+   "opp": "increase",
+   "syn": [
+    "worsen",
+    "decay"
+   ],
+   "ant": [
+    "improve"
+   ],
+   "phrase": "to deteriorate quickly",
+   "level": 3
+  },
+  {
+   "w": "impair",
+   "pos": "verb",
+   "cluster": "decrease",
+   "opp": "increase",
+   "syn": [
+    "damage",
+    "harm"
+   ],
+   "ant": [
+    "improve"
+   ],
+   "phrase": "to impair vision",
+   "level": 3
+  },
+  {
+   "w": "devastate",
+   "pos": "verb",
+   "cluster": "decrease",
+   "opp": "increase",
+   "syn": [
+    "destroy",
+    "ruin"
+   ],
+   "ant": [
+    "rebuild"
+   ],
+   "phrase": "to devastate a town",
+   "level": 2
+  },
+  {
+   "w": "commence",
+   "pos": "verb",
+   "cluster": "begin",
+   "opp": "end",
+   "syn": [
+    "begin",
+    "start"
+   ],
+   "ant": [
+    "finish"
+   ],
+   "phrase": "to commence work",
+   "level": 2
+  },
+  {
+   "w": "initiate",
+   "pos": "verb",
+   "cluster": "begin",
+   "opp": "end",
+   "syn": [
+    "start",
+    "begin"
+   ],
+   "ant": [
+    "end"
+   ],
+   "phrase": "to initiate a conversation",
+   "level": 2
+  },
+  {
+   "w": "cease",
+   "pos": "verb",
+   "cluster": "end",
+   "opp": "begin",
+   "syn": [
+    "stop",
+    "end"
+   ],
+   "ant": [
+    "begin"
+   ],
+   "phrase": "to cease talking",
+   "level": 2
+  },
+  {
+   "w": "conclude",
+   "pos": "verb",
+   "cluster": "end",
+   "opp": "begin",
+   "syn": [
+    "finish",
+    "end"
+   ],
+   "ant": [
+    "start"
+   ],
+   "phrase": "to conclude a speech",
+   "level": 1
+  },
+  {
+   "w": "commend",
+   "pos": "verb",
+   "cluster": "praise",
+   "opp": "criticize",
+   "syn": [
+    "praise",
+    "compliment"
+   ],
+   "ant": [
+    "scold"
+   ],
+   "phrase": "to commend a student",
+   "level": 2
+  },
+  {
+   "w": "laud",
+   "pos": "verb",
+   "cluster": "praise",
+   "opp": "criticize",
+   "syn": [
+    "praise",
+    "applaud"
+   ],
+   "ant": [
+    "criticize"
+   ],
+   "phrase": "to laud a hero",
+   "level": 3
+  },
+  {
+   "w": "rebuke",
+   "pos": "verb",
+   "cluster": "criticize",
+   "opp": "praise",
+   "syn": [
+    "scold",
+    "criticize"
+   ],
+   "ant": [
+    "praise"
+   ],
+   "phrase": "to rebuke a child",
+   "level": 3
+  },
+  {
+   "w": "ridicule",
+   "pos": "verb",
+   "cluster": "criticize",
+   "opp": "praise",
+   "syn": [
+    "mock",
+    "taunt"
+   ],
+   "ant": [
+    "praise"
+   ],
+   "phrase": "to ridicule an idea",
+   "level": 1
+  },
+  {
+   "w": "concur",
+   "pos": "verb",
+   "cluster": "agree",
+   "opp": "oppose",
+   "syn": [
+    "agree"
+   ],
+   "ant": [
+    "disagree"
+   ],
+   "phrase": "to concur with friends",
+   "level": 3
+  },
+  {
+   "w": "consent",
+   "pos": "verb",
+   "cluster": "agree",
+   "opp": "oppose",
+   "syn": [
+    "agree",
+    "approve"
+   ],
+   "ant": [
+    "refuse"
+   ],
+   "phrase": "to consent at last",
+   "level": 2
+  },
+  {
+   "w": "comply",
+   "pos": "verb",
+   "cluster": "agree",
+   "opp": "oppose",
+   "syn": [
+    "obey",
+    "follow"
+   ],
+   "ant": [
+    "disobey"
+   ],
+   "phrase": "to comply with rules",
+   "level": 2
+  },
+  {
+   "w": "permit",
+   "pos": "verb",
+   "cluster": "agree",
+   "opp": "oppose",
+   "syn": [
+    "allow",
+    "let"
+   ],
+   "ant": [
+    "forbid"
+   ],
+   "phrase": "to permit entry",
+   "level": 1
+  },
+  {
+   "w": "defy",
+   "pos": "verb",
+   "cluster": "oppose",
+   "opp": "agree",
+   "syn": [
+    "disobey",
+    "resist"
+   ],
+   "ant": [
+    "obey"
+   ],
+   "phrase": "to defy orders",
+   "level": 2
+  },
+  {
+   "w": "contradict",
+   "pos": "verb",
+   "cluster": "oppose",
+   "opp": "agree",
+   "syn": [
+    "deny",
+    "challenge"
+   ],
+   "ant": [
+    "agree"
+   ],
+   "phrase": "to contradict a witness",
+   "level": 2
+  },
+  {
+   "w": "prohibit",
+   "pos": "verb",
+   "cluster": "oppose",
+   "opp": "agree",
+   "syn": [
+    "forbid",
+    "ban"
+   ],
+   "ant": [
+    "allow"
+   ],
+   "phrase": "to prohibit parking",
+   "level": 2
+  },
+  {
+   "w": "refute",
+   "pos": "verb",
+   "cluster": "oppose",
+   "opp": "agree",
+   "syn": [
+    "disprove",
+    "deny"
+   ],
+   "ant": [
+    "prove"
+   ],
+   "phrase": "to refute a claim",
+   "level": 3
+  },
+  {
+   "w": "accumulate",
+   "pos": "verb",
+   "cluster": "gather",
+   "opp": "separate",
+   "syn": [
+    "gather",
+    "collect"
+   ],
+   "ant": [
+    "scatter"
+   ],
+   "phrase": "to accumulate wealth",
+   "level": 2
+  },
+  {
+   "w": "acquire",
+   "pos": "verb",
+   "cluster": "gather",
+   "opp": "separate",
+   "syn": [
+    "get",
+    "obtain"
+   ],
+   "ant": [
+    "lose"
+   ],
+   "phrase": "to acquire a skill",
+   "level": 1
+  },
+  {
+   "w": "merge",
+   "pos": "verb",
+   "cluster": "gather",
+   "opp": "separate",
+   "syn": [
+    "combine",
+    "join"
+   ],
+   "ant": [
+    "separate"
+   ],
+   "phrase": "to merge lanes",
+   "level": 1
+  },
+  {
+   "w": "integrate",
+   "pos": "verb",
+   "cluster": "gather",
+   "opp": "separate",
+   "syn": [
+    "combine",
+    "blend"
+   ],
+   "ant": [
+    "separate"
+   ],
+   "phrase": "to integrate ideas",
+   "level": 2
+  },
+  {
+   "w": "disperse",
+   "pos": "verb",
+   "cluster": "separate",
+   "opp": "gather",
+   "syn": [
+    "scatter",
+    "spread"
+   ],
+   "ant": [
+    "gather"
+   ],
+   "phrase": "to disperse a crowd",
+   "level": 3
+  },
+  {
+   "w": "sever",
+   "pos": "verb",
+   "cluster": "separate",
+   "opp": "gather",
+   "syn": [
+    "cut",
+    "split"
+   ],
+   "ant": [
+    "join"
+   ],
+   "phrase": "to sever a rope",
+   "level": 2
+  },
+  {
+   "w": "isolate",
+   "pos": "verb",
+   "cluster": "separate",
+   "opp": "gather",
+   "syn": [
+    "separate",
+    "seclude"
+   ],
+   "ant": [
+    "unite"
+   ],
+   "phrase": "to isolate a patient",
+   "level": 2
+  },
+  {
+   "w": "depart",
+   "pos": "verb",
+   "cluster": "remove",
+   "opp": "keep",
+   "syn": [
+    "leave",
+    "exit"
+   ],
+   "ant": [
+    "arrive"
+   ],
+   "phrase": "to depart early",
+   "level": 1
+  },
+  {
+   "w": "abandon",
+   "pos": "verb",
+   "cluster": "remove",
+   "opp": "keep",
+   "syn": [
+    "desert",
+    "leave"
+   ],
+   "ant": [],
+   "phrase": "to abandon a ship",
+   "level": 1
+  },
+  {
+   "w": "relinquish",
+   "pos": "verb",
+   "cluster": "remove",
+   "opp": "keep",
+   "syn": [
+    "surrender",
+    "release"
+   ],
+   "ant": [],
+   "phrase": "to relinquish control",
+   "level": 3
+  },
+  {
+   "w": "linger",
+   "pos": "verb",
+   "cluster": "keep",
+   "opp": "remove",
+   "syn": [
+    "stay",
+    "remain"
+   ],
+   "ant": [
+    "leave"
+   ],
+   "phrase": "to linger outside",
+   "level": 2
+  },
+  {
+   "w": "evade",
+   "pos": "verb",
+   "cluster": "avoid",
+   "opp": "notice",
+   "syn": [
+    "avoid",
+    "dodge"
+   ],
+   "ant": [
+    "confront"
+   ],
+   "phrase": "to evade a question",
+   "level": 3
+  },
+  {
+   "w": "elude",
+   "pos": "verb",
+   "cluster": "avoid",
+   "opp": "notice",
+   "syn": [
+    "dodge",
+    "escape"
+   ],
+   "ant": [],
+   "phrase": "to elude capture",
+   "level": 3
+  },
+  {
+   "w": "shun",
+   "pos": "verb",
+   "cluster": "avoid",
+   "opp": "notice",
+   "syn": [
+    "avoid",
+    "snub"
+   ],
+   "ant": [
+    "welcome"
+   ],
+   "phrase": "to shun attention",
+   "level": 3
+  },
+  {
+   "w": "neglect",
+   "pos": "verb",
+   "cluster": "avoid",
+   "opp": "notice",
+   "syn": [
+    "ignore",
+    "overlook"
+   ],
+   "ant": [],
+   "phrase": "to neglect a garden",
+   "level": 1
+  },
+  {
+   "w": "disregard",
+   "pos": "verb",
+   "cluster": "avoid",
+   "opp": "notice",
+   "syn": [
+    "ignore",
+    "overlook"
+   ],
+   "ant": [
+    "notice"
+   ],
+   "phrase": "to disregard advice",
+   "level": 2
+  },
+  {
+   "w": "detect",
+   "pos": "verb",
+   "cluster": "notice",
+   "opp": "avoid",
+   "syn": [
+    "notice",
+    "spot"
+   ],
+   "ant": [
+    "miss"
+   ],
+   "phrase": "to detect smoke",
+   "level": 1
+  },
+  {
+   "w": "scrutinize",
+   "pos": "verb",
+   "cluster": "notice",
+   "opp": "avoid",
+   "syn": [
+    "examine",
+    "inspect"
+   ],
+   "ant": [
+    "ignore"
+   ],
+   "phrase": "to scrutinize a document",
+   "level": 3
+  },
+  {
+   "w": "conceal",
+   "pos": "verb",
+   "cluster": "hide",
+   "opp": "reveal",
+   "syn": [
+    "hide",
+    "cover"
+   ],
+   "ant": [
+    "reveal"
+   ],
+   "phrase": "to conceal evidence",
+   "level": 2
+  },
+  {
+   "w": "disclose",
+   "pos": "verb",
+   "cluster": "reveal",
+   "opp": "hide",
+   "syn": [
+    "reveal",
+    "tell"
+   ],
+   "ant": [
+    "hide"
+   ],
+   "phrase": "to disclose a secret",
+   "level": 2
+  },
+  {
+   "w": "expose",
+   "pos": "verb",
+   "cluster": "reveal",
+   "opp": "hide",
+   "syn": [
+    "uncover",
+    "reveal"
+   ],
+   "ant": [
+    "hide"
+   ],
+   "phrase": "to expose a lie",
+   "level": 1
+  },
+  {
+   "w": "ponder",
+   "pos": "verb",
+   "cluster": "think",
+   "opp": null,
+   "syn": [
+    "consider",
+    "think"
+   ],
+   "ant": [],
+   "phrase": "to ponder a question",
+   "level": 2
+  },
+  {
+   "w": "contemplate",
+   "pos": "verb",
+   "cluster": "think",
+   "opp": null,
+   "syn": [
+    "consider",
+    "weigh"
+   ],
+   "ant": [],
+   "phrase": "to contemplate a move",
+   "level": 3
+  },
+  {
+   "w": "cherish",
+   "pos": "verb",
+   "cluster": "love",
+   "opp": "hate",
+   "syn": [
+    "love",
+    "adore"
+   ],
+   "ant": [
+    "hate"
+   ],
+   "phrase": "to cherish a memory",
+   "level": 1
+  },
+  {
+   "w": "revere",
+   "pos": "verb",
+   "cluster": "love",
+   "opp": "hate",
+   "syn": [
+    "respect",
+    "admire"
+   ],
+   "ant": [
+    "despise"
+   ],
+   "phrase": "to revere an elder",
+   "level": 3
+  },
+  {
+   "w": "detest",
+   "pos": "verb",
+   "cluster": "hate",
+   "opp": "love",
+   "syn": [
+    "hate",
+    "dislike"
+   ],
+   "ant": [
+    "love"
+   ],
+   "phrase": "to detest lying",
+   "level": 2
+  },
+  {
+   "w": "irritate",
+   "pos": "verb",
+   "cluster": "annoy",
+   "opp": "soothe",
+   "syn": [
+    "annoy",
+    "bother"
+   ],
+   "ant": [
+    "soothe"
+   ],
+   "phrase": "to irritate a neighbor",
+   "level": 1
+  },
+  {
+   "w": "provoke",
+   "pos": "verb",
+   "cluster": "annoy",
+   "opp": "soothe",
+   "syn": [
+    "anger",
+    "enrage"
+   ],
+   "ant": [
+    "calm"
+   ],
+   "phrase": "to provoke an argument",
+   "level": 2
+  },
+  {
+   "w": "soothe",
+   "pos": "verb",
+   "cluster": "soothe",
+   "opp": "annoy",
+   "syn": [
+    "calm",
+    "comfort"
+   ],
+   "ant": [
+    "upset"
+   ],
+   "phrase": "to soothe a baby",
+   "level": 1
+  },
+  {
+   "w": "pacify",
+   "pos": "verb",
+   "cluster": "soothe",
+   "opp": "annoy",
+   "syn": [
+    "calm",
+    "settle"
+   ],
+   "ant": [
+    "anger"
+   ],
+   "phrase": "to pacify a crowd",
+   "level": 3
+  },
+  {
+   "w": "bewilder",
+   "pos": "verb",
+   "cluster": "confuse",
+   "opp": "explain",
+   "syn": [
+    "confuse",
+    "puzzle"
+   ],
+   "ant": [],
+   "phrase": "to bewilder a visitor",
+   "level": 2
+  },
+  {
+   "w": "baffle",
+   "pos": "verb",
+   "cluster": "confuse",
+   "opp": "explain",
+   "syn": [
+    "puzzle",
+    "stump"
+   ],
+   "ant": [],
+   "phrase": "to baffle experts",
+   "level": 2
+  },
+  {
+   "w": "clarify",
+   "pos": "verb",
+   "cluster": "explain",
+   "opp": "confuse",
+   "syn": [
+    "explain",
+    "simplify"
+   ],
+   "ant": [
+    "confuse"
+   ],
+   "phrase": "to clarify a rule",
+   "level": 2
+  },
+  {
+   "w": "conquer",
+   "pos": "verb",
+   "cluster": "defeat",
+   "opp": null,
+   "syn": [
+    "defeat",
+    "overcome"
+   ],
+   "ant": [],
+   "phrase": "to conquer a fear",
+   "level": 1
+  },
+  {
+   "w": "alter",
+   "pos": "verb",
+   "cluster": "change",
+   "opp": "keep",
+   "syn": [
+    "change",
+    "adjust"
+   ],
+   "ant": [
+    "preserve"
+   ],
+   "phrase": "to alter a recipe",
+   "level": 1
+  },
+  {
+   "w": "modify",
+   "pos": "verb",
+   "cluster": "change",
+   "opp": "keep",
+   "syn": [
+    "change",
+    "adjust"
+   ],
+   "ant": [],
+   "phrase": "to modify a design",
+   "level": 1
+  },
+  {
+   "w": "preserve",
+   "pos": "verb",
+   "cluster": "keep",
+   "opp": "remove",
+   "syn": [
+    "protect",
+    "save"
+   ],
+   "ant": [],
+   "phrase": "to preserve wildlife",
+   "level": 1
+  },
+  {
+   "w": "retain",
+   "pos": "verb",
+   "cluster": "keep",
+   "opp": "remove",
+   "syn": [
+    "keep",
+    "hold"
+   ],
+   "ant": [
+    "lose"
+   ],
+   "phrase": "to retain heat",
+   "level": 2
+  },
+  {
+   "w": "discard",
+   "pos": "verb",
+   "cluster": "remove",
+   "opp": "keep",
+   "syn": [
+    "toss",
+    "dump"
+   ],
+   "ant": [
+    "keep"
+   ],
+   "phrase": "to discard trash",
+   "level": 1
+  },
+  {
+   "w": "omit",
+   "pos": "verb",
+   "cluster": "remove",
+   "opp": "keep",
+   "syn": [
+    "drop",
+    "skip"
+   ],
+   "ant": [
+    "include"
+   ],
+   "phrase": "to omit a detail",
+   "level": 2
+  },
+  {
+   "w": "postpone",
+   "pos": "verb",
+   "cluster": "delay",
+   "opp": "hurry",
+   "syn": [
+    "delay"
+   ],
+   "ant": [],
+   "phrase": "to postpone a game",
+   "level": 1
+  },
+  {
+   "w": "procrastinate",
+   "pos": "verb",
+   "cluster": "delay",
+   "opp": "hurry",
+   "syn": [
+    "delay",
+    "dawdle"
+   ],
+   "ant": [],
+   "phrase": "to procrastinate again",
+   "level": 2
+  },
+  {
+   "w": "hesitate",
+   "pos": "verb",
+   "cluster": "delay",
+   "opp": "hurry",
+   "syn": [
+    "waver",
+    "falter"
+   ],
+   "ant": [
+    "rush"
+   ],
+   "phrase": "to hesitate briefly",
+   "level": 1
+  },
+  {
+   "w": "hasten",
+   "pos": "verb",
+   "cluster": "hurry",
+   "opp": "delay",
+   "syn": [
+    "hurry",
+    "rush"
+   ],
+   "ant": [
+    "delay"
+   ],
+   "phrase": "to hasten home",
+   "level": 2
+  },
+  {
+   "w": "expedite",
+   "pos": "verb",
+   "cluster": "hurry",
+   "opp": "delay",
+   "syn": [
+    "quicken",
+    "speed"
+   ],
+   "ant": [
+    "delay"
+   ],
+   "phrase": "to expedite an order",
+   "level": 3
+  },
+  {
+   "w": "saunter",
+   "pos": "verb",
+   "cluster": "walk",
+   "opp": null,
+   "syn": [
+    "stroll",
+    "amble"
+   ],
+   "ant": [],
+   "phrase": "to saunter along",
+   "level": 3
+  },
+  {
+   "w": "trudge",
+   "pos": "verb",
+   "cluster": "walk",
+   "opp": null,
+   "syn": [
+    "plod",
+    "slog"
+   ],
+   "ant": [],
+   "phrase": "to trudge uphill",
+   "level": 2
+  },
+  {
+   "w": "meander",
+   "pos": "verb",
+   "cluster": "walk",
+   "opp": null,
+   "syn": [
+    "wander",
+    "roam"
+   ],
+   "ant": [],
+   "phrase": "to meander through town",
+   "level": 2
+  },
+  {
+   "w": "novice",
+   "pos": "noun",
+   "cluster": "beginner",
+   "opp": "expert",
+   "syn": [
+    "beginner",
+    "newcomer"
+   ],
+   "ant": [
+    "expert"
+   ],
+   "phrase": "a novice skier",
+   "level": 1
+  },
+  {
+   "w": "apprentice",
+   "pos": "noun",
+   "cluster": "beginner",
+   "opp": "expert",
+   "syn": [
+    "trainee",
+    "learner"
+   ],
+   "ant": [],
+   "phrase": "an apprentice carpenter",
+   "level": 2
+  },
+  {
+   "w": "veteran",
+   "pos": "noun",
+   "cluster": "expert",
+   "opp": "beginner",
+   "syn": [
+    "expert"
+   ],
+   "ant": [
+    "beginner"
+   ],
+   "phrase": "a veteran pilot",
+   "level": 1
+  },
+  {
+   "w": "ally",
+   "pos": "noun",
+   "cluster": "friend",
+   "opp": "enemy",
+   "syn": [
+    "supporter",
+    "partner"
+   ],
+   "ant": [
+    "enemy"
+   ],
+   "phrase": "a loyal ally",
+   "level": 1
+  },
+  {
+   "w": "adversary",
+   "pos": "noun",
+   "cluster": "enemy",
+   "opp": "friend",
+   "syn": [
+    "enemy",
+    "opponent"
+   ],
+   "ant": [
+    "ally"
+   ],
+   "phrase": "a fierce adversary",
+   "level": 2
+  },
+  {
+   "w": "foe",
+   "pos": "noun",
+   "cluster": "enemy",
+   "opp": "friend",
+   "syn": [
+    "enemy"
+   ],
+   "ant": [
+    "friend"
+   ],
+   "phrase": "an old foe",
+   "level": 1
+  },
+  {
+   "w": "adversity",
+   "pos": "noun",
+   "cluster": "trouble",
+   "opp": "benefit",
+   "syn": [
+    "hardship",
+    "misfortune"
+   ],
+   "ant": [],
+   "phrase": "great adversity",
+   "level": 3
+  },
+  {
+   "w": "calamity",
+   "pos": "noun",
+   "cluster": "trouble",
+   "opp": "benefit",
+   "syn": [
+    "disaster",
+    "catastrophe"
+   ],
+   "ant": [
+    "blessing"
+   ],
+   "phrase": "a sudden calamity",
+   "level": 3
+  },
+  {
+   "w": "asset",
+   "pos": "noun",
+   "cluster": "benefit",
+   "opp": "trouble",
+   "syn": [
+    "advantage",
+    "benefit"
+   ],
+   "ant": [
+    "drawback"
+   ],
+   "phrase": "a valuable asset",
+   "level": 2
+  },
+  {
+   "w": "boon",
+   "pos": "noun",
+   "cluster": "benefit",
+   "opp": "trouble",
+   "syn": [
+    "blessing",
+    "benefit"
+   ],
+   "ant": [
+    "curse"
+   ],
+   "phrase": "a welcome boon",
+   "level": 3
+  },
+  {
+   "w": "surplus",
+   "pos": "noun",
+   "cluster": "plenty",
+   "opp": "shortage",
+   "syn": [
+    "excess",
+    "extra"
+   ],
+   "ant": [
+    "shortage"
+   ],
+   "phrase": "a grain surplus",
+   "level": 2
+  },
+  {
+   "w": "scarcity",
+   "pos": "noun",
+   "cluster": "shortage",
+   "opp": "plenty",
+   "syn": [
+    "shortage",
+    "lack"
+   ],
+   "ant": [
+    "abundance"
+   ],
+   "phrase": "water scarcity",
+   "level": 2
+  },
+  {
+   "w": "deficit",
+   "pos": "noun",
+   "cluster": "shortage",
+   "opp": "plenty",
+   "syn": [
+    "shortage",
+    "shortfall"
+   ],
+   "ant": [
+    "surplus"
+   ],
+   "phrase": "a budget deficit",
+   "level": 2
+  },
+  {
+   "w": "wrath",
+   "pos": "noun",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "anger",
+    "rage"
+   ],
+   "ant": [],
+   "phrase": "terrible wrath",
+   "level": 2
+  },
+  {
+   "w": "animosity",
+   "pos": "noun",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "hatred",
+    "dislike"
+   ],
+   "ant": [
+    "friendship"
+   ],
+   "phrase": "bitter animosity",
+   "level": 3
+  },
+  {
+   "w": "malice",
+   "pos": "noun",
+   "cluster": "unkind",
+   "opp": "kind",
+   "syn": [
+    "spite",
+    "hatred"
+   ],
+   "ant": [
+    "kindness"
+   ],
+   "phrase": "an act of malice",
+   "level": 2
+  },
+  {
+   "w": "compassion",
+   "pos": "noun",
+   "cluster": "kind",
+   "opp": "unkind",
+   "syn": [
+    "sympathy",
+    "pity"
+   ],
+   "ant": [
+    "cruelty"
+   ],
+   "phrase": "deep compassion",
+   "level": 1
+  },
+  {
+   "w": "empathy",
+   "pos": "noun",
+   "cluster": "kind",
+   "opp": "unkind",
+   "syn": [
+    "sympathy",
+    "compassion"
+   ],
+   "ant": [],
+   "phrase": "genuine empathy",
+   "level": 2
+  },
+  {
+   "w": "bliss",
+   "pos": "noun",
+   "cluster": "happy",
+   "opp": "sad",
+   "syn": [
+    "joy",
+    "happiness"
+   ],
+   "ant": [
+    "misery"
+   ],
+   "phrase": "pure bliss",
+   "level": 2
+  },
+  {
+   "w": "glee",
+   "pos": "noun",
+   "cluster": "happy",
+   "opp": "sad",
+   "syn": [
+    "delight",
+    "joy"
+   ],
+   "ant": [
+    "sorrow"
+   ],
+   "phrase": "childish glee",
+   "level": 1
+  },
+  {
+   "w": "grief",
+   "pos": "noun",
+   "cluster": "sad",
+   "opp": "happy",
+   "syn": [
+    "sorrow",
+    "sadness"
+   ],
+   "ant": [
+    "joy"
+   ],
+   "phrase": "deep grief",
+   "level": 1
+  },
+  {
+   "w": "anguish",
+   "pos": "noun",
+   "cluster": "sad",
+   "opp": "happy",
+   "syn": [
+    "agony",
+    "suffering"
+   ],
+   "ant": [],
+   "phrase": "a cry of anguish",
+   "level": 3
+  },
+  {
+   "w": "remorse",
+   "pos": "noun",
+   "cluster": "sad",
+   "opp": "happy",
+   "syn": [
+    "regret",
+    "sorrow"
+   ],
+   "ant": [],
+   "phrase": "sincere remorse",
+   "level": 3
+  },
+  {
+   "w": "dread",
+   "pos": "noun",
+   "cluster": "timid",
+   "opp": "bold",
+   "syn": [
+    "fear",
+    "terror"
+   ],
+   "ant": [],
+   "phrase": "a feeling of dread",
+   "level": 2
+  },
+  {
+   "w": "valor",
+   "pos": "noun",
+   "cluster": "bold",
+   "opp": "timid",
+   "syn": [
+    "bravery",
+    "courage"
+   ],
+   "ant": [
+    "cowardice"
+   ],
+   "phrase": "a medal for valor",
+   "level": 2
+  },
+  {
+   "w": "falsehood",
+   "pos": "noun",
+   "cluster": "dishonest",
+   "opp": "honest",
+   "syn": [
+    "lie",
+    "untruth"
+   ],
+   "ant": [
+    "truth"
+   ],
+   "phrase": "a deliberate falsehood",
+   "level": 2
+  },
+  {
+   "w": "hoax",
+   "pos": "noun",
+   "cluster": "dishonest",
+   "opp": "honest",
+   "syn": [
+    "trick",
+    "fraud"
+   ],
+   "ant": [],
+   "phrase": "an elaborate hoax",
+   "level": 2
+  },
+  {
+   "w": "integrity",
+   "pos": "noun",
+   "cluster": "honest",
+   "opp": "dishonest",
+   "syn": [
+    "honesty",
+    "decency"
+   ],
+   "ant": [
+    "dishonesty"
+   ],
+   "phrase": "personal integrity",
+   "level": 2
+  },
+  {
+   "w": "candor",
+   "pos": "noun",
+   "cluster": "honest",
+   "opp": "dishonest",
+   "syn": [
+    "honesty",
+    "frankness"
+   ],
+   "ant": [
+    "dishonesty"
+   ],
+   "phrase": "refreshing candor",
+   "level": 3
+  },
+  {
+   "w": "prestige",
+   "pos": "noun",
+   "cluster": "honor",
+   "opp": "shame",
+   "syn": [
+    "status",
+    "honor"
+   ],
+   "ant": [],
+   "phrase": "great prestige",
+   "level": 3
+  },
+  {
+   "w": "disgrace",
+   "pos": "noun",
+   "cluster": "shame",
+   "opp": "honor",
+   "syn": [
+    "shame",
+    "dishonor"
+   ],
+   "ant": [
+    "honor"
+   ],
+   "phrase": "a public disgrace",
+   "level": 2
+  },
+  {
+   "w": "clamor",
+   "pos": "noun",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "noise",
+    "uproar"
+   ],
+   "ant": [
+    "silence"
+   ],
+   "phrase": "a loud clamor",
+   "level": 3
+  },
+  {
+   "w": "turmoil",
+   "pos": "noun",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "chaos",
+    "confusion"
+   ],
+   "ant": [
+    "calm"
+   ],
+   "phrase": "a time of turmoil",
+   "level": 2
+  },
+  {
+   "w": "strife",
+   "pos": "noun",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "conflict",
+    "fighting"
+   ],
+   "ant": [
+    "peace"
+   ],
+   "phrase": "bitter strife",
+   "level": 3
+  },
+  {
+   "w": "commotion",
+   "pos": "noun",
+   "cluster": "agitated",
+   "opp": "calm",
+   "syn": [
+    "disturbance",
+    "fuss"
+   ],
+   "ant": [],
+   "phrase": "a noisy commotion",
+   "level": 1
+  },
+  {
+   "w": "tranquility",
+   "pos": "noun",
+   "cluster": "calm",
+   "opp": "agitated",
+   "syn": [
+    "peace",
+    "calm"
+   ],
+   "ant": [
+    "turmoil"
+   ],
+   "phrase": "perfect tranquility",
+   "level": 2
+  },
+  {
+   "w": "harmony",
+   "pos": "noun",
+   "cluster": "calm",
+   "opp": "agitated",
+   "syn": [
+    "agreement",
+    "unity"
+   ],
+   "ant": [
+    "conflict"
+   ],
+   "phrase": "family harmony",
+   "level": 1
+  },
+  {
+   "w": "truce",
+   "pos": "noun",
+   "cluster": "calm",
+   "opp": "agitated",
+   "syn": [
+    "ceasefire",
+    "peace"
+   ],
+   "ant": [
+    "war"
+   ],
+   "phrase": "a temporary truce",
+   "level": 2
+  },
+  {
+   "w": "fragment",
+   "pos": "noun",
+   "cluster": "piece",
+   "opp": null,
+   "syn": [
+    "piece",
+    "bit"
+   ],
+   "ant": [
+    "whole"
+   ],
+   "phrase": "a pottery fragment",
+   "level": 1
+  },
+  {
+   "w": "excerpt",
+   "pos": "noun",
+   "cluster": "piece",
+   "opp": null,
+   "syn": [
+    "extract",
+    "selection"
+   ],
+   "ant": [],
+   "phrase": "a book excerpt",
+   "level": 2
+  },
+  {
+   "w": "summit",
+   "pos": "noun",
+   "cluster": "top",
+   "opp": "bottom",
+   "syn": [
+    "peak",
+    "top"
+   ],
+   "ant": [
+    "base"
+   ],
+   "phrase": "a mountain summit",
+   "level": 1
+  },
+  {
+   "w": "pinnacle",
+   "pos": "noun",
+   "cluster": "top",
+   "opp": "bottom",
+   "syn": [
+    "peak",
+    "height"
+   ],
+   "ant": [
+    "bottom"
+   ],
+   "phrase": "a career pinnacle",
+   "level": 2
+  },
+  {
+   "w": "voyage",
+   "pos": "noun",
+   "cluster": "journey",
+   "opp": null,
+   "syn": [
+    "journey",
+    "trip"
+   ],
+   "ant": [],
+   "phrase": "a long voyage",
+   "level": 1
+  },
+  {
+   "w": "expedition",
+   "pos": "noun",
+   "cluster": "journey",
+   "opp": null,
+   "syn": [
+    "journey",
+    "trek"
+   ],
+   "ant": [],
+   "phrase": "a polar expedition",
+   "level": 1
+  },
+  {
+   "w": "excursion",
+   "pos": "noun",
+   "cluster": "journey",
+   "opp": null,
+   "syn": [
+    "outing",
+    "trip"
+   ],
+   "ant": [],
+   "phrase": "a weekend excursion",
+   "level": 2
+  },
+  {
+   "w": "dwelling",
+   "pos": "noun",
+   "cluster": "home",
+   "opp": null,
+   "syn": [
+    "home",
+    "house"
+   ],
+   "ant": [],
+   "phrase": "a humble dwelling",
+   "level": 2
+  },
+  {
+   "w": "refuge",
+   "pos": "noun",
+   "cluster": "home",
+   "opp": null,
+   "syn": [
+    "shelter",
+    "hideaway"
+   ],
+   "ant": [],
+   "phrase": "a safe refuge",
+   "level": 1
+  },
+  {
+   "w": "sanctuary",
+   "pos": "noun",
+   "cluster": "home",
+   "opp": null,
+   "syn": [
+    "shelter",
+    "haven"
+   ],
+   "ant": [],
+   "phrase": "a wildlife sanctuary",
+   "level": 2
+  },
+  {
+   "w": "blunder",
+   "pos": "noun",
+   "cluster": "mistake",
+   "opp": null,
+   "syn": [
+    "mistake",
+    "error"
+   ],
+   "ant": [],
+   "phrase": "a costly blunder",
+   "level": 1
+  },
+  {
+   "w": "flaw",
+   "pos": "noun",
+   "cluster": "mistake",
+   "opp": null,
+   "syn": [
+    "fault",
+    "defect"
+   ],
+   "ant": [],
+   "phrase": "a hidden flaw",
+   "level": 1
+  },
+  {
+   "w": "aptitude",
+   "pos": "noun",
+   "cluster": "talent",
+   "opp": null,
+   "syn": [
+    "talent",
+    "ability"
+   ],
+   "ant": [],
+   "phrase": "a natural aptitude",
+   "level": 2
+  },
+  {
+   "w": "knack",
+   "pos": "noun",
+   "cluster": "talent",
+   "opp": null,
+   "syn": [
+    "talent",
+    "skill"
+   ],
+   "ant": [],
+   "phrase": "a knack for drawing",
+   "level": 1
+  },
+  {
+   "w": "prowess",
+   "pos": "noun",
+   "cluster": "talent",
+   "opp": null,
+   "syn": [
+    "skill",
+    "expertise"
+   ],
+   "ant": [],
+   "phrase": "athletic prowess",
+   "level": 3
+  }
+ ],
+ "analogies": [
+  {
+   "relation": "worn on",
+   "explain": "You wear a {a} on your {b}.",
+   "pairs": [
+    [
+     "glove",
+     "hand"
+    ],
+    [
+     "sock",
+     "foot"
+    ],
+    [
+     "hat",
+     "head"
+    ],
+    [
+     "belt",
+     "waist"
+    ],
+    [
+     "scarf",
+     "neck"
+    ],
+    [
+     "ring",
+     "finger"
+    ],
+    [
+     "mask",
+     "face"
+    ]
+   ]
+  },
+  {
+   "relation": "animal and its young",
+   "explain": "A young {a} is called a {b}.",
+   "pairs": [
+    [
+     "cat",
+     "kitten"
+    ],
+    [
+     "dog",
+     "puppy"
+    ],
+    [
+     "cow",
+     "calf"
+    ],
+    [
+     "sheep",
+     "lamb"
+    ],
+    [
+     "horse",
+     "foal"
+    ],
+    [
+     "duck",
+     "duckling"
+    ],
+    [
+     "goat",
+     "kid"
+    ],
+    [
+     "deer",
+     "fawn"
+    ]
+   ]
+  },
+  {
+   "relation": "animal and its home",
+   "explain": "A {a} lives in a {b}.",
+   "pairs": [
+    [
+     "bee",
+     "hive"
+    ],
+    [
+     "bird",
+     "nest"
+    ],
+    [
+     "bear",
+     "den"
+    ],
+    [
+     "pig",
+     "sty"
+    ],
+    [
+     "horse",
+     "stable"
+    ],
+    [
+     "spider",
+     "web"
+    ],
+    [
+     "rabbit",
+     "burrow"
+    ]
+   ]
+  },
+  {
+   "relation": "animals and their group",
+   "explain": "A {b} is a group of {a}.",
+   "pairs": [
+    [
+     "wolves",
+     "pack"
+    ],
+    [
+     "fish",
+     "school"
+    ],
+    [
+     "cattle",
+     "herd"
+    ],
+    [
+     "bees",
+     "swarm"
+    ],
+    [
+     "lions",
+     "pride"
+    ],
+    [
+     "geese",
+     "flock"
+    ]
+   ]
+  },
+  {
+   "relation": "worker and workplace",
+   "explain": "A {a} works in a {b}.",
+   "pairs": [
+    [
+     "chef",
+     "kitchen"
+    ],
+    [
+     "teacher",
+     "classroom"
+    ],
+    [
+     "judge",
+     "courtroom"
+    ],
+    [
+     "pilot",
+     "cockpit"
+    ],
+    [
+     "scientist",
+     "laboratory"
+    ],
+    [
+     "miner",
+     "mine"
+    ],
+    [
+     "librarian",
+     "library"
+    ]
+   ]
+  },
+  {
+   "relation": "tool and its user",
+   "explain": "A {b} uses a {a}.",
+   "pairs": [
+    [
+     "hammer",
+     "carpenter"
+    ],
+    [
+     "scalpel",
+     "surgeon"
+    ],
+    [
+     "brush",
+     "painter"
+    ],
+    [
+     "razor",
+     "barber"
+    ],
+    [
+     "whistle",
+     "referee"
+    ],
+    [
+     "camera",
+     "photographer"
+    ],
+    [
+     "baton",
+     "conductor"
+    ],
+    [
+     "plow",
+     "farmer"
+    ]
+   ]
+  },
+  {
+   "relation": "object and its function",
+   "explain": "You use a {a} to {b}.",
+   "pairs": [
+    [
+     "knife",
+     "cut"
+    ],
+    [
+     "pen",
+     "write"
+    ],
+    [
+     "shovel",
+     "dig"
+    ],
+    [
+     "broom",
+     "sweep"
+    ],
+    [
+     "scale",
+     "weigh"
+    ],
+    [
+     "needle",
+     "sew"
+    ],
+    [
+     "stove",
+     "cook"
+    ],
+    [
+     "towel",
+     "dry"
+    ]
+   ]
+  },
+  {
+   "relation": "part and whole",
+   "explain": "A {a} is part of a {b}.",
+   "pairs": [
+    [
+     "petal",
+     "flower"
+    ],
+    [
+     "page",
+     "book"
+    ],
+    [
+     "branch",
+     "tree"
+    ],
+    [
+     "sleeve",
+     "shirt"
+    ],
+    [
+     "rung",
+     "ladder"
+    ],
+    [
+     "chimney",
+     "house"
+    ],
+    [
+     "windshield",
+     "car"
+    ]
+   ]
+  },
+  {
+   "relation": "degree: adjective to stronger adjective",
+   "explain": "To be {b} is to be very {a}.",
+   "pairs": [
+    [
+     "warm",
+     "hot"
+    ],
+    [
+     "big",
+     "enormous"
+    ],
+    [
+     "small",
+     "tiny"
+    ],
+    [
+     "hungry",
+     "starving"
+    ],
+    [
+     "tired",
+     "exhausted"
+    ],
+    [
+     "angry",
+     "furious"
+    ],
+    [
+     "wet",
+     "soaked"
+    ],
+    [
+     "scared",
+     "terrified"
+    ]
+   ]
+  },
+  {
+   "relation": "degree: smaller to bigger thing",
+   "explain": "A {b} is like a {a}, only much bigger or stronger.",
+   "pairs": [
+    [
+     "breeze",
+     "gale"
+    ],
+    [
+     "drizzle",
+     "downpour"
+    ],
+    [
+     "hill",
+     "mountain"
+    ],
+    [
+     "pond",
+     "lake"
+    ],
+    [
+     "stream",
+     "river"
+    ],
+    [
+     "pebble",
+     "boulder"
+    ],
+    [
+     "cottage",
+     "mansion"
+    ]
+   ]
+  },
+  {
+   "relation": "synonyms (describing words)",
+   "explain": "The words {a} and {b} mean nearly the same thing.",
+   "pairs": [
+    [
+     "brave",
+     "courageous"
+    ],
+    [
+     "quick",
+     "rapid"
+    ],
+    [
+     "quiet",
+     "silent"
+    ],
+    [
+     "rich",
+     "wealthy"
+    ],
+    [
+     "smart",
+     "clever"
+    ],
+    [
+     "tired",
+     "weary"
+    ],
+    [
+     "honest",
+     "truthful"
+    ],
+    [
+     "odd",
+     "strange"
+    ]
+   ]
+  },
+  {
+   "relation": "synonyms (action words)",
+   "explain": "The words {a} and {b} mean nearly the same thing.",
+   "pairs": [
+    [
+     "begin",
+     "start"
+    ],
+    [
+     "help",
+     "assist"
+    ],
+    [
+     "buy",
+     "purchase"
+    ],
+    [
+     "choose",
+     "select"
+    ],
+    [
+     "fix",
+     "repair"
+    ],
+    [
+     "shut",
+     "close"
+    ],
+    [
+     "shout",
+     "yell"
+    ],
+    [
+     "hide",
+     "conceal"
+    ]
+   ]
+  },
+  {
+   "relation": "antonyms (describing words)",
+   "explain": "The words {a} and {b} are opposites.",
+   "pairs": [
+    [
+     "ancient",
+     "modern"
+    ],
+    [
+     "generous",
+     "stingy"
+    ],
+    [
+     "shallow",
+     "deep"
+    ],
+    [
+     "rough",
+     "smooth"
+    ],
+    [
+     "timid",
+     "bold"
+    ],
+    [
+     "scarce",
+     "plentiful"
+    ],
+    [
+     "rigid",
+     "flexible"
+    ],
+    [
+     "humble",
+     "proud"
+    ]
+   ]
+  },
+  {
+   "relation": "antonyms (action words)",
+   "explain": "The words {a} and {b} are opposites.",
+   "pairs": [
+    [
+     "expand",
+     "shrink"
+    ],
+    [
+     "arrive",
+     "depart"
+    ],
+    [
+     "accept",
+     "reject"
+    ],
+    [
+     "praise",
+     "criticize"
+    ],
+    [
+     "remember",
+     "forget"
+    ],
+    [
+     "create",
+     "destroy"
+    ],
+    [
+     "float",
+     "sink"
+    ],
+    [
+     "whisper",
+     "shout"
+    ]
+   ]
+  },
+  {
+   "relation": "material and product",
+   "explain": "You can make {b} from {a}.",
+   "pairs": [
+    [
+     "flour",
+     "bread"
+    ],
+    [
+     "wool",
+     "yarn"
+    ],
+    [
+     "grapes",
+     "raisins"
+    ],
+    [
+     "milk",
+     "cheese"
+    ],
+    [
+     "sand",
+     "glass"
+    ],
+    [
+     "tomatoes",
+     "ketchup"
+    ],
+    [
+     "trees",
+     "paper"
+    ]
+   ]
+  },
+  {
+   "relation": "unit and what it measures",
+   "explain": "The {a} is a unit used to measure {b}.",
+   "pairs": [
+    [
+     "pound",
+     "weight"
+    ],
+    [
+     "mile",
+     "distance"
+    ],
+    [
+     "degree",
+     "temperature"
+    ],
+    [
+     "hour",
+     "time"
+    ],
+    [
+     "gallon",
+     "volume"
+    ],
+    [
+     "acre",
+     "area"
+    ],
+    [
+     "decibel",
+     "loudness"
+    ]
+   ]
+  },
+  {
+   "relation": "instrument and what it shows",
+   "explain": "A {a} is used to find the {b}.",
+   "pairs": [
+    [
+     "thermometer",
+     "temperature"
+    ],
+    [
+     "clock",
+     "time"
+    ],
+    [
+     "scale",
+     "weight"
+    ],
+    [
+     "ruler",
+     "length"
+    ],
+    [
+     "speedometer",
+     "speed"
+    ],
+    [
+     "compass",
+     "direction"
+    ],
+    [
+     "calendar",
+     "date"
+    ]
+   ]
+  },
+  {
+   "relation": "member and category",
+   "explain": "The {a} is a kind of {b}.",
+   "pairs": [
+    [
+     "oak",
+     "tree"
+    ],
+    [
+     "salmon",
+     "fish"
+    ],
+    [
+     "eagle",
+     "bird"
+    ],
+    [
+     "beetle",
+     "insect"
+    ],
+    [
+     "tulip",
+     "flower"
+    ],
+    [
+     "cobra",
+     "snake"
+    ],
+    [
+     "poodle",
+     "dog"
+    ],
+    [
+     "carrot",
+     "vegetable"
+    ]
+   ]
+  },
+  {
+   "relation": "contents and container",
+   "explain": "A {b} is made to hold {a}.",
+   "pairs": [
+    [
+     "money",
+     "wallet"
+    ],
+    [
+     "flowers",
+     "vase"
+    ],
+    [
+     "arrows",
+     "quiver"
+    ],
+    [
+     "toothpaste",
+     "tube"
+    ],
+    [
+     "pickles",
+     "jar"
+    ],
+    [
+     "milk",
+     "carton"
+    ],
+    [
+     "clothes",
+     "suitcase"
+    ]
+   ]
+  },
+  {
+   "relation": "action and object",
+   "explain": "You {a} a {b}.",
+   "pairs": [
+    [
+     "ride",
+     "bicycle"
+    ],
+    [
+     "read",
+     "novel"
+    ],
+    [
+     "climb",
+     "ladder"
+    ],
+    [
+     "sing",
+     "song"
+    ],
+    [
+     "bake",
+     "cake"
+    ],
+    [
+     "fly",
+     "kite"
+    ],
+    [
+     "solve",
+     "puzzle"
+    ],
+    [
+     "sweep",
+     "floor"
+    ]
+   ]
+  },
+  {
+   "relation": "creator and creation",
+   "explain": "A {a} creates a {b}.",
+   "pairs": [
+    [
+     "poet",
+     "poem"
+    ],
+    [
+     "composer",
+     "symphony"
+    ],
+    [
+     "sculptor",
+     "statue"
+    ],
+    [
+     "painter",
+     "portrait"
+    ],
+    [
+     "tailor",
+     "suit"
+    ],
+    [
+     "baker",
+     "loaf"
+    ],
+    [
+     "novelist",
+     "novel"
+    ],
+    [
+     "carpenter",
+     "cabinet"
+    ]
+   ]
+  },
+  {
+   "relation": "sequence",
+   "explain": "In order, {b} comes right after {a}.",
+   "pairs": [
+    [
+     "spring",
+     "summer"
+    ],
+    [
+     "autumn",
+     "winter"
+    ],
+    [
+     "first",
+     "second"
+    ],
+    [
+     "breakfast",
+     "lunch"
+    ],
+    [
+     "morning",
+     "afternoon"
+    ],
+    [
+     "ten",
+     "eleven"
+    ],
+    [
+     "yesterday",
+     "today"
+    ]
+   ]
+  },
+  {
+   "relation": "cause and effect",
+   "explain": "Often, {a} leads to {b}.",
+   "pairs": [
+    [
+     "drought",
+     "famine"
+    ],
+    [
+     "humor",
+     "laughter"
+    ],
+    [
+     "infection",
+     "fever"
+    ],
+    [
+     "fire",
+     "smoke"
+    ],
+    [
+     "injury",
+     "pain"
+    ],
+    [
+     "practice",
+     "improvement"
+    ]
+   ]
+  },
+  {
+   "relation": "male and female animal",
+   "explain": "The {a} is the male and the {b} is the female of the same animal.",
+   "pairs": [
+    [
+     "rooster",
+     "hen"
+    ],
+    [
+     "bull",
+     "cow"
+    ],
+    [
+     "stallion",
+     "mare"
+    ],
+    [
+     "ram",
+     "ewe"
+    ],
+    [
+     "buck",
+     "doe"
+    ],
+    [
+     "gander",
+     "goose"
+    ]
+   ]
+  },
+  {
+   "relation": "animal and its sound",
+   "explain": "The sound a {a} makes is called a {b}.",
+   "pairs": [
+    [
+     "dog",
+     "bark"
+    ],
+    [
+     "cat",
+     "meow"
+    ],
+    [
+     "lion",
+     "roar"
+    ],
+    [
+     "crow",
+     "caw"
+    ],
+    [
+     "horse",
+     "neigh"
+    ],
+    [
+     "duck",
+     "quack"
+    ],
+    [
+     "cow",
+     "moo"
+    ],
+    [
+     "frog",
+     "croak"
+    ]
+   ]
+  },
+  {
+   "relation": "body part and what it does",
+   "explain": "You use your {a} to {b}.",
+   "pairs": [
+    [
+     "eyes",
+     "see"
+    ],
+    [
+     "ears",
+     "hear"
+    ],
+    [
+     "nose",
+     "smell"
+    ],
+    [
+     "tongue",
+     "taste"
+    ],
+    [
+     "teeth",
+     "chew"
+    ],
+    [
+     "legs",
+     "walk"
+    ],
+    [
+     "brain",
+     "think"
+    ]
+   ]
+  },
+  {
+   "relation": "place and activity",
+   "explain": "A {a} is a place where people {b}.",
+   "pairs": [
+    [
+     "kitchen",
+     "cook"
+    ],
+    [
+     "bedroom",
+     "sleep"
+    ],
+    [
+     "pool",
+     "swim"
+    ],
+    [
+     "store",
+     "shop"
+    ],
+    [
+     "rink",
+     "skate"
+    ],
+    [
+     "gym",
+     "exercise"
+    ],
+    [
+     "library",
+     "read"
+    ]
+   ]
+  },
+  {
+   "relation": "thing and its outer covering",
+   "explain": "For the {a}, the outer covering is the {b}.",
+   "pairs": [
+    [
+     "banana",
+     "peel"
+    ],
+    [
+     "tree",
+     "bark"
+    ],
+    [
+     "egg",
+     "shell"
+    ],
+    [
+     "fish",
+     "scales"
+    ],
+    [
+     "corn",
+     "husk"
+    ],
+    [
+     "bear",
+     "fur"
+    ],
+    [
+     "bird",
+     "feathers"
+    ]
+   ]
+  },
+  {
+   "relation": "shape and number of sides",
+   "explain": "Every {a} has exactly {b} sides.",
+   "pairs": [
+    [
+     "triangle",
+     "three"
+    ],
+    [
+     "square",
+     "four"
+    ],
+    [
+     "pentagon",
+     "five"
+    ],
+    [
+     "hexagon",
+     "six"
+    ],
+    [
+     "octagon",
+     "eight"
+    ],
+    [
+     "decagon",
+     "ten"
+    ]
+   ]
+  },
+  {
+   "relation": "science and what it studies",
+   "explain": "The science of {a} is the study of {b}.",
+   "pairs": [
+    [
+     "botany",
+     "plants"
+    ],
+    [
+     "zoology",
+     "animals"
+    ],
+    [
+     "astronomy",
+     "stars"
+    ],
+    [
+     "geology",
+     "rocks"
+    ],
+    [
+     "meteorology",
+     "weather"
+    ],
+    [
+     "oceanography",
+     "oceans"
+    ]
+   ]
+  },
+  {
+   "relation": "person and typical trait",
+   "explain": "A {a} is known for being {b}.",
+   "pairs": [
+    [
+     "hero",
+     "brave"
+    ],
+    [
+     "miser",
+     "stingy"
+    ],
+    [
+     "genius",
+     "brilliant"
+    ],
+    [
+     "coward",
+     "fearful"
+    ],
+    [
+     "liar",
+     "dishonest"
+    ],
+    [
+     "giant",
+     "huge"
+    ],
+    [
+     "clown",
+     "funny"
+    ]
+   ]
+  },
+  {
+   "relation": "condition and what is missing",
+   "explain": "To be {a} is to be without {b}.",
+   "pairs": [
+    [
+     "hungry",
+     "food"
+    ],
+    [
+     "thirsty",
+     "water"
+    ],
+    [
+     "poor",
+     "money"
+    ],
+    [
+     "bald",
+     "hair"
+    ],
+    [
+     "dark",
+     "light"
+    ],
+    [
+     "silent",
+     "sound"
+    ],
+    [
+     "weak",
+     "strength"
+    ]
+   ]
+  },
+  {
+   "relation": "tool and what it works on",
+   "explain": "A {a} is the tool made to work on a {b}.",
+   "pairs": [
+    [
+     "hammer",
+     "nail"
+    ],
+    [
+     "screwdriver",
+     "screw"
+    ],
+    [
+     "key",
+     "lock"
+    ],
+    [
+     "wrench",
+     "bolt"
+    ],
+    [
+     "saw",
+     "plank"
+    ],
+    [
+     "mop",
+     "floor"
+    ]
+   ]
+  },
+  {
+   "relation": "product and its source",
+   "explain": "We get {a} from the {b}.",
+   "pairs": [
+    [
+     "honey",
+     "bee"
+    ],
+    [
+     "wool",
+     "sheep"
+    ],
+    [
+     "milk",
+     "cow"
+    ],
+    [
+     "eggs",
+     "hen"
+    ],
+    [
+     "pearls",
+     "oyster"
+    ],
+    [
+     "pork",
+     "pig"
+    ]
+   ]
+  },
+  {
+   "relation": "body part and larger part",
+   "explain": "The {a} is part of the {b}.",
+   "pairs": [
+    [
+     "finger",
+     "hand"
+    ],
+    [
+     "toe",
+     "foot"
+    ],
+    [
+     "elbow",
+     "arm"
+    ],
+    [
+     "knee",
+     "leg"
+    ],
+    [
+     "pupil",
+     "eye"
+    ],
+    [
+     "nostril",
+     "nose"
+    ],
+    [
+     "lip",
+     "mouth"
+    ]
+   ]
+  }
+ ],
+ "classification": [
+  {
+   "category": "citrus fruits",
+   "members": [
+    "lemon",
+    "lime",
+    "orange",
+    "grapefruit",
+    "tangerine"
+   ],
+   "intruders": [
+    "banana",
+    "peach",
+    "cherry",
+    "grape"
+   ],
+   "explain": "{odd} is not a citrus fruit."
+  },
+  {
+   "category": "string instruments",
+   "members": [
+    "violin",
+    "cello",
+    "guitar",
+    "harp",
+    "banjo",
+    "viola"
+   ],
+   "intruders": [
+    "flute",
+    "trumpet",
+    "drum",
+    "clarinet"
+   ],
+   "explain": "{odd} is not a string instrument."
+  },
+  {
+   "category": "insects",
+   "members": [
+    "ant",
+    "beetle",
+    "wasp",
+    "moth",
+    "grasshopper",
+    "mosquito"
+   ],
+   "intruders": [
+    "spider",
+    "worm",
+    "snail",
+    "scorpion"
+   ],
+   "explain": "{odd} is not an insect; insects have six legs."
+  },
+  {
+   "category": "quadrilaterals",
+   "members": [
+    "square",
+    "rectangle",
+    "rhombus",
+    "trapezoid",
+    "parallelogram"
+   ],
+   "intruders": [
+    "triangle",
+    "pentagon",
+    "circle",
+    "hexagon"
+   ],
+   "explain": "{odd} is not a quadrilateral, a shape with four sides."
+  },
+  {
+   "category": "punctuation marks",
+   "members": [
+    "comma",
+    "period",
+    "colon",
+    "semicolon",
+    "apostrophe",
+    "hyphen"
+   ],
+   "intruders": [
+    "verb",
+    "noun",
+    "vowel",
+    "syllable"
+   ],
+   "explain": "{odd} is not a punctuation mark."
+  },
+  {
+   "category": "bones",
+   "members": [
+    "skull",
+    "rib",
+    "femur",
+    "pelvis",
+    "vertebra"
+   ],
+   "intruders": [
+    "heart",
+    "lung",
+    "liver",
+    "kidney"
+   ],
+   "explain": "{odd} is not a bone."
+  },
+  {
+   "category": "hand tools",
+   "members": [
+    "hammer",
+    "wrench",
+    "screwdriver",
+    "pliers",
+    "chisel",
+    "saw"
+   ],
+   "intruders": [
+    "nail",
+    "screw",
+    "bolt",
+    "plank"
+   ],
+   "explain": "{odd} is not a tool; it is something a tool works on."
+  },
+  {
+   "category": "mammals",
+   "members": [
+    "whale",
+    "bat",
+    "horse",
+    "squirrel",
+    "dolphin",
+    "rabbit"
+   ],
+   "intruders": [
+    "shark",
+    "lizard",
+    "eagle",
+    "frog"
+   ],
+   "explain": "{odd} is not a mammal."
+  },
+  {
+   "category": "reptiles",
+   "members": [
+    "lizard",
+    "turtle",
+    "crocodile",
+    "snake",
+    "alligator",
+    "iguana"
+   ],
+   "intruders": [
+    "frog",
+    "salamander",
+    "toad",
+    "robin"
+   ],
+   "explain": "{odd} is not a reptile."
+  },
+  {
+   "category": "birds",
+   "members": [
+    "robin",
+    "sparrow",
+    "eagle",
+    "owl",
+    "penguin",
+    "pelican"
+   ],
+   "intruders": [
+    "bat",
+    "butterfly",
+    "bee",
+    "dragonfly"
+   ],
+   "explain": "{odd} is not a bird, even though it can fly."
+  },
+  {
+   "category": "fish",
+   "members": [
+    "trout",
+    "salmon",
+    "tuna",
+    "cod",
+    "herring",
+    "shark"
+   ],
+   "intruders": [
+    "dolphin",
+    "whale",
+    "seal",
+    "otter"
+   ],
+   "explain": "{odd} is not a fish; it is a mammal."
+  },
+  {
+   "category": "root vegetables",
+   "members": [
+    "carrot",
+    "turnip",
+    "beet",
+    "radish",
+    "parsnip"
+   ],
+   "intruders": [
+    "lettuce",
+    "spinach",
+    "celery",
+    "cabbage"
+   ],
+   "explain": "{odd} is not a root vegetable; we eat its leaves or stalks."
+  },
+  {
+   "category": "metals",
+   "members": [
+    "iron",
+    "copper",
+    "silver",
+    "gold",
+    "aluminum",
+    "tin"
+   ],
+   "intruders": [
+    "granite",
+    "glass",
+    "plastic",
+    "wood"
+   ],
+   "explain": "{odd} is not a metal."
+  },
+  {
+   "category": "gemstones",
+   "members": [
+    "ruby",
+    "emerald",
+    "sapphire",
+    "diamond",
+    "opal",
+    "topaz"
+   ],
+   "intruders": [
+    "gold",
+    "silver",
+    "bronze",
+    "copper"
+   ],
+   "explain": "{odd} is not a gemstone; it is a metal."
+  },
+  {
+   "category": "grains",
+   "members": [
+    "wheat",
+    "rice",
+    "oats",
+    "barley",
+    "rye"
+   ],
+   "intruders": [
+    "potato",
+    "bean",
+    "apple",
+    "carrot"
+   ],
+   "explain": "{odd} is not a grain."
+  },
+  {
+   "category": "trees",
+   "members": [
+    "oak",
+    "maple",
+    "pine",
+    "birch",
+    "elm",
+    "willow"
+   ],
+   "intruders": [
+    "tulip",
+    "daisy",
+    "fern",
+    "ivy"
+   ],
+   "explain": "{odd} is not a tree."
+  },
+  {
+   "category": "flowers",
+   "members": [
+    "tulip",
+    "daisy",
+    "rose",
+    "lily",
+    "orchid",
+    "daffodil"
+   ],
+   "intruders": [
+    "oak",
+    "cedar",
+    "moss",
+    "fern"
+   ],
+   "explain": "{odd} is not a flower."
+  },
+  {
+   "category": "units of length",
+   "members": [
+    "inch",
+    "foot",
+    "yard",
+    "mile",
+    "meter",
+    "centimeter"
+   ],
+   "intruders": [
+    "pound",
+    "gallon",
+    "ounce",
+    "acre"
+   ],
+   "explain": "{odd} is not a unit of length."
+  },
+  {
+   "category": "units of time",
+   "members": [
+    "second",
+    "minute",
+    "hour",
+    "decade",
+    "century",
+    "week"
+   ],
+   "intruders": [
+    "mile",
+    "gram",
+    "liter",
+    "degree"
+   ],
+   "explain": "{odd} is not a unit of time."
+  },
+  {
+   "category": "wind instruments",
+   "members": [
+    "flute",
+    "clarinet",
+    "trumpet",
+    "trombone",
+    "saxophone",
+    "oboe"
+   ],
+   "intruders": [
+    "violin",
+    "drum",
+    "cello",
+    "harp"
+   ],
+   "explain": "{odd} is not a wind instrument; you do not blow into it."
+  },
+  {
+   "category": "parts of a book",
+   "members": [
+    "chapter",
+    "index",
+    "glossary",
+    "preface",
+    "page"
+   ],
+   "intruders": [
+    "headline",
+    "chorus",
+    "intermission"
+   ],
+   "explain": "{odd} is not a part of a book."
+  },
+  {
+   "category": "parts of a tree",
+   "members": [
+    "trunk",
+    "branch",
+    "root",
+    "bark",
+    "leaf",
+    "twig"
+   ],
+   "intruders": [
+    "nest",
+    "soil",
+    "pebble"
+   ],
+   "explain": "{odd} is not a part of a tree."
+  },
+  {
+   "category": "parts of a car",
+   "members": [
+    "engine",
+    "bumper",
+    "windshield",
+    "tire",
+    "hood",
+    "brake"
+   ],
+   "intruders": [
+    "sail",
+    "anchor",
+    "rudder",
+    "mast"
+   ],
+   "explain": "{odd} is not a part of a car; it is a part of a boat."
+  },
+  {
+   "category": "rooms in a house",
+   "members": [
+    "kitchen",
+    "bedroom",
+    "bathroom",
+    "pantry",
+    "attic",
+    "den"
+   ],
+   "intruders": [
+    "garden",
+    "driveway",
+    "sidewalk",
+    "fence"
+   ],
+   "explain": "{odd} is not a room in a house."
+  },
+  {
+   "category": "homes for people",
+   "members": [
+    "cabin",
+    "cottage",
+    "mansion",
+    "apartment",
+    "hut",
+    "bungalow"
+   ],
+   "intruders": [
+    "barn",
+    "garage",
+    "shed",
+    "warehouse"
+   ],
+   "explain": "{odd} is not a home for people to live in."
+  },
+  {
+   "category": "shades of red",
+   "members": [
+    "crimson",
+    "scarlet",
+    "maroon",
+    "burgundy",
+    "ruby"
+   ],
+   "intruders": [
+    "navy",
+    "teal",
+    "olive",
+    "indigo"
+   ],
+   "explain": "{odd} is not a shade of red."
+  },
+  {
+   "category": "ways to cook with heat",
+   "members": [
+    "bake",
+    "fry",
+    "boil",
+    "roast",
+    "grill",
+    "steam"
+   ],
+   "intruders": [
+    "chop",
+    "peel",
+    "slice",
+    "stir"
+   ],
+   "explain": "{odd} is not a way to cook food with heat."
+  },
+  {
+   "category": "footwear",
+   "members": [
+    "boot",
+    "sandal",
+    "sneaker",
+    "slipper",
+    "loafer",
+    "clog"
+   ],
+   "intruders": [
+    "glove",
+    "scarf",
+    "mitten",
+    "belt"
+   ],
+   "explain": "{odd} is not worn on the feet."
+  },
+  {
+   "category": "headwear",
+   "members": [
+    "cap",
+    "helmet",
+    "beret",
+    "bonnet",
+    "turban"
+   ],
+   "intruders": [
+    "glove",
+    "belt",
+    "sandal",
+    "vest"
+   ],
+   "explain": "{odd} is not worn on the head."
+  },
+  {
+   "category": "bodies of water",
+   "members": [
+    "lake",
+    "pond",
+    "river",
+    "ocean",
+    "stream",
+    "bay"
+   ],
+   "intruders": [
+    "island",
+    "desert",
+    "valley",
+    "canyon"
+   ],
+   "explain": "{odd} is not a body of water."
+  },
+  {
+   "category": "landforms",
+   "members": [
+    "mountain",
+    "valley",
+    "plateau",
+    "canyon",
+    "hill"
+   ],
+   "intruders": [
+    "lake",
+    "river",
+    "ocean",
+    "cloud"
+   ],
+   "explain": "{odd} is not a landform."
+  },
+  {
+   "category": "forms of precipitation",
+   "members": [
+    "rain",
+    "snow",
+    "sleet",
+    "hail",
+    "drizzle"
+   ],
+   "intruders": [
+    "wind",
+    "thunder",
+    "lightning"
+   ],
+   "explain": "{odd} is not a form of precipitation, water falling from the sky."
+  },
+  {
+   "category": "sports played with a ball",
+   "members": [
+    "soccer",
+    "tennis",
+    "baseball",
+    "basketball",
+    "volleyball",
+    "golf"
+   ],
+   "intruders": [
+    "swimming",
+    "wrestling",
+    "skiing",
+    "rowing"
+   ],
+   "explain": "{odd} is not a sport played with a ball."
+  },
+  {
+   "category": "boats",
+   "members": [
+    "canoe",
+    "kayak",
+    "yacht",
+    "raft",
+    "ferry",
+    "sailboat"
+   ],
+   "intruders": [
+    "wagon",
+    "sled",
+    "tractor",
+    "glider"
+   ],
+   "explain": "{odd} is not a boat."
+  },
+  {
+   "category": "writing tools",
+   "members": [
+    "pen",
+    "pencil",
+    "crayon",
+    "marker",
+    "chalk"
+   ],
+   "intruders": [
+    "eraser",
+    "ruler",
+    "stapler",
+    "scissors"
+   ],
+   "explain": "{odd} is not a tool for writing."
+  },
+  {
+   "category": "baby animals",
+   "members": [
+    "kitten",
+    "puppy",
+    "calf",
+    "foal",
+    "lamb",
+    "cub"
+   ],
+   "intruders": [
+    "hen",
+    "mare",
+    "stallion",
+    "rooster"
+   ],
+   "explain": "{odd} is not a baby animal; it is an adult."
+  },
+  {
+   "category": "wild cats",
+   "members": [
+    "lion",
+    "tiger",
+    "leopard",
+    "cheetah",
+    "jaguar",
+    "panther"
+   ],
+   "intruders": [
+    "wolf",
+    "hyena",
+    "fox",
+    "coyote"
+   ],
+   "explain": "{odd} is not a member of the cat family."
+  },
+  {
+   "category": "dairy products",
+   "members": [
+    "milk",
+    "cheese",
+    "butter",
+    "yogurt",
+    "cream"
+   ],
+   "intruders": [
+    "bread",
+    "juice",
+    "honey",
+    "rice"
+   ],
+   "explain": "{odd} is not a dairy product."
+  },
+  {
+   "category": "nuts",
+   "members": [
+    "almond",
+    "walnut",
+    "pecan",
+    "cashew",
+    "hazelnut"
+   ],
+   "intruders": [
+    "raisin",
+    "olive",
+    "cherry"
+   ],
+   "explain": "{odd} is not a nut."
+  },
+  {
+   "category": "herbs",
+   "members": [
+    "basil",
+    "oregano",
+    "thyme",
+    "parsley",
+    "mint",
+    "rosemary"
+   ],
+   "intruders": [
+    "cabbage",
+    "potato",
+    "carrot"
+   ],
+   "explain": "{odd} is not an herb used for seasoning."
+  },
+  {
+   "category": "three-dimensional shapes",
+   "members": [
+    "cube",
+    "sphere",
+    "cone",
+    "cylinder",
+    "pyramid",
+    "prism"
+   ],
+   "intruders": [
+    "circle",
+    "square",
+    "triangle",
+    "oval"
+   ],
+   "explain": "{odd} is not a three-dimensional shape; it is flat."
+  },
+  {
+   "category": "parts of speech",
+   "members": [
+    "noun",
+    "verb",
+    "adjective",
+    "adverb",
+    "pronoun",
+    "preposition"
+   ],
+   "intruders": [
+    "comma",
+    "sentence",
+    "paragraph",
+    "syllable"
+   ],
+   "explain": "{odd} is not a part of speech."
+  },
+  {
+   "category": "kinds of writing",
+   "members": [
+    "poem",
+    "novel",
+    "essay",
+    "biography",
+    "fable",
+    "memoir"
+   ],
+   "intruders": [
+    "author",
+    "editor",
+    "reader",
+    "publisher"
+   ],
+   "explain": "{odd} is not a kind of writing; it is a person."
+  },
+  {
+   "category": "medical jobs",
+   "members": [
+    "surgeon",
+    "nurse",
+    "dentist",
+    "pharmacist",
+    "pediatrician",
+    "paramedic"
+   ],
+   "intruders": [
+    "lawyer",
+    "architect",
+    "plumber",
+    "banker"
+   ],
+   "explain": "{odd} is not a medical job."
+  },
+  {
+   "category": "family members",
+   "members": [
+    "aunt",
+    "uncle",
+    "cousin",
+    "nephew",
+    "niece",
+    "grandmother"
+   ],
+   "intruders": [
+    "neighbor",
+    "friend",
+    "teacher",
+    "classmate"
+   ],
+   "explain": "{odd} is not a family member."
+  },
+  {
+   "category": "the five senses",
+   "members": [
+    "sight",
+    "hearing",
+    "taste",
+    "touch",
+    "smell"
+   ],
+   "intruders": [
+    "thought",
+    "memory",
+    "speech",
+    "sleep"
+   ],
+   "explain": "{odd} is not one of the five senses."
+  },
+  {
+   "category": "measuring instruments",
+   "members": [
+    "ruler",
+    "thermometer",
+    "scale",
+    "barometer",
+    "speedometer",
+    "stopwatch"
+   ],
+   "intruders": [
+    "hammer",
+    "magnet",
+    "flashlight"
+   ],
+   "explain": "{odd} is not a measuring instrument."
+  },
+  {
+   "category": "sources of light",
+   "members": [
+    "lamp",
+    "candle",
+    "lantern",
+    "flashlight",
+    "torch"
+   ],
+   "intruders": [
+    "curtain",
+    "shadow",
+    "shutter"
+   ],
+   "explain": "{odd} is not a source of light."
+  },
+  {
+   "category": "fabrics",
+   "members": [
+    "cotton",
+    "silk",
+    "wool",
+    "linen",
+    "denim",
+    "velvet"
+   ],
+   "intruders": [
+    "plastic",
+    "glass",
+    "steel",
+    "brick"
+   ],
+   "explain": "{odd} is not a fabric."
+  },
+  {
+   "category": "royal and noble titles",
+   "members": [
+    "king",
+    "queen",
+    "prince",
+    "duke",
+    "emperor",
+    "princess"
+   ],
+   "intruders": [
+    "mayor",
+    "senator",
+    "governor"
+   ],
+   "explain": "{odd} is not a royal or noble title; it is an elected office."
+  },
+  {
+   "category": "road vehicles",
+   "members": [
+    "car",
+    "bus",
+    "truck",
+    "van",
+    "taxi",
+    "motorcycle"
+   ],
+   "intruders": [
+    "canoe",
+    "glider",
+    "ferry",
+    "raft"
+   ],
+   "explain": "{odd} is not a road vehicle."
+  },
+  {
+   "category": "desserts",
+   "members": [
+    "cake",
+    "pie",
+    "cookie",
+    "pudding",
+    "brownie",
+    "cupcake"
+   ],
+   "intruders": [
+    "salad",
+    "soup",
+    "sandwich",
+    "omelet"
+   ],
+   "explain": "{odd} is not a dessert."
+  },
+  {
+   "category": "times of day",
+   "members": [
+    "dawn",
+    "noon",
+    "dusk",
+    "midnight",
+    "morning",
+    "evening"
+   ],
+   "intruders": [
+    "autumn",
+    "winter",
+    "summer",
+    "spring"
+   ],
+   "explain": "{odd} is not a time of day; it is a season."
+  },
+  {
+   "category": "containers",
+   "members": [
+    "jar",
+    "box",
+    "basket",
+    "bucket",
+    "crate",
+    "barrel"
+   ],
+   "intruders": [
+    "lid",
+    "handle",
+    "label",
+    "shelf"
+   ],
+   "explain": "{odd} is not a container."
+  },
+  {
+   "category": "clothing fasteners",
+   "members": [
+    "button",
+    "zipper",
+    "buckle",
+    "snap",
+    "clasp"
+   ],
+   "intruders": [
+    "sleeve",
+    "collar",
+    "pocket",
+    "cuff"
+   ],
+   "explain": "{odd} is not a fastener; it is a part of a garment."
+  },
+  {
+   "category": "garden tools",
+   "members": [
+    "rake",
+    "hoe",
+    "shovel",
+    "trowel",
+    "spade"
+   ],
+   "intruders": [
+    "seed",
+    "soil",
+    "weed"
+   ],
+   "explain": "{odd} is not a garden tool."
+  },
+  {
+   "category": "storms",
+   "members": [
+    "hurricane",
+    "tornado",
+    "blizzard",
+    "cyclone",
+    "typhoon",
+    "thunderstorm"
+   ],
+   "intruders": [
+    "earthquake",
+    "volcano",
+    "landslide"
+   ],
+   "explain": "{odd} is not a storm."
+  },
+  {
+   "category": "words meaning happy",
+   "members": [
+    "joyful",
+    "cheerful",
+    "glad",
+    "merry",
+    "delighted"
+   ],
+   "intruders": [
+    "gloomy",
+    "weary",
+    "anxious"
+   ],
+   "explain": "{odd} does not mean happy; the other words do."
+  },
+  {
+   "category": "words meaning sad",
+   "members": [
+    "unhappy",
+    "sorrowful",
+    "gloomy",
+    "miserable",
+    "downcast"
+   ],
+   "intruders": [
+    "cheerful",
+    "eager",
+    "proud"
+   ],
+   "explain": "{odd} does not mean sad; the other words do."
+  },
+  {
+   "category": "words meaning big",
+   "members": [
+    "huge",
+    "enormous",
+    "giant",
+    "massive",
+    "immense"
+   ],
+   "intruders": [
+    "tiny",
+    "narrow",
+    "shallow"
+   ],
+   "explain": "{odd} does not mean big; the other words do."
+  },
+  {
+   "category": "words meaning small",
+   "members": [
+    "tiny",
+    "little",
+    "miniature",
+    "petite",
+    "small"
+   ],
+   "intruders": [
+    "vast",
+    "heavy",
+    "broad"
+   ],
+   "explain": "{odd} does not mean small; the other words do."
+  },
+  {
+   "category": "words meaning fast",
+   "members": [
+    "quick",
+    "rapid",
+    "speedy",
+    "swift",
+    "hasty"
+   ],
+   "intruders": [
+    "sluggish",
+    "gradual",
+    "idle"
+   ],
+   "explain": "{odd} does not mean fast; the other words do."
+  },
+  {
+   "category": "words meaning brave",
+   "members": [
+    "bold",
+    "courageous",
+    "fearless",
+    "daring",
+    "heroic"
+   ],
+   "intruders": [
+    "timid",
+    "cowardly",
+    "fearful"
+   ],
+   "explain": "{odd} does not mean brave; the other words do."
+  },
+  {
+   "category": "words meaning smart",
+   "members": [
+    "clever",
+    "bright",
+    "intelligent",
+    "wise",
+    "brilliant"
+   ],
+   "intruders": [
+    "foolish",
+    "clumsy",
+    "lazy"
+   ],
+   "explain": "{odd} does not mean smart; the other words do."
+  },
+  {
+   "category": "words meaning angry",
+   "members": [
+    "furious",
+    "irate",
+    "mad",
+    "enraged",
+    "livid"
+   ],
+   "intruders": [
+    "calm",
+    "pleased",
+    "sleepy"
+   ],
+   "explain": "{odd} does not mean angry; the other words do."
+  },
+  {
+   "category": "words meaning afraid",
+   "members": [
+    "scared",
+    "frightened",
+    "terrified",
+    "fearful",
+    "alarmed"
+   ],
+   "intruders": [
+    "brave",
+    "calm",
+    "confident"
+   ],
+   "explain": "{odd} does not mean afraid; the other words do."
+  },
+  {
+   "category": "words meaning tired",
+   "members": [
+    "weary",
+    "exhausted",
+    "sleepy",
+    "drained",
+    "fatigued"
+   ],
+   "intruders": [
+    "energetic",
+    "lively",
+    "alert"
+   ],
+   "explain": "{odd} does not mean tired; the other words do."
+  },
+  {
+   "category": "ways of walking",
+   "members": [
+    "stroll",
+    "amble",
+    "saunter",
+    "stride",
+    "march",
+    "trudge"
+   ],
+   "intruders": [
+    "leap",
+    "swim",
+    "soar"
+   ],
+   "explain": "{odd} is not a way of walking; the other words are."
+  },
+  {
+   "category": "ways of looking",
+   "members": [
+    "gaze",
+    "stare",
+    "glance",
+    "peer",
+    "glimpse",
+    "peek"
+   ],
+   "intruders": [
+    "listen",
+    "whisper",
+    "sniff"
+   ],
+   "explain": "{odd} is not a way of looking; the other words are."
+  },
+  {
+   "category": "ways of speaking",
+   "members": [
+    "whisper",
+    "mutter",
+    "shout",
+    "exclaim",
+    "murmur",
+    "announce"
+   ],
+   "intruders": [
+    "listen",
+    "ponder",
+    "observe"
+   ],
+   "explain": "{odd} is not a way of speaking; the other words are."
+  },
+  {
+   "category": "words meaning to stop",
+   "members": [
+    "cease",
+    "halt",
+    "quit",
+    "finish",
+    "conclude"
+   ],
+   "intruders": [
+    "begin",
+    "launch",
+    "continue"
+   ],
+   "explain": "{odd} does not mean to stop; the other words do."
+  },
+  {
+   "category": "words meaning to begin",
+   "members": [
+    "start",
+    "begin",
+    "commence",
+    "launch",
+    "initiate"
+   ],
+   "intruders": [
+    "cease",
+    "halt",
+    "conclude"
+   ],
+   "explain": "{odd} does not mean to begin; the other words do."
+  },
+  {
+   "category": "words meaning to help",
+   "members": [
+    "assist",
+    "aid",
+    "support",
+    "help",
+    "benefit"
+   ],
+   "intruders": [
+    "hinder",
+    "block",
+    "oppose"
+   ],
+   "explain": "{odd} does not mean to help; the other words do."
+  },
+  {
+   "category": "words meaning to destroy",
+   "members": [
+    "ruin",
+    "wreck",
+    "demolish",
+    "shatter",
+    "smash"
+   ],
+   "intruders": [
+    "build",
+    "repair",
+    "create"
+   ],
+   "explain": "{odd} does not mean to destroy; the other words do."
+  },
+  {
+   "category": "words meaning to praise",
+   "members": [
+    "compliment",
+    "applaud",
+    "commend",
+    "congratulate",
+    "praise"
+   ],
+   "intruders": [
+    "scold",
+    "blame",
+    "insult"
+   ],
+   "explain": "{odd} does not mean to praise; the other words do."
+  },
+  {
+   "category": "words meaning friend",
+   "members": [
+    "pal",
+    "buddy",
+    "companion",
+    "ally",
+    "comrade"
+   ],
+   "intruders": [
+    "rival",
+    "foe",
+    "stranger"
+   ],
+   "explain": "{odd} does not mean friend; the other words do."
+  },
+  {
+   "category": "words meaning strange",
+   "members": [
+    "odd",
+    "weird",
+    "peculiar",
+    "bizarre",
+    "unusual"
+   ],
+   "intruders": [
+    "ordinary",
+    "typical",
+    "common"
+   ],
+   "explain": "{odd} does not mean strange; the other words do."
+  },
+  {
+   "category": "words meaning important",
+   "members": [
+    "vital",
+    "crucial",
+    "essential",
+    "major",
+    "significant"
+   ],
+   "intruders": [
+    "minor",
+    "trivial",
+    "petty"
+   ],
+   "explain": "{odd} does not mean important; the other words do."
+  },
+  {
+   "category": "words meaning clean",
+   "members": [
+    "spotless",
+    "tidy",
+    "neat",
+    "sanitary",
+    "immaculate"
+   ],
+   "intruders": [
+    "filthy",
+    "grimy",
+    "messy"
+   ],
+   "explain": "{odd} does not mean clean; the other words do."
+  },
+  {
+   "category": "words meaning rich",
+   "members": [
+    "wealthy",
+    "affluent",
+    "prosperous",
+    "rich",
+    "well-off"
+   ],
+   "intruders": [
+    "poor",
+    "needy",
+    "broke"
+   ],
+   "explain": "{odd} does not mean rich; the other words do."
+  },
+  {
+   "category": "words meaning to think",
+   "members": [
+    "ponder",
+    "consider",
+    "reflect",
+    "contemplate",
+    "reason"
+   ],
+   "intruders": [
+    "forget",
+    "ignore",
+    "neglect"
+   ],
+   "explain": "{odd} does not mean to think; the other words do."
+  },
+  {
+   "category": "words meaning quiet",
+   "members": [
+    "silent",
+    "hushed",
+    "still",
+    "soft",
+    "muted"
+   ],
+   "intruders": [
+    "noisy",
+    "loud",
+    "rowdy"
+   ],
+   "explain": "{odd} does not mean quiet; the other words do."
+  },
+  {
+   "category": "words meaning to fix",
+   "members": [
+    "repair",
+    "mend",
+    "patch",
+    "restore",
+    "fix"
+   ],
+   "intruders": [
+    "break",
+    "damage",
+    "shatter"
+   ],
+   "explain": "{odd} does not mean to fix; the other words do."
+  },
+  {
+   "category": "words meaning difficult",
+   "members": [
+    "tough",
+    "challenging",
+    "demanding",
+    "tricky",
+    "hard"
+   ],
+   "intruders": [
+    "easy",
+    "simple",
+    "effortless"
+   ],
+   "explain": "{odd} does not mean difficult; the other words do."
+  },
+  {
+   "category": "words meaning kind",
+   "members": [
+    "gentle",
+    "caring",
+    "considerate",
+    "thoughtful",
+    "compassionate"
+   ],
+   "intruders": [
+    "cruel",
+    "harsh",
+    "selfish"
+   ],
+   "explain": "{odd} does not mean kind; the other words do."
+  },
+  {
+   "category": "words meaning to gather",
+   "members": [
+    "collect",
+    "assemble",
+    "accumulate",
+    "amass",
+    "gather"
+   ],
+   "intruders": [
+    "scatter",
+    "spread",
+    "distribute"
+   ],
+   "explain": "{odd} does not mean to gather; the other words do."
+  },
+  {
+   "category": "words meaning beautiful",
+   "members": [
+    "lovely",
+    "pretty",
+    "gorgeous",
+    "attractive",
+    "stunning"
+   ],
+   "intruders": [
+    "ugly",
+    "plain",
+    "hideous"
+   ],
+   "explain": "{odd} does not mean beautiful; the other words do."
+  }
+ ]
+}

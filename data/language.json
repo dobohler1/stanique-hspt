@@ -1,0 +1,2400 @@
+{
+ "usage": [
+  {
+   "rule": "subject-verb agreement",
+   "cat": "usage",
+   "good": "Each of the puppies has a blue collar with a small bell.",
+   "bad": "Each of the puppies have a blue collar with a small bell.",
+   "explain": "\"Each\" is singular, so the verb is \"has.\""
+  },
+  {
+   "rule": "subject-verb agreement",
+   "cat": "usage",
+   "good": "Everyone in the three drama classes is invited to the spring audition.",
+   "bad": "Everyone in the three drama classes are invited to the spring audition.",
+   "explain": "\"Everyone\" is singular, so the verb is \"is.\""
+  },
+  {
+   "rule": "subject-verb agreement",
+   "cat": "usage",
+   "good": "Neither of the bicycles was damaged during the long ride home.",
+   "bad": "Neither of the bicycles were damaged during the long ride home.",
+   "explain": "\"Neither\" is singular, so the verb is \"was.\""
+  },
+  {
+   "rule": "subject-verb agreement",
+   "cat": "usage",
+   "good": "The box of old photographs sits on the top shelf of the closet.",
+   "bad": "The box of old photographs sit on the top shelf of the closet.",
+   "explain": "The subject is \"box,\" not \"photographs,\" so the verb is \"sits.\""
+  },
+  {
+   "rule": "subject-verb agreement",
+   "cat": "usage",
+   "good": "There are four pencils and a ruler inside the desk drawer.",
+   "bad": "There is four pencils and a ruler inside the desk drawer.",
+   "explain": "The subject comes after the verb and is plural, so use \"There are.\""
+  },
+  {
+   "rule": "subject-verb agreement",
+   "cat": "usage",
+   "good": "Malik and his cousin walk to the bus stop together every morning.",
+   "bad": "Malik and his cousin walks to the bus stop together every morning.",
+   "explain": "Two subjects joined by \"and\" are plural, so the verb is \"walk.\""
+  },
+  {
+   "rule": "subject-verb agreement",
+   "cat": "usage",
+   "good": "One of the windows in our classroom does not open easily.",
+   "bad": "One of the windows in our classroom do not open easily.",
+   "explain": "The subject is \"One,\" which is singular, so the verb is \"does.\""
+  },
+  {
+   "rule": "pronoun case",
+   "cat": "usage",
+   "good": "Please keep this surprise a secret between you and me until Saturday.",
+   "bad": "Please keep this surprise a secret between you and I until Saturday.",
+   "explain": "After the preposition \"between,\" use the object pronoun \"me.\""
+  },
+  {
+   "rule": "pronoun case",
+   "cat": "usage",
+   "good": "She and I rode the ferry across the bay on Sunday afternoon.",
+   "bad": "Her and I rode the ferry across the bay on Sunday afternoon.",
+   "explain": "The subject of a sentence needs a subject pronoun: \"She,\" not \"Her.\""
+  },
+  {
+   "rule": "pronoun case",
+   "cat": "usage",
+   "good": "The coach gave Priya and me new jerseys before the first game.",
+   "bad": "The coach gave Priya and I new jerseys before the first game.",
+   "explain": "The pronoun receives the action, so use \"me.\" Test it: \"The coach gave me new jerseys.\""
+  },
+  {
+   "rule": "pronoun case",
+   "cat": "usage",
+   "good": "Tomás and he built a model volcano for the science fair.",
+   "bad": "Tomás and him built a model volcano for the science fair.",
+   "explain": "The pronoun is part of the subject, so use \"he.\" Test it: \"He built a model volcano.\""
+  },
+  {
+   "rule": "pronoun case",
+   "cat": "usage",
+   "good": "Grandpa taught my sister and me how to bait a fishing hook.",
+   "bad": "Grandpa taught my sister and I how to bait a fishing hook.",
+   "explain": "The pronoun is an object of \"taught,\" so use \"me.\" Test it: \"Grandpa taught me.\""
+  },
+  {
+   "rule": "pronoun case",
+   "cat": "usage",
+   "good": "We students planted twelve trees along the edge of the playground.",
+   "bad": "Us students planted twelve trees along the edge of the playground.",
+   "explain": "The pronoun is the subject, so use \"We.\" Test it: \"We planted twelve trees.\""
+  },
+  {
+   "rule": "pronoun-antecedent agreement",
+   "cat": "usage",
+   "good": "Both dogs wagged their tails when the mail carrier reached the gate.",
+   "bad": "Both dogs wagged its tails when the mail carrier reached the gate.",
+   "explain": "\"Both dogs\" is plural, so the pronoun must be the plural \"their.\""
+  },
+  {
+   "rule": "pronoun-antecedent agreement",
+   "cat": "usage",
+   "good": "The two museums opened their doors early for the visiting school groups.",
+   "bad": "The two museums opened its doors early for the visiting school groups.",
+   "explain": "\"Museums\" is plural, so the pronoun must be the plural \"their.\""
+  },
+  {
+   "rule": "pronoun-antecedent agreement",
+   "cat": "usage",
+   "good": "My aunt loves her garden, and she waters it every evening.",
+   "bad": "My aunt loves her garden, and she waters them every evening.",
+   "explain": "The pronoun stands for \"garden,\" which is singular, so use \"it.\""
+  },
+  {
+   "rule": "its/it's",
+   "cat": "usage",
+   "good": "The cat licked its paws after finishing a bowl of milk.",
+   "bad": "The cat licked it's paws after finishing a bowl of milk.",
+   "explain": "\"Its\" shows ownership. \"It's\" always means \"it is\" or \"it has.\""
+  },
+  {
+   "rule": "its/it's",
+   "cat": "usage",
+   "good": "It's too cold today to eat lunch on the patio.",
+   "bad": "Its too cold today to eat lunch on the patio.",
+   "explain": "The sentence means \"It is too cold,\" so the contraction \"It's\" is needed."
+  },
+  {
+   "rule": "its/it's",
+   "cat": "usage",
+   "good": "The old oak tree lost its leaves during the windy storm last night.",
+   "bad": "The old oak tree lost it's leaves during the windy storm last night.",
+   "explain": "\"Its\" shows that the leaves belong to the tree. \"It's\" means \"it is.\""
+  },
+  {
+   "rule": "their/there/they're",
+   "cat": "usage",
+   "good": "The neighbors painted their fence bright yellow over the long weekend.",
+   "bad": "The neighbors painted there fence bright yellow over the long weekend.",
+   "explain": "\"Their\" shows ownership. \"There\" names a place."
+  },
+  {
+   "rule": "their/there/they're",
+   "cat": "usage",
+   "good": "They're planning to visit the aquarium after the math test ends.",
+   "bad": "Their planning to visit the aquarium after the math test ends.",
+   "explain": "The sentence means \"They are planning,\" so use the contraction \"They're.\""
+  },
+  {
+   "rule": "their/there/they're",
+   "cat": "usage",
+   "good": "Please put the grocery bags over there beside the refrigerator.",
+   "bad": "Please put the grocery bags over their beside the refrigerator.",
+   "explain": "\"There\" names a place. \"Their\" shows ownership."
+  },
+  {
+   "rule": "your/you're",
+   "cat": "usage",
+   "good": "Remember to bring your permission slip to homeroom on Monday morning.",
+   "bad": "Remember to bring you're permission slip to homeroom on Monday morning.",
+   "explain": "\"Your\" shows ownership. \"You're\" means \"you are.\""
+  },
+  {
+   "rule": "your/you're",
+   "cat": "usage",
+   "good": "You're the first person to finish the puzzle without any hints.",
+   "bad": "Your the first person to finish the puzzle without any hints.",
+   "explain": "The sentence means \"You are the first person,\" so use \"You're.\""
+  },
+  {
+   "rule": "your/you're",
+   "cat": "usage",
+   "good": "I heard that you're joining the robotics team this semester.",
+   "bad": "I heard that your joining the robotics team this semester.",
+   "explain": "The sentence means \"you are joining,\" so use the contraction \"you're.\""
+  },
+  {
+   "rule": "whose/who's",
+   "cat": "usage",
+   "good": "Do you know whose backpack was left on the bleachers yesterday?",
+   "bad": "Do you know who's backpack was left on the bleachers yesterday?",
+   "explain": "\"Whose\" shows ownership. \"Who's\" means \"who is\" or \"who has.\""
+  },
+  {
+   "rule": "whose/who's",
+   "cat": "usage",
+   "good": "Who's going to feed the hamster while we are on vacation?",
+   "bad": "Whose going to feed the hamster while we are on vacation?",
+   "explain": "The sentence means \"Who is going,\" so use the contraction \"Who's.\""
+  },
+  {
+   "rule": "whose/who's",
+   "cat": "usage",
+   "good": "The girl whose painting won the contest is in my art class.",
+   "bad": "The girl who's painting won the contest is in my art class.",
+   "explain": "\"Whose\" shows that the painting belongs to the girl. \"Who's\" means \"who is.\""
+  },
+  {
+   "rule": "to/too/two",
+   "cat": "usage",
+   "good": "The soup was too salty for anyone at the table to finish.",
+   "bad": "The soup was to salty for anyone at the table to finish.",
+   "explain": "\"Too\" means \"more than enough\" or \"also.\" Here the soup is too salty."
+  },
+  {
+   "rule": "to/too/two",
+   "cat": "usage",
+   "good": "We walked to the bakery and bought two loaves of rye bread.",
+   "bad": "We walked to the bakery and bought too loaves of rye bread.",
+   "explain": "The number is spelled \"two.\" \"Too\" means \"also\" or \"more than enough.\""
+  },
+  {
+   "rule": "to/too/two",
+   "cat": "usage",
+   "good": "Amara wants to learn the guitar, and her brother does too.",
+   "bad": "Amara wants to learn the guitar, and her brother does to.",
+   "explain": "When the word means \"also,\" spell it \"too.\""
+  },
+  {
+   "rule": "then/than",
+   "cat": "usage",
+   "good": "My younger brother is already taller than our grandmother.",
+   "bad": "My younger brother is already taller then our grandmother.",
+   "explain": "Use \"than\" to compare. \"Then\" tells when."
+  },
+  {
+   "rule": "then/than",
+   "cat": "usage",
+   "good": "We finished our homework and then played basketball in the driveway.",
+   "bad": "We finished our homework and than played basketball in the driveway.",
+   "explain": "\"Then\" tells when something happens. \"Than\" is only for comparing."
+  },
+  {
+   "rule": "then/than",
+   "cat": "usage",
+   "good": "This backpack costs more than the one we saw last week.",
+   "bad": "This backpack costs more then the one we saw last week.",
+   "explain": "Use \"than\" to compare two things. \"Then\" tells when."
+  },
+  {
+   "rule": "affect/effect",
+   "cat": "usage",
+   "good": "The heavy rain did not affect the start of the parade.",
+   "bad": "The heavy rain did not effect the start of the parade.",
+   "explain": "\"Affect\" is the verb that means \"to change.\" \"Effect\" is the noun."
+  },
+  {
+   "rule": "affect/effect",
+   "cat": "usage",
+   "good": "Too little sleep can have a bad effect on your memory.",
+   "bad": "Too little sleep can have a bad affect on your memory.",
+   "explain": "\"Effect\" is the noun that means \"a result.\" \"Affect\" is the verb."
+  },
+  {
+   "rule": "affect/effect",
+   "cat": "usage",
+   "good": "The new rule will affect every student who rides a bike to school.",
+   "bad": "The new rule will effect every student who rides a bike to school.",
+   "explain": "The sentence needs the verb \"affect,\" which means \"to change or influence.\""
+  },
+  {
+   "rule": "accept/except",
+   "cat": "usage",
+   "good": "Everyone except Yuki remembered to bring a calculator to the quiz.",
+   "bad": "Everyone accept Yuki remembered to bring a calculator to the quiz.",
+   "explain": "\"Except\" means \"leaving out.\" \"Accept\" means \"to receive.\""
+  },
+  {
+   "rule": "accept/except",
+   "cat": "usage",
+   "good": "The principal will accept the award on behalf of the whole school.",
+   "bad": "The principal will except the award on behalf of the whole school.",
+   "explain": "\"Accept\" means \"to receive.\" \"Except\" means \"leaving out.\""
+  },
+  {
+   "rule": "accept/except",
+   "cat": "usage",
+   "good": "The store is open every day except Sunday during the winter.",
+   "bad": "The store is open every day accept Sunday during the winter.",
+   "explain": "\"Except\" means \"leaving out.\" \"Accept\" is a verb that means \"to receive.\""
+  },
+  {
+   "rule": "fewer/less",
+   "cat": "usage",
+   "good": "There were fewer people at the game than we had expected.",
+   "bad": "There were less people at the game than we had expected.",
+   "explain": "Use \"fewer\" for things you can count, such as people."
+  },
+  {
+   "rule": "fewer/less",
+   "cat": "usage",
+   "good": "We should use less water when we wash the dishes by hand.",
+   "bad": "We should use fewer water when we wash the dishes by hand.",
+   "explain": "Use \"less\" for something you cannot count one by one, such as water."
+  },
+  {
+   "rule": "fewer/less",
+   "cat": "usage",
+   "good": "This recipe needs fewer eggs than the one in the old cookbook.",
+   "bad": "This recipe needs less eggs than the one in the old cookbook.",
+   "explain": "Eggs can be counted, so use \"fewer.\""
+  },
+  {
+   "rule": "good/well",
+   "cat": "usage",
+   "good": "Nadia played well in the tournament and scored three goals.",
+   "bad": "Nadia played good in the tournament and scored three goals.",
+   "explain": "\"Well\" is the adverb that tells how someone played. \"Good\" is an adjective."
+  },
+  {
+   "rule": "good/well",
+   "cat": "usage",
+   "good": "The band performed well even though the stage lights flickered twice.",
+   "bad": "The band performed good even though the stage lights flickered twice.",
+   "explain": "Use the adverb \"well\" to tell how an action was done."
+  },
+  {
+   "rule": "good/well",
+   "cat": "usage",
+   "good": "Our team did well on the group project about volcanoes.",
+   "bad": "Our team did good on the group project about volcanoes.",
+   "explain": "Use the adverb \"well\" to tell how the team did."
+  },
+  {
+   "rule": "adjective vs adverb",
+   "cat": "usage",
+   "good": "The deer ran quickly across the meadow and into the woods.",
+   "bad": "The deer ran quick across the meadow and into the woods.",
+   "explain": "A word that tells how the deer ran must be an adverb: \"quickly.\""
+  },
+  {
+   "rule": "adjective vs adverb",
+   "cat": "usage",
+   "good": "Please speak quietly while the kindergarten class is taking a nap.",
+   "bad": "Please speak quiet while the kindergarten class is taking a nap.",
+   "explain": "A word that tells how to speak must be an adverb: \"quietly.\""
+  },
+  {
+   "rule": "adjective vs adverb",
+   "cat": "usage",
+   "good": "Dmitri carefully carried the tray of glasses to the dining room.",
+   "bad": "Dmitri careful carried the tray of glasses to the dining room.",
+   "explain": "A word that tells how he carried the tray must be an adverb: \"carefully.\""
+  },
+  {
+   "rule": "comparative vs superlative",
+   "cat": "usage",
+   "good": "Leila is the taller of the two sisters on the volleyball team.",
+   "bad": "Leila is the tallest of the two sisters on the volleyball team.",
+   "explain": "When comparing only two, use the \"-er\" form: \"taller.\""
+  },
+  {
+   "rule": "comparative vs superlative",
+   "cat": "usage",
+   "good": "That was the funniest of the five movies we watched this summer.",
+   "bad": "That was the funnier of the five movies we watched this summer.",
+   "explain": "When comparing three or more, use the \"-est\" form: \"funniest.\""
+  },
+  {
+   "rule": "comparative vs superlative",
+   "cat": "usage",
+   "good": "Of the two sandwiches, the turkey one is the better choice.",
+   "bad": "Of the two sandwiches, the turkey one is the best choice.",
+   "explain": "When comparing only two, use \"better,\" not \"best.\""
+  },
+  {
+   "rule": "double comparison",
+   "cat": "usage",
+   "good": "This sweater feels softer than the one I wore yesterday.",
+   "bad": "This sweater feels more softer than the one I wore yesterday.",
+   "explain": "\"Softer\" already means \"more soft,\" so do not add \"more.\""
+  },
+  {
+   "rule": "double comparison",
+   "cat": "usage",
+   "good": "Your second drawing looks better than your first one.",
+   "bad": "Your second drawing looks more better than your first one.",
+   "explain": "\"Better\" is already a comparing word, so do not add \"more.\""
+  },
+  {
+   "rule": "double comparison",
+   "cat": "usage",
+   "good": "Kofi is the fastest runner on the entire track team.",
+   "bad": "Kofi is the most fastest runner on the entire track team.",
+   "explain": "\"Fastest\" already means \"most fast,\" so do not add \"most.\""
+  },
+  {
+   "rule": "double negative",
+   "cat": "usage",
+   "good": "We don't have any milk left for the cereal this morning.",
+   "bad": "We don't have no milk left for the cereal this morning.",
+   "explain": "\"Don't\" and \"no\" are both negatives. Use only one: \"don't have any.\""
+  },
+  {
+   "rule": "double negative",
+   "cat": "usage",
+   "good": "I could hardly hear the speaker from the back of the auditorium.",
+   "bad": "I couldn't hardly hear the speaker from the back of the auditorium.",
+   "explain": "\"Hardly\" is already negative, so use \"could hardly,\" not \"couldn't hardly.\""
+  },
+  {
+   "rule": "double negative",
+   "cat": "usage",
+   "good": "Ingrid has never seen anything as bright as that shooting star.",
+   "bad": "Ingrid has never seen nothing as bright as that shooting star.",
+   "explain": "\"Never\" and \"nothing\" are both negatives. Use \"never seen anything.\""
+  },
+  {
+   "rule": "irregular verb form",
+   "cat": "usage",
+   "good": "By the time we reached the station, the train had already gone.",
+   "bad": "By the time we reached the station, the train had already went.",
+   "explain": "After \"had,\" use the past participle \"gone,\" not \"went.\""
+  },
+  {
+   "rule": "irregular verb form",
+   "cat": "usage",
+   "good": "Mei has written three short stories about a detective who is a parrot.",
+   "bad": "Mei has wrote three short stories about a detective who is a parrot.",
+   "explain": "After \"has,\" use the past participle \"written,\" not \"wrote.\""
+  },
+  {
+   "rule": "irregular verb form",
+   "cat": "usage",
+   "good": "I have seen that documentary about penguins twice this month.",
+   "bad": "I have saw that documentary about penguins twice this month.",
+   "explain": "After \"have,\" use the past participle \"seen,\" not \"saw.\""
+  },
+  {
+   "rule": "irregular verb form",
+   "cat": "usage",
+   "good": "Carlos brought a tray of homemade tamales to the class party.",
+   "bad": "Carlos brang a tray of homemade tamales to the class party.",
+   "explain": "The past tense of \"bring\" is \"brought.\""
+  },
+  {
+   "rule": "irregular verb form",
+   "cat": "usage",
+   "good": "The lake had frozen solid by the middle of January.",
+   "bad": "The lake had froze solid by the middle of January.",
+   "explain": "After \"had,\" use the past participle \"frozen,\" not \"froze.\""
+  },
+  {
+   "rule": "irregular verb form",
+   "cat": "usage",
+   "good": "The bell had rung before I found my seat in the classroom.",
+   "bad": "The bell had rang before I found my seat in the classroom.",
+   "explain": "After \"had,\" use the past participle \"rung,\" not \"rang.\""
+  },
+  {
+   "rule": "verb tense consistency",
+   "cat": "usage",
+   "good": "We hiked to the waterfall yesterday and ate lunch on the rocks.",
+   "bad": "We hiked to the waterfall yesterday and eat lunch on the rocks.",
+   "explain": "Both actions happened yesterday, so both verbs must be in the past tense: \"hiked\" and \"ate.\""
+  },
+  {
+   "rule": "verb tense consistency",
+   "cat": "usage",
+   "good": "When the phone rang, Hana jumped up and answered it right away.",
+   "bad": "When the phone rang, Hana jumped up and answers it right away.",
+   "explain": "The sentence is in the past tense, so the last verb must be \"answered.\""
+  },
+  {
+   "rule": "verb tense consistency",
+   "cat": "usage",
+   "good": "My dad makes coffee and feeds the dog every morning before work.",
+   "bad": "My dad makes coffee and fed the dog every morning before work.",
+   "explain": "Both actions happen every morning, so both verbs stay in the present tense: \"makes\" and \"feeds.\""
+  },
+  {
+   "rule": "lie/lay",
+   "cat": "usage",
+   "good": "Please lay the folded towels on the bed in the guest room.",
+   "bad": "Please lie the folded towels on the bed in the guest room.",
+   "explain": "\"Lay\" means \"to put something down.\" \"Lie\" means \"to rest.\""
+  },
+  {
+   "rule": "lie/lay",
+   "cat": "usage",
+   "good": "The dog likes to lie on the cool tile floor in summer.",
+   "bad": "The dog likes to lay on the cool tile floor in summer.",
+   "explain": "\"Lie\" means \"to rest.\" \"Lay\" needs an object, something that is put down."
+  },
+  {
+   "rule": "sit/set",
+   "cat": "usage",
+   "good": "Set the grocery bags on the counter next to the sink.",
+   "bad": "Sit the grocery bags on the counter next to the sink.",
+   "explain": "\"Set\" means \"to put something down.\" \"Sit\" means \"to take a seat.\""
+  },
+  {
+   "rule": "sit/set",
+   "cat": "usage",
+   "good": "We sat in the front row so that we could see the stage.",
+   "bad": "We set in the front row so that we could see the stage.",
+   "explain": "The past tense of \"sit\" is \"sat.\" \"Set\" means \"to put something down.\""
+  },
+  {
+   "rule": "rise/raise",
+   "cat": "usage",
+   "good": "The sun rises over the hills behind our apartment building each morning.",
+   "bad": "The sun raises over the hills behind our apartment building each morning.",
+   "explain": "\"Rise\" means \"to go up.\" \"Raise\" means \"to lift something,\" so it needs an object."
+  },
+  {
+   "rule": "rise/raise",
+   "cat": "usage",
+   "good": "Please raise your hand if you know the answer to the question.",
+   "bad": "Please rise your hand if you know the answer to the question.",
+   "explain": "\"Raise\" means \"to lift something.\" You raise your hand."
+  },
+  {
+   "rule": "could have/should have",
+   "cat": "usage",
+   "good": "We could have won the relay if I had not dropped the baton.",
+   "bad": "We could of won the relay if I had not dropped the baton.",
+   "explain": "The correct phrase is \"could have.\" \"Could of\" is never correct."
+  },
+  {
+   "rule": "could have/should have",
+   "cat": "usage",
+   "good": "You should have worn a heavier jacket on such a windy day.",
+   "bad": "You should of worn a heavier jacket on such a windy day.",
+   "explain": "The correct phrase is \"should have.\" \"Should of\" is never correct."
+  },
+  {
+   "rule": "could have/should have",
+   "cat": "usage",
+   "good": "I would have called sooner, but my phone battery was dead.",
+   "bad": "I would of called sooner, but my phone battery was dead.",
+   "explain": "The correct phrase is \"would have.\" \"Would of\" is never correct."
+  },
+  {
+   "rule": "a/an",
+   "cat": "usage",
+   "good": "Rosa packed an apple and a cheese sandwich for the field trip.",
+   "bad": "Rosa packed a apple and a cheese sandwich for the field trip.",
+   "explain": "Use \"an\" before a word that begins with a vowel sound: \"an apple.\""
+  },
+  {
+   "rule": "a/an",
+   "cat": "usage",
+   "good": "My uncle is a university professor who studies ocean currents.",
+   "bad": "My uncle is an university professor who studies ocean currents.",
+   "explain": "\"University\" begins with a \"yoo\" sound, not a vowel sound, so use \"a.\""
+  },
+  {
+   "rule": "a/an",
+   "cat": "usage",
+   "good": "We saw an enormous turtle resting on a log in the pond.",
+   "bad": "We saw a enormous turtle resting on a log in the pond.",
+   "explain": "Use \"an\" before a word that begins with a vowel sound: \"an enormous turtle.\""
+  },
+  {
+   "rule": "this kind/these kinds",
+   "cat": "usage",
+   "good": "This kind of apple is perfect for baking pies in the fall.",
+   "bad": "These kind of apple is perfect for baking pies in the fall.",
+   "explain": "\"Kind\" is singular, so it goes with \"this,\" not \"these.\""
+  },
+  {
+   "rule": "this kind/these kinds",
+   "cat": "usage",
+   "good": "These kinds of puzzles take me a long time to solve.",
+   "bad": "This kinds of puzzles take me a long time to solve.",
+   "explain": "\"Kinds\" is plural, so it goes with \"these,\" not \"this.\""
+  },
+  {
+   "rule": "this kind/these kinds",
+   "cat": "usage",
+   "good": "I have never liked those kinds of scary movies.",
+   "bad": "I have never liked those kind of scary movies.",
+   "explain": "\"Those\" is plural, so it must go with the plural \"kinds.\""
+  },
+  {
+   "rule": "among/between",
+   "cat": "usage",
+   "good": "The teacher divided the markers among the six students at the table.",
+   "bad": "The teacher divided the markers between the six students at the table.",
+   "explain": "Use \"among\" for three or more and \"between\" for two."
+  },
+  {
+   "rule": "among/between",
+   "cat": "usage",
+   "good": "We can split the last slice of pizza between the two of us.",
+   "bad": "We can split the last slice of pizza among the two of us.",
+   "explain": "Use \"between\" for two and \"among\" for three or more."
+  },
+  {
+   "rule": "among/between",
+   "cat": "usage",
+   "good": "The prize money was shared among all twenty members of the club.",
+   "bad": "The prize money was shared between all twenty members of the club.",
+   "explain": "Use \"among\" when a group has three or more members."
+  },
+  {
+   "rule": "misplaced modifier",
+   "cat": "usage",
+   "good": "Walking to school, I saw a rainbow stretching over the soccer field.",
+   "bad": "Walking to school, a rainbow stretched over the soccer field.",
+   "explain": "The opening phrase must describe the person who was walking. A rainbow cannot walk to school."
+  },
+  {
+   "rule": "misplaced modifier",
+   "cat": "usage",
+   "good": "While I was brushing my teeth, the phone rang three times.",
+   "bad": "While brushing my teeth, the phone rang three times.",
+   "explain": "The sentence must say who was brushing. Without \"I was,\" it sounds as if the phone brushed its teeth."
+  },
+  {
+   "rule": "sentence fragment",
+   "cat": "usage",
+   "good": "Because the storm knocked down a tree, our street was closed all morning.",
+   "bad": "Because the storm knocked down a tree and closed our street all morning.",
+   "explain": "A group of words that begins with \"Because\" needs a main clause to finish the thought."
+  },
+  {
+   "rule": "sentence fragment",
+   "cat": "usage",
+   "good": "The girl who lives next door plays the cello in the orchestra.",
+   "bad": "The girl who lives next door and plays the cello in the orchestra.",
+   "explain": "The bad version never says what the girl does. A sentence needs a main verb."
+  },
+  {
+   "rule": "sentence fragment",
+   "cat": "usage",
+   "good": "Running along the beach at sunrise is my favorite kind of exercise.",
+   "bad": "Running along the beach at sunrise, my favorite kind of exercise.",
+   "explain": "A complete sentence needs a verb. Without \"is,\" this is only a fragment."
+  },
+  {
+   "rule": "run-on sentence",
+   "cat": "punctuation",
+   "good": "The pond froze overnight; we went skating before breakfast.",
+   "bad": "The pond froze overnight, we went skating before breakfast.",
+   "explain": "A comma alone cannot join two complete sentences. Use a semicolon, a period, or a comma with a joining word."
+  },
+  {
+   "rule": "run-on sentence",
+   "cat": "punctuation",
+   "good": "Our flight was delayed for two hours; we played cards at the gate.",
+   "bad": "Our flight was delayed for two hours, we played cards at the gate.",
+   "explain": "Two complete sentences cannot be joined by only a comma. Use a semicolon or a period."
+  },
+  {
+   "rule": "run-on sentence",
+   "cat": "punctuation",
+   "good": "The recipe calls for butter, but we have only olive oil.",
+   "bad": "The recipe calls for butter, we have only olive oil.",
+   "explain": "Two complete sentences joined with a comma need a joining word such as \"but.\""
+  },
+  {
+   "rule": "run-on sentence",
+   "cat": "punctuation",
+   "good": "Kenji loves spicy food; his sister prefers plain rice and vegetables.",
+   "bad": "Kenji loves spicy food, his sister prefers plain rice and vegetables.",
+   "explain": "A comma alone cannot join two complete sentences. Use a semicolon or a period."
+  },
+  {
+   "rule": "commas in a series",
+   "cat": "punctuation",
+   "good": "We packed sandwiches, apples, and lemonade for the picnic by the river.",
+   "bad": "We packed sandwiches apples, and lemonade for the picnic by the river.",
+   "explain": "Items in a list of three or more are separated by commas."
+  },
+  {
+   "rule": "commas in a series",
+   "cat": "punctuation",
+   "good": "The garden is full of tomatoes, peppers, and beans this summer.",
+   "bad": "The garden is full of tomatoes peppers, and beans this summer.",
+   "explain": "Put a comma between the items in a list."
+  },
+  {
+   "rule": "commas in a series",
+   "cat": "punctuation",
+   "good": "Lucia fed the chickens, collected the eggs, and swept the barn floor.",
+   "bad": "Lucia fed the chickens collected the eggs, and swept the barn floor.",
+   "explain": "Three actions in a row are a list, so they are separated by commas."
+  },
+  {
+   "rule": "comma after an introductory clause",
+   "cat": "punctuation",
+   "good": "When the rain finally stopped, we rode our bikes to the park.",
+   "bad": "When the rain finally stopped we rode our bikes to the park.",
+   "explain": "Put a comma after an opening clause that begins with a word like \"when.\""
+  },
+  {
+   "rule": "comma after an introductory clause",
+   "cat": "punctuation",
+   "good": "After the game ended, the players shook hands with the other team.",
+   "bad": "After the game ended the players shook hands with the other team.",
+   "explain": "Put a comma after an opening clause that begins with a word like \"after.\""
+  },
+  {
+   "rule": "comma after an introductory clause",
+   "cat": "punctuation",
+   "good": "If you finish your chores early, we can go to the movies.",
+   "bad": "If you finish your chores early we can go to the movies.",
+   "explain": "Put a comma after an opening clause that begins with \"if.\""
+  },
+  {
+   "rule": "comma in a compound sentence",
+   "cat": "punctuation",
+   "good": "I wanted to bake muffins, but we had run out of flour.",
+   "bad": "I wanted to bake muffins but we had run out of flour.",
+   "explain": "When \"but\" joins two complete sentences, put a comma before it."
+  },
+  {
+   "rule": "comma in a compound sentence",
+   "cat": "punctuation",
+   "good": "The museum opens at nine, and the first tour begins at ten.",
+   "bad": "The museum opens at nine and the first tour begins at ten.",
+   "explain": "When \"and\" joins two complete sentences, put a comma before it."
+  },
+  {
+   "rule": "comma in a compound sentence",
+   "cat": "punctuation",
+   "good": "Zara practiced her speech all week, so she felt calm on stage.",
+   "bad": "Zara practiced her speech all week so she felt calm on stage.",
+   "explain": "When \"so\" joins two complete sentences, put a comma before it."
+  },
+  {
+   "rule": "commas around an appositive",
+   "cat": "punctuation",
+   "good": "Mr. Okafor, our band director, plays five different instruments.",
+   "bad": "Mr. Okafor, our band director plays five different instruments.",
+   "explain": "A phrase that renames a noun needs a comma before it and after it."
+  },
+  {
+   "rule": "commas around an appositive",
+   "cat": "punctuation",
+   "good": "My best friend, a talented goalie, blocked every shot in the final game.",
+   "bad": "My best friend a talented goalie, blocked every shot in the final game.",
+   "explain": "A phrase that renames a noun needs a comma before it and after it."
+  },
+  {
+   "rule": "commas around an appositive",
+   "cat": "punctuation",
+   "good": "Lima, the capital of Peru, lies near the Pacific Ocean.",
+   "bad": "Lima, the capital of Peru lies near the Pacific Ocean.",
+   "explain": "\"The capital of Peru\" renames Lima, so it needs a comma on both sides."
+  },
+  {
+   "rule": "comma with direct address",
+   "cat": "punctuation",
+   "good": "Samir, please hand me the measuring cup from the top shelf.",
+   "bad": "Samir please hand me the measuring cup from the top shelf.",
+   "explain": "When you speak to someone by name, set the name off with a comma."
+  },
+  {
+   "rule": "comma with direct address",
+   "cat": "punctuation",
+   "good": "Thank you, Grandma, for the warm scarf you knitted for me.",
+   "bad": "Thank you Grandma, for the warm scarf you knitted for me.",
+   "explain": "The name of the person spoken to needs a comma before it and after it."
+  },
+  {
+   "rule": "comma with direct address",
+   "cat": "punctuation",
+   "good": "Class, open your notebooks to the first blank page.",
+   "bad": "Class open your notebooks to the first blank page.",
+   "explain": "The speaker is talking to the class, so \"Class\" is followed by a comma."
+  },
+  {
+   "rule": "commas in dates and addresses",
+   "cat": "punctuation",
+   "good": "My sister was born on March 3, 2015, in a small hospital.",
+   "bad": "My sister was born on March 3 2015, in a small hospital.",
+   "explain": "Put a comma between the day and the year in a date."
+  },
+  {
+   "rule": "commas in dates and addresses",
+   "cat": "punctuation",
+   "good": "The new library opened on Saturday, May 14, with a huge celebration.",
+   "bad": "The new library opened on Saturday May 14, with a huge celebration.",
+   "explain": "Put a comma between the day of the week and the month."
+  },
+  {
+   "rule": "commas in dates and addresses",
+   "cat": "punctuation",
+   "good": "Our pen pal lives in Austin, Texas, near a large park.",
+   "bad": "Our pen pal lives in Austin Texas, near a large park.",
+   "explain": "Put a comma between a city and its state."
+  },
+  {
+   "rule": "apostrophe in a possessive",
+   "cat": "punctuation",
+   "good": "The dog's leash is hanging on the hook by the back door.",
+   "bad": "The dogs leash is hanging on the hook by the back door.",
+   "explain": "The leash belongs to the dog, so add an apostrophe and \"s\": \"dog's.\""
+  },
+  {
+   "rule": "apostrophe in a possessive",
+   "cat": "punctuation",
+   "good": "Both teams' buses were parked behind the stadium after the game.",
+   "bad": "Both team's buses were parked behind the stadium after the game.",
+   "explain": "\"Both teams\" is plural, so the apostrophe goes after the \"s\": \"teams'.\""
+  },
+  {
+   "rule": "apostrophe in a possessive",
+   "cat": "punctuation",
+   "good": "The children's coats were piled on a bench in the hallway.",
+   "bad": "The childrens' coats were piled on a bench in the hallway.",
+   "explain": "\"Children\" is already plural, so add an apostrophe and \"s\": \"children's.\""
+  },
+  {
+   "rule": "apostrophe in a possessive",
+   "cat": "punctuation",
+   "good": "My teacher's desk is covered with plants and stacks of paper.",
+   "bad": "My teachers desk is covered with plants and stacks of paper.",
+   "explain": "The desk belongs to the teacher, so add an apostrophe and \"s\": \"teacher's.\""
+  },
+  {
+   "rule": "apostrophe in a contraction",
+   "cat": "punctuation",
+   "good": "I can't find the charger for my tablet anywhere in the house.",
+   "bad": "I cant find the charger for my tablet anywhere in the house.",
+   "explain": "\"Can't\" is short for \"cannot,\" so it needs an apostrophe."
+  },
+  {
+   "rule": "apostrophe in a contraction",
+   "cat": "punctuation",
+   "good": "We weren't ready when the photographer arrived at the school.",
+   "bad": "We werent ready when the photographer arrived at the school.",
+   "explain": "\"Weren't\" is short for \"were not.\" The apostrophe replaces the missing \"o.\""
+  },
+  {
+   "rule": "apostrophe in a contraction",
+   "cat": "punctuation",
+   "good": "She doesn't like mushrooms on her pizza or in her salad.",
+   "bad": "She does'nt like mushrooms on her pizza or in her salad.",
+   "explain": "The apostrophe takes the place of the missing \"o\" in \"not\": \"doesn't.\""
+  },
+  {
+   "rule": "no apostrophe in a plural",
+   "cat": "punctuation",
+   "good": "The bakery sells fresh muffins and bagels every morning before seven.",
+   "bad": "The bakery sells fresh muffin's and bagels every morning before seven.",
+   "explain": "A plain plural does not need an apostrophe: \"muffins.\""
+  },
+  {
+   "rule": "no apostrophe in a plural",
+   "cat": "punctuation",
+   "good": "Three puppies were sleeping in a basket near the fireplace.",
+   "bad": "Three puppy's were sleeping in a basket near the fireplace.",
+   "explain": "More than one puppy is \"puppies.\" An apostrophe shows ownership, not a plural."
+  },
+  {
+   "rule": "end punctuation",
+   "cat": "punctuation",
+   "good": "Where did you put the scissors after you wrapped the present?",
+   "bad": "Where did you put the scissors after you wrapped the present.",
+   "explain": "A sentence that asks a question ends with a question mark."
+  },
+  {
+   "rule": "end punctuation",
+   "cat": "punctuation",
+   "good": "Have you ever seen a meteor shower from the top of a mountain?",
+   "bad": "Have you ever seen a meteor shower from the top of a mountain.",
+   "explain": "A sentence that asks a question ends with a question mark."
+  },
+  {
+   "rule": "end punctuation",
+   "cat": "punctuation",
+   "good": "The coach asked whether anyone had seen the missing soccer balls.",
+   "bad": "The coach asked whether anyone had seen the missing soccer balls?",
+   "explain": "This sentence tells about a question but does not ask one, so it ends with a period."
+  },
+  {
+   "rule": "quotation marks",
+   "cat": "punctuation",
+   "good": "Hassan said, \"The bus will be here in five minutes.\"",
+   "bad": "Hassan said \"The bus will be here in five minutes.\"",
+   "explain": "Put a comma after words like \"said\" when they come before a quotation."
+  },
+  {
+   "rule": "quotation marks",
+   "cat": "punctuation",
+   "good": "\"Please close the window,\" said the nurse in a quiet voice.",
+   "bad": "\"Please close the window\" said the nurse in a quiet voice.",
+   "explain": "A comma separates the spoken words from the speaker, and it goes inside the quotation marks."
+  },
+  {
+   "rule": "quotation marks",
+   "cat": "punctuation",
+   "good": "My mother asked, \"Did you remember to water the tomato plants?\"",
+   "bad": "My mother asked, \"Did you remember to water the tomato plants?",
+   "explain": "Spoken words need quotation marks at the beginning and at the end."
+  },
+  {
+   "rule": "quotation marks",
+   "cat": "punctuation",
+   "good": "The guide whispered, \"Look at the owl in that tree.\"",
+   "bad": "The guide whispered, \"Look at the owl in that tree\".",
+   "explain": "The period at the end of a quotation goes inside the quotation marks."
+  },
+  {
+   "rule": "colon before a list",
+   "cat": "punctuation",
+   "good": "Bring the following items to camp: a flashlight, a raincoat, and a water bottle.",
+   "bad": "Bring the following items to camp a flashlight, a raincoat, and a water bottle.",
+   "explain": "Use a colon after a complete statement that introduces a list."
+  },
+  {
+   "rule": "colon before a list",
+   "cat": "punctuation",
+   "good": "The recipe requires three ingredients: flour, butter, and sugar.",
+   "bad": "The recipe requires three ingredients flour, butter, and sugar.",
+   "explain": "Use a colon after a complete statement that introduces a list."
+  },
+  {
+   "rule": "colon before a list",
+   "cat": "punctuation",
+   "good": "Our class will study these planets: Mars, Jupiter, and Saturn.",
+   "bad": "Our class will study these planets Mars, Jupiter, and Saturn.",
+   "explain": "Use a colon after a complete statement that introduces a list."
+  },
+  {
+   "rule": "first word of a sentence",
+   "cat": "capitalization",
+   "good": "The ferry leaves the dock at noon every day of the week.",
+   "bad": "the ferry leaves the dock at noon every day of the week.",
+   "explain": "The first word of every sentence begins with a capital letter."
+  },
+  {
+   "rule": "first word of a quotation",
+   "cat": "capitalization",
+   "good": "The waiter asked, \"Would you like more water with your meal?\"",
+   "bad": "The waiter asked, \"would you like more water with your meal?\"",
+   "explain": "The first word of a quoted sentence begins with a capital letter."
+  },
+  {
+   "rule": "first word of a quotation",
+   "cat": "capitalization",
+   "good": "Ravi shouted, \"The kite is stuck in the tree again!\"",
+   "bad": "Ravi shouted, \"the kite is stuck in the tree again!\"",
+   "explain": "The first word of a quoted sentence begins with a capital letter."
+  },
+  {
+   "rule": "proper nouns",
+   "cat": "capitalization",
+   "good": "My aunt moved to Chicago to work at a children's hospital.",
+   "bad": "My aunt moved to chicago to work at a children's hospital.",
+   "explain": "The name of a city is a proper noun, so it is capitalized."
+  },
+  {
+   "rule": "proper nouns",
+   "cat": "capitalization",
+   "good": "We learned that Brazil is the largest country in South America.",
+   "bad": "We learned that brazil is the largest country in South America.",
+   "explain": "The name of a country is a proper noun, so it is capitalized."
+  },
+  {
+   "rule": "proper nouns",
+   "cat": "capitalization",
+   "good": "Elif speaks Turkish at home and English at school.",
+   "bad": "Elif speaks turkish at home and English at school.",
+   "explain": "The names of languages are always capitalized."
+  },
+  {
+   "rule": "proper nouns",
+   "cat": "capitalization",
+   "good": "The Italian restaurant on our corner makes its own pasta daily.",
+   "bad": "The italian restaurant on our corner makes its own pasta daily.",
+   "explain": "Words that come from the name of a country, such as \"Italian,\" are capitalized."
+  },
+  {
+   "rule": "proper nouns",
+   "cat": "capitalization",
+   "good": "We spent the afternoon kayaking on Lake Tahoe with our cousins.",
+   "bad": "We spent the afternoon kayaking on lake Tahoe with our cousins.",
+   "explain": "\"Lake\" is part of the name of a specific place, so it is capitalized."
+  },
+  {
+   "rule": "days, months, and seasons",
+   "cat": "capitalization",
+   "good": "Soccer practice has been moved from Tuesday to Thursday this week.",
+   "bad": "Soccer practice has been moved from Tuesday to thursday this week.",
+   "explain": "The days of the week are always capitalized."
+  },
+  {
+   "rule": "days, months, and seasons",
+   "cat": "capitalization",
+   "good": "Our family reunion will be held in July at the lake.",
+   "bad": "Our family reunion will be held in july at the lake.",
+   "explain": "The months of the year are always capitalized."
+  },
+  {
+   "rule": "days, months, and seasons",
+   "cat": "capitalization",
+   "good": "The leaves on our maple tree turn red every fall.",
+   "bad": "The leaves on our maple tree turn red every Fall.",
+   "explain": "The names of the seasons are not capitalized."
+  },
+  {
+   "rule": "titles of people",
+   "cat": "capitalization",
+   "good": "We asked Dr. Patel about the best way to treat a sprain.",
+   "bad": "We asked dr. Patel about the best way to treat a sprain.",
+   "explain": "A title that comes before a person's name is capitalized."
+  },
+  {
+   "rule": "titles of people",
+   "cat": "capitalization",
+   "good": "The doctor told me to rest my ankle for a week.",
+   "bad": "The Doctor told me to rest my ankle for a week.",
+   "explain": "A job title used without a name is a common noun, so it is not capitalized."
+  },
+  {
+   "rule": "titles of people",
+   "cat": "capitalization",
+   "good": "Our school welcomed Mayor Alvarez yesterday for a reading with the first graders.",
+   "bad": "Our school welcomed mayor Alvarez yesterday for a reading with the first graders.",
+   "explain": "A title that comes before a person's name is capitalized."
+  },
+  {
+   "rule": "family titles",
+   "cat": "capitalization",
+   "good": "We thanked Aunt Keiko for the box of homemade jam she sent.",
+   "bad": "We thanked aunt Keiko for the box of homemade jam she sent.",
+   "explain": "A family title that comes before a person's name is capitalized."
+  },
+  {
+   "rule": "family titles",
+   "cat": "capitalization",
+   "good": "I asked Mom whether we could have tacos for dinner tonight.",
+   "bad": "I asked mom whether we could have tacos for dinner tonight.",
+   "explain": "When a family title is used as a name, it is capitalized."
+  },
+  {
+   "rule": "family titles",
+   "cat": "capitalization",
+   "good": "My dad taught me how to change a flat bicycle tire.",
+   "bad": "My Dad taught me how to change a flat bicycle tire.",
+   "explain": "After a word like \"my,\" a family title is a common noun and is not capitalized."
+  },
+  {
+   "rule": "school subjects",
+   "cat": "capitalization",
+   "good": "Chloe has Spanish first period and math right after lunch.",
+   "bad": "Chloe has spanish first period and math right after lunch.",
+   "explain": "Languages are always capitalized, even as school subjects."
+  },
+  {
+   "rule": "school subjects",
+   "cat": "capitalization",
+   "good": "My favorite subjects this year are science and history.",
+   "bad": "My favorite subjects this year are Science and history.",
+   "explain": "General school subjects are not capitalized unless they are languages."
+  },
+  {
+   "rule": "school subjects",
+   "cat": "capitalization",
+   "good": "I will take Algebra II and a drawing class next year.",
+   "bad": "I will take algebra II and a drawing class next year.",
+   "explain": "The name of a specific course, such as \"Algebra II,\" is capitalized."
+  },
+  {
+   "rule": "holidays",
+   "cat": "capitalization",
+   "good": "Our town holds a parade on Memorial Day every year.",
+   "bad": "Our town holds a parade on Memorial day every year.",
+   "explain": "Every important word in the name of a holiday is capitalized."
+  },
+  {
+   "rule": "holidays",
+   "cat": "capitalization",
+   "good": "We always eat pumpkin pie at my uncle's house on Thanksgiving.",
+   "bad": "We always eat pumpkin pie at my uncle's house on thanksgiving.",
+   "explain": "The names of holidays are capitalized."
+  },
+  {
+   "rule": "holidays",
+   "cat": "capitalization",
+   "good": "The fireworks on the Fourth of July lit up the whole harbor.",
+   "bad": "The fireworks on the fourth of July lit up the whole harbor.",
+   "explain": "\"Fourth of July\" is the name of a holiday, so \"Fourth\" is capitalized."
+  },
+  {
+   "rule": "regions and directions",
+   "cat": "capitalization",
+   "good": "My grandparents grew up in the South and still love sweet tea.",
+   "bad": "My grandparents grew up in the south and still love sweet tea.",
+   "explain": "A region of the country is capitalized: \"the South.\""
+  },
+  {
+   "rule": "regions and directions",
+   "cat": "capitalization",
+   "good": "We need to drive south for three miles to reach the gas station.",
+   "bad": "We need to drive South for three miles to reach the gas station.",
+   "explain": "A direction is not capitalized. Only the name of a region is."
+  },
+  {
+   "rule": "regions and directions",
+   "cat": "capitalization",
+   "good": "Many farms in the Midwest grow corn and soybeans.",
+   "bad": "Many farms in the midwest grow corn and soybeans.",
+   "explain": "\"The Midwest\" names a region of the country, so it is capitalized."
+  },
+  {
+   "rule": "regions and directions",
+   "cat": "capitalization",
+   "good": "The geese flew north over the lake as the weather warmed.",
+   "bad": "The geese flew North over the lake as the weather warmed.",
+   "explain": "A direction is not capitalized. Only the name of a region is."
+  },
+  {
+   "rule": "brand names",
+   "cat": "capitalization",
+   "good": "Our neighbor washes her Toyota truck in the driveway every Saturday morning.",
+   "bad": "Our neighbor washes her Toyota Truck in the driveway every Saturday morning.",
+   "explain": "The brand name is capitalized, but the common noun after it is not."
+  },
+  {
+   "rule": "brand names",
+   "cat": "capitalization",
+   "good": "Noor drew the poster with Crayola markers and glued on some glitter.",
+   "bad": "Noor drew the poster with crayola markers and glued on some glitter.",
+   "explain": "A brand name is a proper noun, so it is capitalized."
+  },
+  {
+   "rule": "historical events",
+   "cat": "capitalization",
+   "good": "Our history unit on the Civil War begins after spring break.",
+   "bad": "Our history unit on the Civil war begins after spring break.",
+   "explain": "Every important word in the name of a historical event is capitalized."
+  },
+  {
+   "rule": "historical events",
+   "cat": "capitalization",
+   "good": "My great-grandfather was a young pilot during World War II.",
+   "bad": "My great-grandfather was a young pilot during world War II.",
+   "explain": "Every important word in the name of a historical event is capitalized."
+  },
+  {
+   "rule": "historical events",
+   "cat": "capitalization",
+   "good": "The Boston Tea Party took place in December of 1773.",
+   "bad": "The Boston Tea party took place in December of 1773.",
+   "explain": "Every important word in the name of a historical event is capitalized."
+  },
+  {
+   "rule": "the pronoun I",
+   "cat": "capitalization",
+   "good": "My brother and I share a bedroom at the end of the hall.",
+   "bad": "My brother and i share a bedroom at the end of the hall.",
+   "explain": "The pronoun \"I\" is always a capital letter."
+  },
+  {
+   "rule": "the pronoun I",
+   "cat": "capitalization",
+   "good": "When the music stopped, I was the only one still dancing.",
+   "bad": "When the music stopped, i was the only one still dancing.",
+   "explain": "The pronoun \"I\" is always a capital letter."
+  }
+ ],
+ "spelling": [
+  {
+   "right": "separate",
+   "wrong": "seperate",
+   "good": "We sorted the glass and plastic bottles into separate bins.",
+   "explain": "There is \"a rat\" in \"separate\": sep-a-rate."
+  },
+  {
+   "right": "necessary",
+   "wrong": "neccessary",
+   "good": "A helmet is necessary whenever you ride a bike on the road.",
+   "explain": "\"Necessary\" has one \"c\" and two \"s\" letters, like a shirt with one collar and two sleeves."
+  },
+  {
+   "right": "definitely",
+   "wrong": "definately",
+   "good": "Our team will definitely practice on the field after school today.",
+   "explain": "\"Definitely\" has the word \"finite\" inside it."
+  },
+  {
+   "right": "receive",
+   "wrong": "recieve",
+   "good": "You will receive your library card in the mail next week.",
+   "explain": "Remember \"i before e except after c\": re-c-e-i-ve."
+  },
+  {
+   "right": "occurred",
+   "wrong": "occured",
+   "good": "The power failure occurred during the last inning of the game.",
+   "explain": "\"Occurred\" doubles both the \"c\" and the \"r.\""
+  },
+  {
+   "right": "embarrass",
+   "wrong": "embarass",
+   "good": "My little brother loves to embarrass me in front of my friends.",
+   "explain": "\"Embarrass\" has two \"r\" letters and two \"s\" letters."
+  },
+  {
+   "right": "rhythm",
+   "wrong": "rythm",
+   "good": "The drummer kept a steady rhythm throughout the entire song.",
+   "explain": "\"Rhythm\" starts with \"rh\" and has no a, e, i, o, or u."
+  },
+  {
+   "right": "calendar",
+   "wrong": "calandar",
+   "good": "I circled the date of the concert on the kitchen calendar.",
+   "explain": "\"Calendar\" ends in \"-dar,\" and the middle vowel is \"e.\""
+  },
+  {
+   "right": "privilege",
+   "wrong": "priviledge",
+   "good": "Staying up late on weekends is a privilege in our house.",
+   "explain": "There is no \"d\" in \"privilege.\" It has two \"i\" letters and then two \"e\" letters."
+  },
+  {
+   "right": "argument",
+   "wrong": "arguement",
+   "good": "The two brothers settled their argument by flipping a coin.",
+   "explain": "\"Argue\" drops its \"e\" before \"-ment\": argument."
+  },
+  {
+   "right": "beginning",
+   "wrong": "begining",
+   "good": "The beginning of the movie was slow, but the ending was exciting.",
+   "explain": "Double the \"n\" when adding \"-ing\" to \"begin.\""
+  },
+  {
+   "right": "believe",
+   "wrong": "beleive",
+   "good": "I believe the red notebook on the floor belongs to Marcus.",
+   "explain": "\"i before e\" here, and remember that there is a \"lie\" in \"believe.\""
+  },
+  {
+   "right": "business",
+   "wrong": "buisness",
+   "good": "My aunt runs a small business that sells handmade candles.",
+   "explain": "Think of \"busy\" + \"ness,\" with the \"y\" changed to \"i.\""
+  },
+  {
+   "right": "conscience",
+   "wrong": "concience",
+   "good": "His conscience told him to return the extra change to the cashier.",
+   "explain": "\"Conscience\" has the word \"science\" inside it."
+  },
+  {
+   "right": "disappear",
+   "wrong": "dissapear",
+   "good": "The magician made a silver coin disappear behind a silk scarf.",
+   "explain": "\"Dis\" + \"appear\": one \"s\" and two \"p\" letters."
+  },
+  {
+   "right": "environment",
+   "wrong": "enviroment",
+   "good": "Recycling cans and bottles is one simple way to protect the environment.",
+   "explain": "Do not forget the \"n\" before \"-ment\": environ-ment."
+  },
+  {
+   "right": "February",
+   "wrong": "Febuary",
+   "good": "The science fair will be held on the second Friday in February.",
+   "explain": "\"February\" has an \"r\" right after the \"b\": Feb-ru-ary."
+  },
+  {
+   "right": "foreign",
+   "wrong": "foriegn",
+   "good": "My uncle collects foreign coins from every country he visits.",
+   "explain": "\"Foreign\" breaks the \"i before e\" rule: for-e-i-gn."
+  },
+  {
+   "right": "government",
+   "wrong": "goverment",
+   "good": "Our class is learning how the state government passes new laws.",
+   "explain": "A government must \"govern,\" so keep the \"n\": govern-ment."
+  },
+  {
+   "right": "guarantee",
+   "wrong": "garantee",
+   "good": "The store offers a guarantee on every bicycle that it sells.",
+   "explain": "\"Guarantee\" starts with \"gua,\" like \"guard.\""
+  },
+  {
+   "right": "height",
+   "wrong": "hieght",
+   "good": "The nurse measured my height and weight during the checkup.",
+   "explain": "\"Height\" has \"eight\" inside it and does not end in \"th.\""
+  },
+  {
+   "right": "immediately",
+   "wrong": "immediatly",
+   "good": "Please call me immediately if the puppy gets out of the yard.",
+   "explain": "Keep the \"e\" from \"immediate\" before adding \"-ly.\""
+  },
+  {
+   "right": "independent",
+   "wrong": "independant",
+   "good": "My older sister became more independent after she learned to drive.",
+   "explain": "\"Independent\" ends in \"-ent,\" and every vowel after the first \"i\" is an \"e.\""
+  },
+  {
+   "right": "knowledge",
+   "wrong": "knowlege",
+   "good": "Her knowledge of birds helped us identify the hawk above the field.",
+   "explain": "\"Knowledge\" is \"know\" + \"ledge.\""
+  },
+  {
+   "right": "library",
+   "wrong": "libary",
+   "good": "The town library stays open until eight o'clock on weeknights.",
+   "explain": "Say both \"r\" sounds: li-brar-y."
+  },
+  {
+   "right": "license",
+   "wrong": "lisence",
+   "good": "My cousin finally got his driver's license last Tuesday.",
+   "explain": "In \"license,\" the \"c\" comes first and the \"s\" comes second."
+  },
+  {
+   "right": "neighbor",
+   "wrong": "nieghbor",
+   "good": "Our neighbor waters the plants whenever we go out of town.",
+   "explain": "\"Neighbor\" uses \"ei,\" which sounds like \"a,\" as in \"weigh.\""
+  },
+  {
+   "right": "occasion",
+   "wrong": "ocassion",
+   "good": "We use the fancy plates only on a special occasion.",
+   "explain": "\"Occasion\" has two \"c\" letters and only one \"s.\""
+  },
+  {
+   "right": "parallel",
+   "wrong": "paralell",
+   "good": "The two railroad tracks run parallel to the river for miles.",
+   "explain": "The two \"l\" letters in the middle of \"parallel\" look like parallel lines."
+  },
+  {
+   "right": "recommend",
+   "wrong": "reccomend",
+   "good": "Can you recommend a good book about the history of baseball?",
+   "explain": "\"Re\" + \"commend\": one \"c\" and two \"m\" letters."
+  },
+  {
+   "right": "restaurant",
+   "wrong": "restaraunt",
+   "good": "We celebrated my birthday at a small restaurant near the harbor.",
+   "explain": "The \"au\" comes in the middle: rest-au-rant."
+  },
+  {
+   "right": "schedule",
+   "wrong": "schedual",
+   "good": "The bus schedule will change when summer vacation begins.",
+   "explain": "\"Schedule\" starts like \"school\" and ends in \"-ule.\""
+  },
+  {
+   "right": "sincerely",
+   "wrong": "sincerly",
+   "good": "She sincerely thanked the firefighters for rescuing her kitten.",
+   "explain": "Keep the \"e\" from \"sincere\" before adding \"-ly.\""
+  },
+  {
+   "right": "success",
+   "wrong": "sucess",
+   "good": "The bake sale was a huge success and raised four hundred dollars.",
+   "explain": "\"Success\" has two \"c\" letters and ends with two \"s\" letters."
+  },
+  {
+   "right": "tomorrow",
+   "wrong": "tommorow",
+   "good": "We will finish painting the fence tomorrow if the weather stays dry.",
+   "explain": "\"Tomorrow\" has one \"m\" and two \"r\" letters."
+  },
+  {
+   "right": "truly",
+   "wrong": "truely",
+   "good": "I was truly surprised when my friends shouted from behind the couch.",
+   "explain": "\"True\" drops its \"e\" before \"-ly\": truly."
+  },
+  {
+   "right": "weird",
+   "wrong": "wierd",
+   "good": "A weird noise from the attic woke everyone in the house.",
+   "explain": "\"Weird\" is weird because it breaks the \"i before e\" rule: w-e-i-rd."
+  },
+  {
+   "right": "accommodate",
+   "wrong": "accomodate",
+   "good": "The new gym can accommodate more than five hundred fans.",
+   "explain": "\"Accommodate\" is big enough to hold two \"c\" letters and two \"m\" letters."
+  },
+  {
+   "right": "achieve",
+   "wrong": "acheive",
+   "good": "You can achieve almost any goal if you practice every day.",
+   "explain": "\"i before e\" applies here: ach-i-e-ve."
+  },
+  {
+   "right": "across",
+   "wrong": "accross",
+   "good": "A family of ducks waddled across the road in a neat line.",
+   "explain": "\"Across\" has only one \"c\": a + cross."
+  },
+  {
+   "right": "address",
+   "wrong": "adress",
+   "good": "Please write your address clearly on the front of the envelope.",
+   "explain": "\"Address\" has two \"d\" letters and two \"s\" letters."
+  },
+  {
+   "right": "apparent",
+   "wrong": "apparant",
+   "good": "It was apparent from her smile that she had won the race.",
+   "explain": "\"Apparent\" has two \"p\" letters and ends in \"-ent.\""
+  },
+  {
+   "right": "athlete",
+   "wrong": "athelete",
+   "good": "Every athlete on the team must pass a physical exam.",
+   "explain": "\"Athlete\" has only two syllables: ath-lete. There is no \"e\" after \"th.\""
+  },
+  {
+   "right": "basically",
+   "wrong": "basicly",
+   "good": "The two phones are basically the same except for the color.",
+   "explain": "Add \"-ally\" to \"basic\": basic-ally."
+  },
+  {
+   "right": "beautiful",
+   "wrong": "beutiful",
+   "good": "We watched a beautiful sunset from the top of the hill.",
+   "explain": "\"Beautiful\" begins with \"beau,\" which has three vowels in a row: e-a-u."
+  },
+  {
+   "right": "category",
+   "wrong": "catagory",
+   "good": "Each book in the contest was placed in a different category.",
+   "explain": "The second vowel in \"category\" is an \"e\": cat-e-gory."
+  },
+  {
+   "right": "cemetery",
+   "wrong": "cemetary",
+   "good": "An old stone wall surrounds the cemetery at the edge of town.",
+   "explain": "Every vowel in \"cemetery\" is an \"e.\""
+  },
+  {
+   "right": "committee",
+   "wrong": "commitee",
+   "good": "The dance committee chose blue and silver for the decorations.",
+   "explain": "\"Committee\" doubles three letters: \"m,\" \"t,\" and \"e.\""
+  },
+  {
+   "right": "completely",
+   "wrong": "completly",
+   "good": "The pond was completely frozen by the end of December.",
+   "explain": "Keep the \"e\" from \"complete\" before adding \"-ly.\""
+  },
+  {
+   "right": "conscious",
+   "wrong": "concious",
+   "good": "The skater was conscious and talking after her fall on the ice.",
+   "explain": "\"Conscious\" has \"sc\" in the middle: con-sc-ious."
+  },
+  {
+   "right": "curiosity",
+   "wrong": "curiousity",
+   "good": "The kitten's curiosity led it straight into the laundry basket.",
+   "explain": "\"Curious\" drops its second \"u\" in \"curiosity.\""
+  },
+  {
+   "right": "describe",
+   "wrong": "discribe",
+   "good": "Can you describe the jacket that you lost at the park?",
+   "explain": "\"Describe\" begins with \"de,\" not \"di.\""
+  },
+  {
+   "right": "desperate",
+   "wrong": "desparate",
+   "good": "The hikers were desperate for water after the long climb.",
+   "explain": "The middle vowel in \"desperate\" is an \"e\": des-per-ate."
+  },
+  {
+   "right": "different",
+   "wrong": "diffrent",
+   "good": "My twin cousins like very different kinds of music.",
+   "explain": "\"Different\" has three syllables: dif-fer-ent. Do not skip the first \"e.\""
+  },
+  {
+   "right": "disappoint",
+   "wrong": "dissapoint",
+   "good": "I did not want to disappoint my coach by missing practice.",
+   "explain": "\"Dis\" + \"appoint\": one \"s\" and two \"p\" letters."
+  },
+  {
+   "right": "discipline",
+   "wrong": "disipline",
+   "good": "Learning to play the violin takes patience and a lot of discipline.",
+   "explain": "\"Discipline\" has \"sc\" near the beginning: dis-ci-pline."
+  },
+  {
+   "right": "eighth",
+   "wrong": "eigth",
+   "good": "My brother finished eighth in a race with sixty runners.",
+   "explain": "\"Eighth\" is \"eight\" plus one more \"h.\""
+  },
+  {
+   "right": "excellent",
+   "wrong": "excellant",
+   "good": "The chef made an excellent stew with carrots and potatoes.",
+   "explain": "\"Excellent\" has two \"l\" letters and ends in \"-ent.\""
+  },
+  {
+   "right": "exercise",
+   "wrong": "excercise",
+   "good": "Swimming is good exercise for people of every age.",
+   "explain": "\"Exercise\" has no \"c\" right after the \"x\": ex-er-cise."
+  },
+  {
+   "right": "experience",
+   "wrong": "experiance",
+   "good": "Camping in the desert was a new experience for our whole family.",
+   "explain": "\"Experience\" ends in \"-ence,\" not \"-ance.\""
+  },
+  {
+   "right": "familiar",
+   "wrong": "familar",
+   "good": "The song on the radio sounded familiar to my grandfather.",
+   "explain": "\"Familiar\" ends in \"-liar\": fami-liar."
+  },
+  {
+   "right": "finally",
+   "wrong": "finaly",
+   "good": "The rain finally stopped just before the wedding began.",
+   "explain": "\"Final\" + \"ly\" gives two \"l\" letters: finally."
+  },
+  {
+   "right": "forty",
+   "wrong": "fourty",
+   "good": "There are forty desks in the largest classroom at our school.",
+   "explain": "\"Four\" loses its \"u\" in \"forty.\""
+  },
+  {
+   "right": "friend",
+   "wrong": "freind",
+   "good": "My best friend moved to a house three blocks from mine.",
+   "explain": "A friend stays to the \"end\": fri-end."
+  },
+  {
+   "right": "grammar",
+   "wrong": "grammer",
+   "good": "Our teacher corrected the grammar in my essay with a green pen.",
+   "explain": "\"Grammar\" ends in \"-ar,\" not \"-er.\""
+  },
+  {
+   "right": "grateful",
+   "wrong": "greatful",
+   "good": "We were grateful for the warm soup after shoveling the driveway.",
+   "explain": "\"Grateful\" comes from \"gratitude,\" not from \"great.\""
+  },
+  {
+   "right": "happened",
+   "wrong": "happend",
+   "good": "Nobody could explain what happened to the missing sandwich.",
+   "explain": "Add \"-ed\" to \"happen\": happen-ed."
+  },
+  {
+   "right": "humorous",
+   "wrong": "humerous",
+   "good": "The author wrote a humorous story about a goat that ate homework.",
+   "explain": "\"Humorous\" is \"humor\" + \"ous.\""
+  },
+  {
+   "right": "imaginary",
+   "wrong": "imaginery",
+   "good": "My little sister has an imaginary friend named Captain Noodle.",
+   "explain": "\"Imaginary\" ends in \"-ary,\" not \"-ery.\""
+  },
+  {
+   "right": "interrupt",
+   "wrong": "interupt",
+   "good": "Please do not interrupt while someone else is speaking.",
+   "explain": "\"Interrupt\" has two \"r\" letters: inter-rupt."
+  },
+  {
+   "right": "interesting",
+   "wrong": "intresting",
+   "good": "The museum had an interesting exhibit about ancient ships.",
+   "explain": "Do not skip the first \"e\": in-ter-est-ing."
+  },
+  {
+   "right": "jewelry",
+   "wrong": "jewelery",
+   "good": "She keeps her jewelry in a wooden box on the dresser.",
+   "explain": "Add only \"-ry\" to \"jewel\": jewel-ry."
+  },
+  {
+   "right": "laboratory",
+   "wrong": "labratory",
+   "good": "We wore goggles in the laboratory while we heated the liquid.",
+   "explain": "People \"labor\" in a laboratory: labor-atory."
+  },
+  {
+   "right": "length",
+   "wrong": "lenth",
+   "good": "Measure the length of the table before you buy a cloth for it.",
+   "explain": "\"Length\" comes from \"long,\" so keep the \"g.\""
+  },
+  {
+   "right": "marriage",
+   "wrong": "marrige",
+   "good": "My grandparents celebrated fifty years of marriage last June.",
+   "explain": "\"Marriage\" keeps an \"a\" before \"-ge\": marri-age."
+  },
+  {
+   "right": "mischievous",
+   "wrong": "mischievious",
+   "good": "The mischievous puppy hid one of my slippers under the bed.",
+   "explain": "\"Mischievous\" has three syllables and no \"i\" after the \"v\": mis-chie-vous."
+  },
+  {
+   "right": "misspell",
+   "wrong": "mispell",
+   "good": "Many people misspell the name of our street on envelopes.",
+   "explain": "\"Mis\" + \"spell\" gives two \"s\" letters."
+  },
+  {
+   "right": "muscle",
+   "wrong": "mussle",
+   "good": "I pulled a muscle in my leg during the last lap.",
+   "explain": "\"Muscle\" has a silent \"c,\" as in \"muscular.\""
+  },
+  {
+   "right": "niece",
+   "wrong": "neice",
+   "good": "My niece learned to ride a tricycle when she was three.",
+   "explain": "\"i before e\" applies here: n-i-e-ce."
+  },
+  {
+   "right": "noticeable",
+   "wrong": "noticable",
+   "good": "The scratch on the car door was barely noticeable after it was polished.",
+   "explain": "Keep the \"e\" from \"notice\" so that the \"c\" stays soft: notice-able."
+  },
+  {
+   "right": "opinion",
+   "wrong": "oppinion",
+   "good": "In my opinion, the blue poster is easier to read.",
+   "explain": "\"Opinion\" has only one \"p.\""
+  },
+  {
+   "right": "opportunity",
+   "wrong": "oppurtunity",
+   "good": "The field trip gave us an opportunity to see real fossils.",
+   "explain": "\"Opportunity\" has two \"p\" letters followed by \"or\": op-por-tunity."
+  },
+  {
+   "right": "particular",
+   "wrong": "particuler",
+   "good": "Is there a particular flavor of ice cream that you want?",
+   "explain": "\"Particular\" ends in \"-lar,\" like \"regular.\""
+  },
+  {
+   "right": "peculiar",
+   "wrong": "peculier",
+   "good": "The soup had a peculiar smell, so nobody wanted to taste it.",
+   "explain": "\"Peculiar\" ends in \"-liar,\" like \"familiar.\""
+  },
+  {
+   "right": "piece",
+   "wrong": "peice",
+   "good": "May I have another piece of cornbread with my chili?",
+   "explain": "Remember \"a piece of pie\": both begin with \"pie.\""
+  },
+  {
+   "right": "pleasant",
+   "wrong": "plesant",
+   "good": "A pleasant breeze blew through the open windows all afternoon.",
+   "explain": "\"Pleasant\" comes from \"please,\" so it keeps the \"ea.\""
+  },
+  {
+   "right": "possess",
+   "wrong": "posess",
+   "good": "Some lizards possess the ability to grow a new tail.",
+   "explain": "\"Possess\" possesses two pairs of \"s\" letters."
+  },
+  {
+   "right": "probably",
+   "wrong": "probaly",
+   "good": "We will probably leave for the airport before sunrise.",
+   "explain": "\"Probably\" comes from \"probable,\" so keep the \"b\" before \"-ly.\""
+  },
+  {
+   "right": "professor",
+   "wrong": "proffesor",
+   "good": "The professor showed us photographs of distant galaxies.",
+   "explain": "\"Professor\" has one \"f\" and two \"s\" letters."
+  },
+  {
+   "right": "really",
+   "wrong": "realy",
+   "good": "I really enjoyed the play that the seventh graders performed.",
+   "explain": "\"Real\" + \"ly\" gives two \"l\" letters: really."
+  },
+  {
+   "right": "referred",
+   "wrong": "refered",
+   "good": "The speaker referred to her notes only once during the talk.",
+   "explain": "Double the \"r\" when adding \"-ed\" to \"refer.\""
+  },
+  {
+   "right": "relief",
+   "wrong": "releif",
+   "good": "It was a relief to find my wallet in the car.",
+   "explain": "\"i before e\" applies here: rel-i-e-f."
+  },
+  {
+   "right": "remember",
+   "wrong": "remeber",
+   "good": "Did you remember to lock the gate behind the barn?",
+   "explain": "\"Remember\" is \"re\" + \"member.\""
+  },
+  {
+   "right": "responsible",
+   "wrong": "responsable",
+   "good": "Each camper is responsible for washing a plate and a cup.",
+   "explain": "\"Responsible\" ends in \"-ible,\" not \"-able.\""
+  },
+  {
+   "right": "scissors",
+   "wrong": "sissors",
+   "good": "Use the small scissors to trim the edges of the photograph.",
+   "explain": "\"Scissors\" begins with \"sc\" and has two \"s\" letters in the middle."
+  },
+  {
+   "right": "similar",
+   "wrong": "similer",
+   "good": "The two paintings look similar, but one is much older.",
+   "explain": "\"Similar\" ends in \"-lar,\" like \"regular.\""
+  },
+  {
+   "right": "strength",
+   "wrong": "strenth",
+   "good": "Lifting those heavy boxes took all of my strength.",
+   "explain": "\"Strength\" comes from \"strong,\" so keep the \"g.\""
+  },
+  {
+   "right": "surprise",
+   "wrong": "suprise",
+   "good": "We planned a surprise party for our teacher on her last day.",
+   "explain": "\"Surprise\" has an \"r\" before the \"p\": sur-prise."
+  },
+  {
+   "right": "temperature",
+   "wrong": "temperture",
+   "good": "The temperature dropped below freezing shortly after midnight.",
+   "explain": "\"Temperature\" has four syllables: tem-per-a-ture."
+  },
+  {
+   "right": "thorough",
+   "wrong": "thourough",
+   "good": "The mechanic did a thorough check of the brakes and tires.",
+   "explain": "\"Thorough\" is \"through\" with an extra \"o\" after the \"th.\""
+  },
+  {
+   "right": "together",
+   "wrong": "togather",
+   "good": "The whole family worked together to clean the garage.",
+   "explain": "Break it into three small words: to-get-her."
+  },
+  {
+   "right": "tongue",
+   "wrong": "tounge",
+   "good": "I burned my tongue on the hot chocolate this morning.",
+   "explain": "\"Tongue\" ends in \"-gue,\" like \"league.\""
+  },
+  {
+   "right": "until",
+   "wrong": "untill",
+   "good": "We waited on the porch until the thunder finally stopped.",
+   "explain": "\"Until\" has only one \"l,\" even though \"till\" has two."
+  },
+  {
+   "right": "usually",
+   "wrong": "usualy",
+   "good": "My dog usually sleeps at the foot of my bed.",
+   "explain": "\"Usual\" + \"ly\" gives two \"l\" letters: usually."
+  },
+  {
+   "right": "vacuum",
+   "wrong": "vaccuum",
+   "good": "I vacuum the living room carpet every Saturday morning.",
+   "explain": "\"Vacuum\" has one \"c\" and two \"u\" letters."
+  },
+  {
+   "right": "vegetable",
+   "wrong": "vegtable",
+   "good": "Spinach is the only vegetable that my brother refuses to eat.",
+   "explain": "Do not skip the second \"e\": veg-e-table."
+  },
+  {
+   "right": "Wednesday",
+   "wrong": "Wensday",
+   "good": "Band practice has been moved to Wednesday this week.",
+   "explain": "Say it the way it is spelled: Wed-nes-day."
+  },
+  {
+   "right": "guard",
+   "wrong": "gaurd",
+   "good": "A guard stood beside the entrance to the museum all day.",
+   "explain": "In \"guard,\" the \"u\" comes before the \"a.\""
+  },
+  {
+   "right": "ceiling",
+   "wrong": "cieling",
+   "good": "A spider crawled slowly across the ceiling above my desk.",
+   "explain": "Remember \"i before e except after c\": c-e-i-ling."
+  }
+ ],
+ "composition": [
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nMaya studied her lines every night for a month; ____, she remembered every word on opening night.",
+   "correct": "as a result",
+   "wrong": [
+    "however",
+    "in contrast",
+    "for example"
+   ],
+   "explain": "Remembering every word was caused by all that studying, so a cause-and-effect phrase is needed."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nThe forecast promised sunshine all day. ____, a heavy rain began to fall just as the picnic started.",
+   "correct": "However",
+   "wrong": [
+    "Therefore",
+    "For instance",
+    "As a result"
+   ],
+   "explain": "The rain is the opposite of what the forecast promised, so a contrast word is needed."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nMany desert animals avoid the daytime heat. ____, the kangaroo rat stays in its burrow until the sun goes down.",
+   "correct": "For example",
+   "wrong": [
+    "However",
+    "On the other hand",
+    "Otherwise"
+   ],
+   "explain": "The kangaroo rat is one example of a desert animal that avoids the heat."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nFirst, measure the flour and sugar into a large bowl. ____, stir in the eggs and milk until the batter is smooth.",
+   "correct": "Next",
+   "wrong": [
+    "Nevertheless",
+    "In contrast",
+    "For example"
+   ],
+   "explain": "These are steps in order, so a time-order word is needed."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nOmar wanted to join both the band and the soccer team; ____, the two groups practiced at the same time.",
+   "correct": "unfortunately",
+   "wrong": [
+    "therefore",
+    "similarly",
+    "for example"
+   ],
+   "explain": "The second idea is a problem that gets in the way of what Omar wanted."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nYou should water the seedlings every morning; ____, they will dry out and wilt within a few days.",
+   "correct": "otherwise",
+   "wrong": [
+    "likewise",
+    "for instance",
+    "in addition"
+   ],
+   "explain": "\"Otherwise\" means \"if you do not,\" which tells what will happen without water."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nThe old bridge was too narrow for two cars to pass. ____, it had begun to crack near the middle.",
+   "correct": "In addition",
+   "wrong": [
+    "In contrast",
+    "For example",
+    "Instead"
+   ],
+   "explain": "The second sentence adds another problem with the bridge, so an adding phrase is needed."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nBees carry pollen from flower to flower. ____, some bats pollinate plants while they feed at night.",
+   "correct": "Similarly",
+   "wrong": [
+    "Therefore",
+    "Instead",
+    "As a result"
+   ],
+   "explain": "Bats do the same job that bees do, so a word that shows likeness is needed."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\n____ the museum was crowded, we managed to see every exhibit before closing time.",
+   "correct": "Although",
+   "wrong": [
+    "Because",
+    "Unless",
+    "Since"
+   ],
+   "explain": "Seeing everything is surprising in a crowded museum, so a contrast word is needed."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nThe team had lost its first six games. ____, the players kept coming to practice early and working hard.",
+   "correct": "Even so",
+   "wrong": [
+    "For example",
+    "In other words",
+    "Likewise"
+   ],
+   "explain": "Working hard after losing is unexpected, so a contrast phrase is needed."
+  },
+  {
+   "type": "transition",
+   "stem": "Choose the word or phrase that best completes the sentence.\nLin did not take the bus to the science museum. ____, she rode her bike along the river path.",
+   "correct": "Instead",
+   "wrong": [
+    "Likewise",
+    "For example",
+    "Nevertheless"
+   ],
+   "explain": "The second sentence tells what Lin did in place of taking the bus."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "After the game, the coach handed a trophy to each player.",
+   "wrong": [
+    "A trophy, after the game, to each player was handed by the coach.",
+    "The coach, to each player after the game, handed a trophy to them.",
+    "Each player was handed, by the coach after the game was over with, a trophy."
+   ],
+   "explain": "The clear sentence names who did the action first and uses no extra words."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "Lena found a wallet while she was walking her dog.",
+   "wrong": [
+    "Walking her dog, a wallet was found by Lena.",
+    "Lena found a wallet walking her dog.",
+    "While walking her dog was when Lena found a wallet."
+   ],
+   "explain": "The clear sentence shows that Lena, not the wallet, was walking the dog."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "The bakery on Pine Street sells fresh bread every morning.",
+   "wrong": [
+    "Fresh bread is what the bakery on Pine Street every morning sells.",
+    "Every morning, the bakery sells bread on Pine Street that is fresh.",
+    "The bakery that is on Pine Street, it sells fresh bread every morning."
+   ],
+   "explain": "The clear sentence puts the subject, verb, and object in a natural order with no extra words."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "Because the bridge was closed, we took a longer route to school.",
+   "wrong": [
+    "The bridge being closed, a longer route to school is what we took.",
+    "We took a longer route to school, the reason being because the bridge was closed.",
+    "The bridge was closed, and a longer route to school was taken by us because of that."
+   ],
+   "explain": "The clear sentence states the cause and the result directly."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "My grandfather taught me to play chess when I was seven.",
+   "wrong": [
+    "When I was seven, to play chess was taught to me by my grandfather.",
+    "My grandfather, when I was seven, he taught me to play chess.",
+    "Playing chess was what my grandfather taught me how to do at seven."
+   ],
+   "explain": "The clear sentence is direct and makes it plain who was seven."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "The students cheered loudly when the principal announced a snow day.",
+   "wrong": [
+    "When a snow day was announced by the principal, loud cheering was done by the students.",
+    "The students cheered loudly when the principal announced a snow day to them in a loud way.",
+    "Announcing a snow day, the students cheered loudly for the principal."
+   ],
+   "explain": "The clear sentence tells who cheered and who made the announcement without extra words."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "Ana wore her bright red boots to the parade.",
+   "wrong": [
+    "Ana wore her boots to the parade that were bright red.",
+    "Bright red, Ana wore her boots to the parade.",
+    "To the parade Ana wore boots, and they were hers and bright red."
+   ],
+   "explain": "The describing words \"bright red\" belong right next to \"boots.\""
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "We need to buy milk, eggs, and bread at the store.",
+   "wrong": [
+    "Milk, eggs, and bread are the things that at the store we are needing to buy.",
+    "At the store we need to buy milk, and also eggs, and also to buy bread.",
+    "What we need at the store to buy is milk, eggs, and bread are needed."
+   ],
+   "explain": "The clear sentence lists the three items once, in a simple order."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "The puppy chewed the shoe that I had left by the door.",
+   "wrong": [
+    "By the door, the puppy chewed the shoe that I had left.",
+    "The shoe that I had left was chewed, by the door, by the puppy.",
+    "I had left the shoe by the door, and chewing it was done by the puppy."
+   ],
+   "explain": "The clear sentence keeps \"by the door\" next to the words it describes."
+  },
+  {
+   "type": "clearest",
+   "stem": "Which of these expresses the idea most clearly?",
+   "correct": "Javier finished his homework before he went to soccer practice.",
+   "wrong": [
+    "Before going to soccer practice, his homework was finished by Javier.",
+    "Javier finished, before he went to soccer practice, his homework first beforehand.",
+    "Javier went to soccer practice, but before that happened his homework was what he finished."
+   ],
+   "explain": "The clear sentence gives the events in order and does not repeat itself."
+  },
+  {
+   "type": "topic",
+   "stem": "Which sentence does NOT belong in a paragraph that begins with this topic sentence?\nTopic sentence: Honeybees work together to keep their hive running.",
+   "correct": "Many people enjoy honey on toast or in tea.",
+   "wrong": [
+    "Worker bees gather nectar and bring it back to the hive.",
+    "Some bees fan their wings to keep the hive cool.",
+    "Guard bees protect the entrance from intruders."
+   ],
+   "explain": "The paragraph is about jobs that bees do in the hive, not about how people eat honey."
+  },
+  {
+   "type": "topic",
+   "stem": "Which sentence best supports this topic sentence?\nTopic sentence: Regular exercise helps students do better in school.",
+   "correct": "Students who are active often find it easier to pay attention in class.",
+   "wrong": [
+    "Many schools have a gym and a playing field.",
+    "Some students would rather read than play sports.",
+    "Running shoes come in many colors and styles."
+   ],
+   "explain": "Only this sentence connects exercise to doing better in school."
+  },
+  {
+   "type": "topic",
+   "stem": "Which sentence does NOT belong in a paragraph that begins with this topic sentence?\nTopic sentence: The city library offers much more than books.",
+   "correct": "The library building is made of red brick.",
+   "wrong": [
+    "Visitors can borrow movies and music for free.",
+    "Free computer classes are held there every Tuesday.",
+    "Children can attend story hours and craft workshops."
+   ],
+   "explain": "The paragraph is about what the library offers, not what the building looks like."
+  },
+  {
+   "type": "topic",
+   "stem": "Which topic sentence best fits a paragraph containing these details?\nThe cactus stores water in its thick stem. Its spines protect it from thirsty animals. Its roots spread wide to catch every drop of rain.",
+   "correct": "The cactus is well suited to life in the desert.",
+   "wrong": [
+    "Deserts are found on several continents.",
+    "Many people keep cactus plants in their homes.",
+    "Rain rarely falls in the desert."
+   ],
+   "explain": "Every detail explains how the cactus survives in a dry place."
+  },
+  {
+   "type": "topic",
+   "stem": "Which sentence best supports this topic sentence?\nTopic sentence: Learning to cook is a useful skill for teenagers.",
+   "correct": "A teenager who can make simple meals can help the family and save money.",
+   "wrong": [
+    "Many restaurants are open late at night.",
+    "Some kitchens have gas stoves, and others have electric ones.",
+    "Cooking shows are popular on television."
+   ],
+   "explain": "Only this sentence gives a reason that cooking is useful for a teenager."
+  },
+  {
+   "type": "topic",
+   "stem": "Which sentence does NOT belong in a paragraph that begins with this topic sentence?\nTopic sentence: A bicycle should be checked carefully before a long ride.",
+   "correct": "The first bicycles were built more than two hundred years ago.",
+   "wrong": [
+    "The tires should be filled with enough air.",
+    "The brakes need to grip firmly when they are squeezed.",
+    "The chain should be clean and lightly oiled."
+   ],
+   "explain": "The paragraph is about checking a bicycle, not about the history of bicycles."
+  },
+  {
+   "type": "topic",
+   "stem": "Which topic is best for a one-paragraph theme?",
+   "correct": "How to pack a healthy school lunch",
+   "wrong": [
+    "The history of food around the world",
+    "Farming in North and South America",
+    "Everything about nutrition and health"
+   ],
+   "explain": "One paragraph can cover only a small, specific topic. The other topics are far too broad."
+  },
+  {
+   "type": "topic",
+   "stem": "Which sentence best fits in a paragraph that begins with this topic sentence?\nTopic sentence: Sea otters use tools to get their food.",
+   "correct": "An otter will float on its back and crack a clam open with a rock.",
+   "wrong": [
+    "Sea otters have very thick fur.",
+    "Otter pups stay with their mothers for several months.",
+    "Sea otters live along the coast of the Pacific Ocean."
+   ],
+   "explain": "Only this sentence shows an otter using a tool, a rock, to get food."
+  },
+  {
+   "type": "topic",
+   "stem": "Which sentence does NOT belong in a paragraph that begins with this topic sentence?\nTopic sentence: Our school garden teaches students about science.",
+   "correct": "The garden gate was painted green last year.",
+   "wrong": [
+    "Students measure how fast the bean plants grow each week.",
+    "Classes test the soil to learn which plants will thrive.",
+    "Students observe the insects that visit the flowers."
+   ],
+   "explain": "The color of the gate has nothing to do with learning science."
+  },
+  {
+   "type": "topic",
+   "stem": "Which topic sentence best fits a paragraph containing these details?\nThe crew checks the weather reports. The pilots review the route. Mechanics inspect the engines and tires.",
+   "correct": "Many careful steps are taken before an airplane takes off.",
+   "wrong": [
+    "Airplanes can fly faster than trains.",
+    "Pilots must train for many years.",
+    "Airports are busy places during the holidays."
+   ],
+   "explain": "All three details are things done to get a plane ready for takeoff."
+  },
+  {
+   "type": "topic",
+   "stem": "Which topic is best for a one-paragraph theme?",
+   "correct": "Why my street needs a stop sign",
+   "wrong": [
+    "Transportation in the modern world",
+    "The history of roads and highways",
+    "Traffic laws in every state"
+   ],
+   "explain": "One paragraph can cover only a small, specific topic. The other topics would each need a whole book."
+  },
+  {
+   "type": "order",
+   "stem": "Which sentence should come first in a paragraph made from these sentences?\n(1) Then she poured the batter into a hot pan.\n(2) Finally, she stacked the pancakes on a plate.\n(3) Rosa mixed flour, eggs, and milk in a bowl.\n(4) After a minute, she flipped each pancake.",
+   "correct": "Sentence 3",
+   "wrong": [
+    "Sentence 1",
+    "Sentence 2",
+    "Sentence 4"
+   ],
+   "explain": "Sentence 3 names Rosa and gives the first step. The others begin with words that point back to an earlier step."
+  },
+  {
+   "type": "order",
+   "stem": "Which sentence best fills the blank?\nDevon dug a row of small holes in the garden. ____ Then he covered the seeds with soil and watered the row.",
+   "correct": "He dropped a seed into each hole.",
+   "wrong": [
+    "The tomatoes were ripe by August.",
+    "He had bought the seeds a week earlier.",
+    "Gardening is a popular hobby."
+   ],
+   "explain": "The missing step must come after digging the holes and before covering the seeds."
+  },
+  {
+   "type": "order",
+   "stem": "Which sentence should come last in a paragraph made from these sentences?\n(1) Everyone clapped as the curtain fell.\n(2) The actors took their places behind the curtain.\n(3) The lights dimmed, and the play began.\n(4) Families found their seats in the theater.",
+   "correct": "Sentence 1",
+   "wrong": [
+    "Sentence 2",
+    "Sentence 3",
+    "Sentence 4"
+   ],
+   "explain": "The curtain falls and people clap at the end of a play, so sentence 1 comes last."
+  },
+  {
+   "type": "order",
+   "stem": "Which is the best order for these sentences?\n(1) The caterpillar forms a chrysalis.\n(2) A butterfly lays an egg on a leaf.\n(3) An adult butterfly comes out and dries its wings.\n(4) A tiny caterpillar hatches and begins to eat.",
+   "correct": "2, 4, 1, 3",
+   "wrong": [
+    "1, 2, 3, 4",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3"
+   ],
+   "explain": "The life cycle goes from egg to caterpillar to chrysalis to adult butterfly."
+  },
+  {
+   "type": "order",
+   "stem": "Which sentence should come first in a paragraph made from these sentences?\n(1) For this reason, it is often called the Red Planet.\n(2) Mars is covered with rusty, reddish dust.\n(3) Scientists have sent several robots to study that dust.\n(4) One day, people may travel there too.",
+   "correct": "Sentence 2",
+   "wrong": [
+    "Sentence 1",
+    "Sentence 3",
+    "Sentence 4"
+   ],
+   "explain": "Sentence 2 names Mars and the dust. The other sentences use words like \"it,\" \"that dust,\" and \"there\" that point back to it."
+  },
+  {
+   "type": "order",
+   "stem": "Which sentence should come next?\nThe storm knocked out the electricity on our street. We searched the drawers for flashlights and candles.",
+   "correct": "Once we had some light, we played board games until bedtime.",
+   "wrong": [
+    "Electricity was first used in homes long ago.",
+    "Before the storm, the sky had been clear all week.",
+    "Flashlights need batteries to work."
+   ],
+   "explain": "The next sentence should continue the story of that evening in time order."
+  },
+  {
+   "type": "order",
+   "stem": "Which sentence should come second in a paragraph made from these sentences?\n(1) She then wrote a rough draft in her notebook.\n(2) Keisha chose a topic for her report.\n(3) Finally, she typed a clean copy and turned it in.\n(4) Next, she gathered facts from three books.",
+   "correct": "Sentence 4",
+   "wrong": [
+    "Sentence 1",
+    "Sentence 2",
+    "Sentence 3"
+   ],
+   "explain": "The order is topic, facts, draft, clean copy, so gathering facts is the second step."
+  },
+  {
+   "type": "order",
+   "stem": "Which is the best order for these sentences?\n(1) He paid the cashier for it.\n(2) Luis chose a birthday card from the rack.\n(3) He dropped the envelope into a mailbox.\n(4) At home, he signed the card and sealed it in an envelope.",
+   "correct": "2, 1, 4, 3",
+   "wrong": [
+    "2, 4, 3, 1",
+    "1, 2, 3, 4",
+    "4, 2, 1, 3"
+   ],
+   "explain": "Luis must choose the card, pay for it, sign and seal it, and then mail it."
+  },
+  {
+   "type": "order",
+   "stem": "Which sentence should come next?\nThe swim team arrived at the pool at six in the morning. The swimmers stretched on the deck for ten minutes.",
+   "correct": "Then they dove in and began their warm-up laps.",
+   "wrong": [
+    "The pool had been built two years earlier.",
+    "Before they arrived, the coach had unlocked the doors.",
+    "Swimming is an Olympic sport."
+   ],
+   "explain": "The next sentence should tell what the swimmers did after stretching."
+  },
+  {
+   "type": "order",
+   "stem": "Where should the new sentence be placed in the paragraph?\nNew sentence: That is why the sky looks blue on a clear day.\n(1) Sunlight is made of many colors. (2) When sunlight passes through the air, the blue light is scattered in every direction. (3) At sunset, the light travels through more air, and the sky turns orange and red.",
+   "correct": "After sentence 2",
+   "wrong": [
+    "Before sentence 1",
+    "After sentence 1",
+    "After sentence 3"
+   ],
+   "explain": "\"That is why\" must follow the sentence that gives the reason, which is sentence 2."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nThe dog was tired. The dog slept on the porch.",
+   "correct": "The tired dog slept on the porch.",
+   "wrong": [
+    "The dog was tired, the dog slept on the porch.",
+    "The dog slept on the porch, but it was tired.",
+    "The dog was tired because it slept on the porch."
+   ],
+   "explain": "The best choice keeps both ideas, uses the fewest words, and does not change the meaning."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nIt began to rain. We moved the picnic indoors.",
+   "correct": "When it began to rain, we moved the picnic indoors.",
+   "wrong": [
+    "It began to rain, we moved the picnic indoors.",
+    "It began to rain, but we moved the picnic indoors.",
+    "We moved the picnic indoors, so it began to rain."
+   ],
+   "explain": "The rain came first and caused the move. \"When\" shows that connection correctly."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nAisha likes to paint. Her brother prefers to sculpt.",
+   "correct": "Aisha likes to paint, but her brother prefers to sculpt.",
+   "wrong": [
+    "Aisha likes to paint, so her brother prefers to sculpt.",
+    "Aisha likes to paint because her brother prefers to sculpt.",
+    "Aisha likes to paint her brother prefers to sculpt."
+   ],
+   "explain": "The two ideas are different from each other, so the contrast word \"but\" joins them best."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nThe book was long. I finished it in two days.",
+   "correct": "Although the book was long, I finished it in two days.",
+   "wrong": [
+    "Because the book was long, I finished it in two days.",
+    "The book was long, I finished it in two days.",
+    "The book was long, so I finished it in two days."
+   ],
+   "explain": "Finishing a long book quickly is surprising, so the contrast word \"although\" fits."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nMr. Chen is our neighbor. He repairs old clocks.",
+   "correct": "Mr. Chen, our neighbor, repairs old clocks.",
+   "wrong": [
+    "Mr. Chen is our neighbor, he repairs old clocks.",
+    "Mr. Chen is our neighbor, but he repairs old clocks.",
+    "Mr. Chen repairs old clocks because he is our neighbor."
+   ],
+   "explain": "\"Our neighbor\" can be tucked in between commas to rename Mr. Chen without changing the meaning."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nThe bus was late. Tara missed the first bell.",
+   "correct": "Because the bus was late, Tara missed the first bell.",
+   "wrong": [
+    "Although the bus was late, Tara missed the first bell.",
+    "The bus was late, but Tara missed the first bell.",
+    "The bus was late Tara missed the first bell."
+   ],
+   "explain": "The late bus caused Tara to miss the bell, so \"because\" shows the right connection."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nWe visited the aquarium. We saw a giant octopus there.",
+   "correct": "At the aquarium, we saw a giant octopus.",
+   "wrong": [
+    "We visited the aquarium, we saw a giant octopus there.",
+    "We visited the aquarium, but we saw a giant octopus there.",
+    "We visited the aquarium because we saw a giant octopus there."
+   ],
+   "explain": "The best choice keeps both ideas in one short, correct sentence."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nNico plays the trumpet. Nico plays the drums.",
+   "correct": "Nico plays the trumpet and the drums.",
+   "wrong": [
+    "Nico plays the trumpet, Nico plays the drums.",
+    "Nico plays the trumpet, but he plays the drums.",
+    "Nico plays the trumpet because he plays the drums."
+   ],
+   "explain": "Both sentences have the same subject and verb, so the two instruments can be joined with \"and.\""
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nThe cake was in the oven. The kitchen smelled wonderful.",
+   "correct": "While the cake was in the oven, the kitchen smelled wonderful.",
+   "wrong": [
+    "The cake was in the oven, but the kitchen smelled wonderful.",
+    "The cake was in the oven the kitchen smelled wonderful.",
+    "Although the cake was in the oven, the kitchen smelled wonderful."
+   ],
+   "explain": "The two things happened at the same time, so \"while\" joins them best."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nYou must finish your chores. Then you may go to the park.",
+   "correct": "You may go to the park after you finish your chores.",
+   "wrong": [
+    "You must finish your chores, you may go to the park.",
+    "You may go to the park unless you finish your chores.",
+    "You must finish your chores, but you may go to the park."
+   ],
+   "explain": "\"After\" keeps the order clear: chores first, and then the park."
+  },
+  {
+   "type": "combine",
+   "stem": "Which choice best combines the two sentences?\nThe hikers were thirsty. They had forgotten their water bottles.",
+   "correct": "The hikers were thirsty because they had forgotten their water bottles.",
+   "wrong": [
+    "The hikers were thirsty, so they had forgotten their water bottles.",
+    "The hikers were thirsty, they had forgotten their water bottles.",
+    "Although the hikers were thirsty, they had forgotten their water bottles."
+   ],
+   "explain": "Forgetting the water is the reason the hikers were thirsty, so \"because\" fits."
+  }
+ ]
+}

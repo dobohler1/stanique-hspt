@@ -1,0 +1,148 @@
+// Run with: npm test
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { makeRng, mc } from '../js/util.js';
+import { QUANT } from '../js/gen_quant.js';
+import { mathItem, MATH_TYPES } from '../js/gen_math.js';
+import { synonym, antonym, logic, spelling } from '../js/gen_verbal.js';
+import { buildSession, score, seenKeysOf, streak, sig, SECTIONS } from '../js/engine.js';
+
+const load = (f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url)));
+const data = { verbal: load('verbal'), language: load('language'), reading: load('reading') };
+const BAD = /NaN|undefined|Infinity|\[object|\{a\}|\{b\}|\{odd\}/;
+
+function wellFormed(it, tag) {
+  const text = [it.stem, ...it.choices, it.explain].join(' | ');
+  assert.ok(!BAD.test(text), `${tag}: broken text: ${text}`);
+  assert.equal(new Set(it.choices.map((c) => c.trim().toLowerCase())).size, it.choices.length, `${tag}: duplicate choices: ${text}`);
+  assert.ok(Number.isInteger(it.answer) && it.answer >= 0 && it.answer < it.choices.length, `${tag}: bad answer index`);
+  assert.ok(it.explain && it.explain.length > 8, `${tag}: missing explanation`);
+}
+
+test('mc never returns duplicates or drops the correct answer', () => {
+  const r = makeRng(1);
+  const b = mc(r, '12', ['12', '13', '13', '14', '15']);
+  assert.equal(b.choices.length, 4); assert.equal(b.choices[b.answer], '12');
+  assert.throws(() => mc(r, '12', ['12', '13']));
+});
+
+test('number series: the keyed answer continues the stated pattern', () => {
+  for (let s = 0; s < 3000; s++) { const it = QUANT.series(makeRng(s)); wellFormed(it, 'series'); assert.ok(it.explain.includes(it.choices[it.answer])); }
+});
+
+test('comparisons: exactly one choice is true for the computed values', () => {
+  const L = { A: 0, B: 1, C: 2 };
+  const truth = (s, v) => {
+    let m;
+    if (s.includes('all equal')) return v[0] === v[1] && v[1] === v[2];
+    if ((m = s.match(/^\((.)\) is equal to \((.)\)$/))) return v[L[m[1]]] === v[L[m[2]]];
+    if ((m = s.match(/^\((.)\) is greater than \((.)\)$/))) return v[L[m[1]]] > v[L[m[2]]];
+    if ((m = s.match(/^\((.)\) is greater than both \((.)\) and \((.)\)$/))) return v[L[m[1]]] > v[L[m[2]]] && v[L[m[1]]] > v[L[m[3]]];
+    if ((m = s.match(/^\((.)\) is less than both \((.)\) and \((.)\)$/))) return v[L[m[1]]] < v[L[m[2]]] && v[L[m[1]]] < v[L[m[3]]];
+    throw new Error('unparsed statement: ' + s);
+  };
+  for (let s = 0; s < 3000; s++) {
+    const it = QUANT.comparison(makeRng(s)); wellFormed(it, 'comparison');
+    const t = it.choices.map((c) => truth(c, it.values));
+    assert.equal(t.filter(Boolean).length, 1, it.stem + ' ' + it.choices.join(' / '));
+    assert.ok(t[it.answer]);
+  }
+});
+
+test('number reasoning and every math type build cleanly across many seeds', () => {
+  for (let s = 0; s < 3000; s++) wellFormed(QUANT.reasoning(makeRng(s)), 'reasoning');
+  for (const t of MATH_TYPES) for (let s = 0; s < 800; s++) wellFormed(mathItem(makeRng(s * 13 + 5), t), t);
+});
+
+test('logic: three choices and a consistent key', () => {
+  for (let s = 0; s < 500; s++) { const it = logic(makeRng(s)); assert.deepEqual(it.choices, ['true', 'false', 'uncertain']); wellFormed(it, 'logic'); }
+});
+
+test('word list: structure the question builder depends on', () => {
+  const V = data.verbal; const seen = new Set();
+  for (const w of V.words) {
+    assert.ok(!seen.has(w.w), 'duplicate word ' + w.w); seen.add(w.w);
+    assert.ok(['adj', 'verb', 'noun'].includes(w.pos), w.w + ' pos');
+    assert.ok(w.syn && w.syn.length >= 1, w.w + ' needs a synonym');
+    assert.ok(new RegExp(`\\b${w.w}\\b`).test(w.phrase), w.w + ' not in its phrase');
+    assert.ok(!w.syn.includes(w.w) && !(w.ant || []).includes(w.w), w.w + ' lists itself');
+    assert.ok(!w.syn.some((s) => (w.ant || []).includes(s)), w.w + ' synonym equals antonym');
+  }
+  // every word must be able to produce a full set of wrong choices
+  for (const w of V.words) { wellFormed(synonym(makeRng(w.w), V, w), 'syn ' + w.w); if (w.ant && w.ant.length) wellFormed(antonym(makeRng(w.w), V, w), 'ant ' + w.w); }
+  // a wrong choice must never be a listed synonym of the tested word
+  for (const w of V.words) for (let s = 0; s < 5; s++) { const it = synonym(makeRng(w.w + s), V, w); it.choices.forEach((c, i) => { if (i !== it.answer) assert.ok(!w.syn.includes(c), `${w.w}: wrong choice "${c}" is a synonym`); }); }
+});
+
+test('analogies and classification: no ambiguity inside a group', () => {
+  for (const g of data.verbal.analogies) {
+    const a = g.pairs.map((p) => p[0]), b = g.pairs.map((p) => p[1]);
+    assert.ok(g.pairs.length >= 5, g.relation + ' needs 5+ pairs');
+    assert.equal(new Set(a).size, a.length, g.relation + ' repeated first term'); assert.equal(new Set(b).size, b.length, g.relation + ' repeated second term');
+    assert.ok(!a.some((x) => b.includes(x)), g.relation + ' term on both sides');
+    assert.ok(g.explain.includes('{a}') && g.explain.includes('{b}'), g.relation + ' explain placeholders');
+  }
+  for (const g of data.verbal.classification) {
+    assert.ok(g.members.length >= 4 && g.intruders.length >= 2, g.category);
+    assert.ok(!g.members.some((m) => g.intruders.includes(m)), g.category + ' overlap'); assert.ok(g.explain.includes('{odd}'), g.category);
+  }
+});
+
+test('language data: bad differs from good, spelling swap works, composition has four options', () => {
+  const L = data.language; const goods = new Set();
+  for (const u of L.usage) { assert.notEqual(u.good, u.bad); assert.ok(['usage', 'punctuation', 'capitalization'].includes(u.cat), u.good); assert.ok(!goods.has(u.good), 'duplicate: ' + u.good); goods.add(u.good); }
+  for (const s of L.spelling) { assert.ok(s.good.includes(s.right), s.right + ' missing from its sentence'); assert.ok(!s.good.includes(s.wrong)); assert.notEqual(s.good.replace(s.right, s.wrong), s.good); assert.ok(!goods.has(s.good)); goods.add(s.good); }
+  for (const c of L.composition) { assert.equal(c.wrong.length, 3); assert.equal(new Set([c.correct, ...c.wrong]).size, 4, c.stem); }
+  for (let s = 0; s < 300; s++) { const it = spelling(makeRng(s), L); assert.equal(it.choices[3], 'No mistakes'); wellFormed(it, 'spelling'); }
+});
+
+test('reading data: seven questions, four distinct options, vocabulary word is in the passage', () => {
+  for (const p of data.reading.passages) {
+    assert.ok(p.questions.length >= 5, p.id);
+    for (const q of p.questions) {
+      assert.equal(new Set([q.correct, ...q.wrong]).size, 4, p.id + ' ' + q.stem);
+      const m = q.type === 'vocabulary in context' && q.stem.match(/"([^"]+)"/);
+      if (m) assert.ok(p.text.includes(m[1]), `${p.id}: "${m[1]}" not in passage`);
+    }
+  }
+});
+
+test('sessions: right lengths, right timing, no repeats, deterministic, all items well formed', () => {
+  const daily = buildSession('daily', 'seed-a', data, []);
+  assert.equal(daily.blocks.length, 1); assert.equal(daily.blocks[0].items.length, 34);
+  assert.ok(Math.abs(daily.blocks[0].seconds - 15 * 60) <= 60, 'daily should be about fifteen minutes: ' + daily.blocks[0].seconds);
+  assert.deepEqual(buildSession('daily', 'seed-a', data, []), daily, 'same seed must rebuild the same session (resume depends on it)');
+  const full = buildSession('full', 'seed-b', data, []);
+  assert.deepEqual(full.blocks.map((b) => b.items.length), SECTIONS.map((s) => s.n));
+  assert.deepEqual(full.blocks.map((b) => b.seconds), SECTIONS.map((s) => s.minutes * 60));
+  const ids = new Set(), stems = new Set();
+  for (const b of full.blocks) for (const it of b.items) {
+    wellFormed(it, it.type); assert.ok(!ids.has(it.id)); ids.add(it.id);
+    if (it.section !== 'reading' && it.type !== 'logic' && it.type !== 'classification' && it.type !== 'usage' && it.type !== 'spelling') { assert.ok(!stems.has(sig(it)), 'repeated: ' + it.stem); stems.add(sig(it)); }
+  }
+  for (let s = 0; s < 150; s++) for (const b of buildSession('daily', 'd' + s, data, []).blocks) for (const it of b.items) wellFormed(it, it.type);
+  for (const sec of SECTIONS) for (const b of buildSession('sprint:' + sec.id, 'sp', data, []).blocks) { assert.equal(b.items.length, sec.n); for (const it of b.items) assert.equal(it.section, sec.id); }
+});
+
+test('sessions prefer passages and words the learner has not seen', () => {
+  const first = buildSession('daily', 's1', data, []);
+  const seen = seenKeysOf(first);
+  const p1 = first.blocks[0].items.find((i) => i.passage).passage;
+  for (let s = 0; s < 20; s++) { const next = buildSession('daily', 'n' + s, data, seen); assert.notEqual(next.blocks[0].items.find((i) => i.passage).passage, p1); }
+});
+
+test('scoring counts unanswered questions as wrong and collects misses', () => {
+  const s = buildSession('daily', 'score', data, []); const items = s.blocks[0].items; const answers = {};
+  items.forEach((it, i) => { if (i < 30) answers[it.id] = { pick: i < 25 ? it.answer : (it.answer + 1) % it.choices.length, ms: 1000 }; });
+  const r = score(s, answers, 600);
+  assert.equal(r.n, 34); assert.equal(r.correct, 25); assert.equal(r.unanswered, 4); assert.equal(r.misses.length, 9);
+  assert.equal(Object.values(r.bySection).reduce((a, b) => a + b.n, 0), 34);
+});
+
+test('streak counts back from today, or from yesterday when today is not done', () => {
+  assert.equal(streak(['2026-12-17', '2026-12-18', '2026-12-19'], '2026-12-19'), 3);
+  assert.equal(streak(['2026-12-17', '2026-12-18'], '2026-12-19'), 2);
+  assert.equal(streak(['2026-12-16'], '2026-12-19'), 0);
+  assert.equal(streak(['2026-12-31', '2027-01-01'], '2027-01-01'), 2);
+});
