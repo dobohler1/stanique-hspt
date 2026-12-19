@@ -102,3 +102,12 @@ details { margin: .4rem 0; font-size: .95rem; } summary { cursor: pointer; color
   .session:has(.passage) .sbar, .session:has(.passage) .track { grid-column: 1 / -1; }
   .session:has(.passage) .passage { max-height: 76vh; }
 }
+
+/* coaching */
+.focus { border-top: 1px solid var(--rule); padding: .9rem 0 .7rem; }
+.focus h4 { margin: .15rem 0 .3rem; font-size: 1.08rem; } .focus h4 span { font-weight: 500; color: var(--bad); font-size: .9rem; margin-left: .35rem; }
+.focus p { margin: .3rem 0; } .focus .ghost { margin-top: .4rem; padding: .5rem .9rem; }
+.pace { border-top: 1px solid var(--rule); padding-top: .7rem; margin-top: .4rem; font-size: .95rem; }
+.coach > .link { display: block; margin-top: .8rem; }
+.bar-row.wide { grid-template-columns: minmax(8rem, 15rem) 1fr 3.2rem auto; }
+@media (max-width: 30rem) { .bar-row.wide { grid-template-columns: 1fr 3.2rem auto; } .bar-row.wide .bar { display: none; } }

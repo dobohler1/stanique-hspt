@@ -2,6 +2,7 @@
 import { makeRng } from './util.js';
 import { QUANT } from './gen_quant.js';
 import { mathItem, MATH_TYPES } from './gen_math.js';
+import { skillOf, SKILLS, mathTypesIn } from './coach.js';
 import { synonym, antonym, analogy, classification, logic, usage, spelling, composition, passageItems, phraseVocab } from './gen_verbal.js';
 
 // The real test: 298 questions in 141 minutes.
@@ -97,6 +98,24 @@ function buildSection(id, n, rng, data, seen, used) {
   throw new Error('unknown section ' + id);
 }
 
+// Ten questions on one coaching skill.
+function drillItems(skill, n, rng, data, seen, used) {
+  const { verbal: V, language: L, reading: R } = data;
+  if (!SKILLS[skill]) throw new Error('unknown skill ' + skill);
+  const many = (make) => Array.from({ length: n }, () => fresh(make, used, seen));
+  if (skill.startsWith('math:')) { const types = mathTypesIn(skill.slice(5)); return many(() => mathItem(rng, rng.pick(types))); }
+  if (skill.startsWith('passage') ) {
+    // passage skills are practised on whole passages: two the learner has not seen, if any are left
+    const order = rng.shuffle(R.passages); const unseen = order.filter((p) => !seen.has('p:' + p.id));
+    return [...unseen, ...order.filter((p) => !unseen.includes(p))].slice(0, 2).flatMap((p) => passageItems(rng, p).map((q) => ({ ...q, key: 'p:' + p.id })));
+  }
+  if (skill.startsWith('usage')) { const cat = skill.split(':')[1]; return many(() => usage(rng, L, ['usage', 'punctuation', 'capitalization'].includes(cat) ? cat : null)); }
+  const makers = { synonym: () => synonym(rng, V), antonym: () => antonym(rng, V), analogy: () => analogy(rng, V), classification: () => classification(rng, V), logic: () => logic(rng),
+    series: () => QUANT.series(rng), reasoning: () => QUANT.reasoning(rng), comparison: () => QUANT.comparison(rng),
+    vocabulary: () => phraseVocab(rng, V), spelling: () => spelling(rng, L), composition: () => composition(rng, L) };
+  return many(makers[skill]);
+}
+
 const DAILY = { verbal: 8, quant: 6, reading: 8, math: 6, language: 6 };
 
 /**
@@ -120,9 +139,13 @@ export function buildSession(kind, seed, data, seenKeys = []) {
     blocks.push({ section: s.id, name: s.name, seconds: s.minutes * 60, items: buildSection(s.id, s.n, rng, data, seen, used) });
   } else if (kind === 'full') {
     for (const s of SECTIONS) blocks.push({ section: s.id, name: s.name, seconds: s.minutes * 60, items: buildSection(s.id, s.n, rng, data, seen, used) });
+  } else if (kind.startsWith('drill:')) {
+    const skill = kind.slice(6), items = drillItems(skill, 10, rng, data, seen, used);
+    const sec = SKILLS[skill].section;
+    blocks.push({ section: sec, name: SKILLS[skill].name, seconds: Math.ceil((items.length * secondsPer(sec)) / 30) * 30, items });
   } else throw new Error('unknown session kind ' + kind);
   let i = 0;
-  for (const b of blocks) for (const it of b.items) it.id = `${seed}#${i++}`;
+  for (const b of blocks) for (const it of b.items) { it.id = `${seed}#${i++}`; it.skill = skillOf(it); }
   return { kind, seed: String(seed), blocks };
 }
 
@@ -141,9 +164,9 @@ export function score(session, answers, secondsUsed) {
       n++; if (ok) correct++; if (!a || a.pick == null) unanswered++;
       const S = (bySection[it.section] ||= { n: 0, correct: 0, ms: 0 });
       S.n++; if (ok) S.correct++; S.ms += a ? a.ms || 0 : 0;
-      const T = (byType[it.type] ||= { n: 0, correct: 0, section: it.section });
+      const T = (byType[it.skill || it.type] ||= { n: 0, correct: 0, section: it.section });
       T.n++; if (ok) T.correct++;
-      if (!ok) misses.push({ id: it.id, section: it.section, type: it.type, passage: it.passage || null, stem: it.stem, choices: it.choices, answer: it.answer, pick: a ? a.pick : null, explain: it.explain });
+      if (!ok) misses.push({ id: it.id, section: it.section, type: it.type, skill: it.skill || it.type, passage: it.passage || null, stem: it.stem, choices: it.choices, answer: it.answer, pick: a ? a.pick : null, explain: it.explain });
     }
   }
   return { kind: session.kind, n, correct, unanswered, secondsUsed: Math.round(secondsUsed), secondsAllowed: limit, bySection, byType, misses };

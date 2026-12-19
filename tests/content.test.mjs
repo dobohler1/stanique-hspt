@@ -146,3 +146,40 @@ test('streak counts back from today, or from yesterday when today is not done', 
   assert.equal(streak(['2026-12-16'], '2026-12-19'), 0);
   assert.equal(streak(['2026-12-31', '2027-01-01'], '2027-01-01'), 2);
 });
+
+// ---------- coaching ----------
+import { coach, skillOf, SKILLS } from '../js/coach.js';
+
+test('every item in a full test maps to a known coaching skill', () => {
+  for (const b of buildSession('full', 'skills', data, []).blocks) for (const it of b.items) { assert.equal(it.skill, skillOf(it)); assert.ok(SKILLS[it.skill], `no coaching entry for ${it.skill} (${it.type})`); }
+});
+
+test('a drill gives ten or more questions of the one skill, for every skill', () => {
+  for (const k of Object.keys(SKILLS)) {
+    if (k === 'usage:none') continue;
+    const s = buildSession('drill:' + k, 'drill', data, []); const items = s.blocks[0].items;
+    assert.ok(items.length >= 10, k + ' drill too short');
+    for (const it of items) { wellFormed(it, k); assert.equal(SKILLS[it.skill].section, SKILLS[k].section, `${k} drill produced ${it.skill}`); }
+    if (!k.startsWith('passage') && !k.startsWith('usage')) for (const it of items) assert.equal(it.skill, k);
+  }
+});
+
+test('coaching names the weak skill after two sections and ignores a single unlucky miss', () => {
+  const answerAll = (session, wrongSkill) => { const a = {}; for (const b of session.blocks) for (const it of b.items) a[it.id] = { pick: it.skill === wrongSkill ? (it.answer + 1) % it.choices.length : it.answer, ms: 9000 }; return a; };
+  const v = buildSession('sprint:verbal', 'c1', data, []), q = buildSession('sprint:quant', 'c2', data, []);
+  const sessions = [score(v, answerAll(v, 'analogy'), 500), score(q, answerAll(q, 'series'), 900)];
+  const c = coach(sessions);
+  assert.deepEqual(c.focus.map((f) => f.skill).sort(), ['analogy', 'series']);
+  assert.ok(c.focus.every((f) => f.tip.length > 40 && f.cost >= 1));
+  assert.equal(c.answered, 112);
+  // one miss out of two answers is not enough to call a weakness
+  assert.equal(coach([{ n: 2, unanswered: 0, byType: { logic: { n: 2, correct: 1 } }, bySection: {} }]).focus.length, 0);
+  // results saved before skills were grouped still count
+  assert.equal(coach([{ n: 6, unanswered: 0, byType: { circle: { n: 3, correct: 0 }, pythag: { n: 3, correct: 1 } }, bySection: {} }]).focus[0].skill, 'math:geometry');
+});
+
+test('coaching flags rushing and unanswered questions', () => {
+  const c = coach([{ n: 20, unanswered: 3, byType: {}, bySection: { math: { n: 20, correct: 10, ms: 20 * 8000 } } }]);
+  assert.ok(c.pace.some((p) => p.section === 'math' && p.text.includes('You have time')));
+  assert.ok(c.pace.some((p) => p.text.includes('unanswered')));
+});

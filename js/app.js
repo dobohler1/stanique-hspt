@@ -1,6 +1,7 @@
 // Screens: welcome → home → session → results. One next action on every screen.
 import { CONFIG } from './config.js';
 import { load, save, localDay, recordResult, hasAccess } from './store.js';
+import { coach, skillName, SKILLS } from './coach.js';
 import { buildSession, score, seenKeysOf, streak, SECTIONS, SECTION, TYPE_NAMES } from './engine.js';
 
 const $app = document.getElementById('app');
@@ -103,11 +104,34 @@ function progressBlock() {
     if (!n) return '';
     return `<div class="bar-row"><span>${s.name}</span><div class="bar"><div style="width:${pct(c, n)}%"></div></div><b>${pct(c, n)}%</b></div>`;
   }).join('');
-  const types = {};
-  for (const r of recent) for (const [t, v] of Object.entries(r.byType || {})) { const T = (types[t] ||= { n: 0, c: 0 }); T.n += v.n; T.c += v.correct; }
-  const weak = Object.entries(types).filter(([, v]) => v.n >= 5).map(([t, v]) => [t, pct(v.c, v.n)]).sort((a, b) => a[1] - b[1]).slice(0, 3).filter(([, p]) => p < 85);
-  const weakLine = weak.length ? `<p class="weak">Work on: ${weak.map(([t, p]) => `${esc(TYPE_NAMES[t] || mathName(t))} (${p}%)`).join(' · ')}</p>` : '';
-  return `<section class="card"><h3>How you're doing</h3>${rows}${weakLine}</section>`;
+  return `<section class="card"><h3>How you're doing</h3>${rows}</section>${coachBlock(state.sessions, { title: 'Your coaching' })}`;
+}
+
+// The few skills most worth working on, each with how to approach it and a short practice set.
+function coachBlock(sessions, { title, link = true } = {}) {
+  const c = coach(sessions);
+  if (!c.answered) return '';
+  const access = hasAccess(state);
+  const cards = c.focus.map((f, i) => `<article class="focus"><p class="tag">${i + 1} · ${esc(SECTION[f.section].name)}</p>
+      <h4>${esc(f.name)} <span>${f.correct} of ${f.n} right</span></h4><p>${esc(f.tip)}</p>
+      <p class="fine">At this rate, worth about ${f.cost} ${f.cost === 1 ? 'question' : 'questions'} on test day.</p>
+      <button class="ghost" data-act="start" data-kind="drill:${esc(f.skill)}">Practice this${access ? '' : ' 🔒'}</button></article>`).join('');
+  const pace = c.pace.map((p) => `<p class="pace">${esc(p.text)}</p>`).join('');
+  const none = c.focus.length ? '' : `<p>${c.answered < 40 ? 'Not enough answers yet to name a weak spot. Coaching sharpens with every session.' : 'No clear weak spot so far. Keep the daily sessions going and this will update.'}</p>`;
+  return `<section class="card coach"><h3>${esc(title)}</h3><p class="fine">Based on your ${c.answered} answers so far.</p>${cards}${none}${pace}
+    ${link ? '<button class="link" data-act="coach">See every question type</button>' : ''}</section>`;
+}
+
+function coachPage() {
+  stopTicker();
+  const c = coach(state.sessions, { min: 1 });
+  const rows = c.all.slice().sort((a, b) => a.section.localeCompare(b.section) || a.accuracy - b.accuracy).map((s) => `<div class="bar-row wide"><span>${esc(s.name)}</span><div class="bar"><div style="width:${pct(s.correct, s.n)}%"></div></div><b>${s.correct}/${s.n}</b>
+      <button class="link" data-act="start" data-kind="drill:${esc(s.skill)}">Practice</button></div>`).join('');
+  $app.innerHTML = `<main class="wrap"><header class="top"><p class="brand">${esc(CONFIG.name)} <span>Coaching</span></p><button class="link" data-act="home">Home</button></header>
+    ${coachBlock(state.sessions, { title: 'Work on these first', link: false })}
+    <section class="card"><h3>Every question type you have tried</h3>${rows || '<p>Nothing yet.</p>'}</section>
+    <button class="primary big" data-act="home">Done</button></main>`;
+  window.scrollTo(0, 0); bind();
 }
 const mathName = (t) => 'Math: ' + t.replace(/([A-Z])/g, ' $1').toLowerCase();
 
@@ -143,9 +167,10 @@ function start(kind) {
 function intro(kind, seed) {
   const session = buildSession(kind, seed, data, state.seen);
   const total = session.blocks.reduce((s, b) => s + b.seconds, 0), n = session.blocks.reduce((s, b) => s + b.items.length, 0);
-  const title = kind === 'daily' ? "Today's session" : kind === 'full' ? 'Full practice test' : SECTION[kind.slice(7)].name;
+  const title = kind === 'daily' ? "Today's session" : kind === 'full' ? 'Full practice test' : kind.startsWith('drill:') ? 'Practice: ' + skillName(kind.slice(6)) : SECTION[kind.slice(7)].name;
+  const tip = kind.startsWith('drill:') && SKILLS[kind.slice(6)] ? `<p class="why">${esc(SKILLS[kind.slice(6)].tip)}</p>` : '';
   $app.innerHTML = `<main class="wrap narrow"><h1>${esc(title)}</h1>
-    <section class="card"><p class="lead">${n} questions · ${mins(total)}</p>
+    <section class="card"><p class="lead">${n} questions · ${mins(total)}</p>${tip}
     <ul class="list"><li>The clock starts when you press Begin and does not pause.</li><li>Answer every question. There is no penalty for a wrong guess.</li><li>You can change an answer until you press Next.</li>
     ${session.blocks.length > 1 ? '<li>Each section has its own time limit, like the real test.</li>' : ''}</ul>
     <div class="row"><button class="primary big" id="go">Begin</button><button class="ghost" data-act="home">Not now</button></div></section></main>`;
@@ -262,7 +287,7 @@ function results(id, timeUp = false) {
     : `You used ${clock(r.secondsUsed)} of ${clock(r.secondsAllowed)}.`;
   const miss = r.misses.map((m) => {
     const p = m.passage ? data.reading.passages.find((x) => x.id === m.passage) : null;
-    return `<article class="miss"><p class="tag">${esc(SECTION[m.section].name)} · ${esc(TYPE_NAMES[m.type] || mathName(m.type))}</p>
+    return `<article class="miss"><p class="tag">${esc(SECTION[m.section].name)} · ${esc(m.skill ? skillName(m.skill) : TYPE_NAMES[m.type] || mathName(m.type))}</p>
       ${p ? `<details><summary>Passage: ${esc(p.title)}</summary>${p.text.split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join('')}</details>` : ''}
       <p class="stem">${rich(m.stem)}</p>
       <ul class="rev">${m.choices.map((c, i) => `<li class="${i === m.answer ? 'right' : i === m.pick ? 'wrong' : ''}"><span class="letter">${LETTERS[i]}</span><span>${esc(c)}${i === m.answer ? ' <em>correct</em>' : i === m.pick ? ' <em>your answer</em>' : ''}</span></li>`).join('')}</ul>
@@ -271,6 +296,7 @@ function results(id, timeUp = false) {
   $app.innerHTML = `<main class="wrap">
     <section class="card hero"><p class="eyebrow">${timeUp ? 'Time is up' : 'Finished'}</p><h1 class="scoreline">${r.correct} <span>of ${r.n}</span></h1><p>${paceNote}</p>${rows}
       <button class="primary big" data-act="home">Done</button></section>
+    ${coachBlock(state.sessions, { title: 'Your coaching' })}
     ${r.misses.length ? `<h3>Your misses (${r.misses.length})</h3>${miss}<button class="primary big" data-act="home">Done</button>` : '<p class="lead">No misses. Nothing to review.</p>'}
   </main>`;
   window.scrollTo(0, 0);
@@ -285,6 +311,7 @@ function bind() {
     else if (a === 'home') home();
     else if (a === 'review') results(el.dataset.id);
     else if (a === 'settings') settings();
+    else if (a === 'coach') coachPage();
   }));
 }
 

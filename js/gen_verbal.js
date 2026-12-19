@@ -102,7 +102,7 @@ function findTheError(rng, pool, type, makeBad, stemText) {
     sentences = order.map((i) => raw[i]); answer = order.indexOf(0);
     explain = bad.explain + ` Correct: "${bad.good}"`; key = bad.good;
   }
-  return { section: 'language', type, stem: stemText, choices: [...sentences, NO_MISTAKES], answer, explain, key: key ? 'l:' + key : null, fixedOrder: true };
+  return { section: 'language', type, stem: stemText, choices: [...sentences, NO_MISTAKES], answer, explain, key: key ? 'l:' + key : null, cat: none ? 'none' : (picks[0].cat || null), fixedOrder: true };
 }
 
 export function usage(rng, L, cat = null) {
