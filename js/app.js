@@ -1,6 +1,7 @@
 // Screens: welcome → home → session → results. One next action on every screen.
 import { CONFIG } from './config.js';
-import { load, save, localDay, recordResult, hasAccess } from './store.js';
+import { load, save, blank, localDay, recordResult, hasAccess, mergeSessions } from './store.js';
+import { cloudOn, currentUser, signIn, signOut, rpc, firstName } from './cloud.js';
 import { coach, skillName, SKILLS } from './coach.js';
 import { buildSession, score, seenKeysOf, streak, SECTIONS, SECTION, TYPE_NAMES } from './engine.js';
 
@@ -17,18 +18,80 @@ let state = load();
 let data = null;
 let run = null;       // the session in progress
 let ticker = null;
+let signedIn = null;  // null: not checked yet; true or false once the account has been checked
+let authNote = '';
 
 async function boot() {
   try {
-    const [verbal, language, reading] = await Promise.all(['verbal', 'language', 'reading'].map((f) => fetch(`data/${f}.json?v=1`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
+    const [verbal, language, reading] = await Promise.all(['verbal', 'language', 'reading'].map((f) => fetch(`data/${f}.json?v=2`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
     data = { verbal, language, reading };
   } catch (e) {
     $app.innerHTML = '<main class="wrap"><h1>Something did not load</h1><p>Check your connection and refresh the page.</p></main>';
     return;
   }
+  // Coming back from the Google sign-in page: finish that first. Otherwise show the page at
+  // once and bring the account up to date in the background.
+  const returning = /[?&](code|error|error_description)=/.test(location.search);
+  if (returning) {
+    $app.innerHTML = '<p class="loading">Signing you in…</p>';
+    if (/[?&]error/.test(location.search)) authNote = 'Sign-in did not finish. Please try again.';
+    await cloudSync();
+    if (signedIn !== true && !authNote) authNote = 'Sign-in did not finish. Please try again.';
+    history.replaceState(null, '', location.pathname);
+  } else if (state.owner && cloudOn()) {
+    cloudSync().then((changed) => { if (changed && $app.querySelector('main[data-view="home"]')) home(); });
+  }
+  route();
+}
+
+function route() {
   if (!state.nick) return welcome();
   if (state.run) return resume();
   home();
+}
+
+// ---------- account ----------
+// Brings this device and the account into step: sessions done here are saved to the account,
+// sessions done elsewhere are brought here. Returns true if anything on screen may have changed.
+async function cloudSync() {
+  if (!cloudOn()) return false;
+  try {
+    const user = await currentUser();
+    if (!user) { signedIn = false; return false; }
+    if (state.owner && state.owner !== user.id) state = blank();   // a different person on this device
+    const r = await rpc('sq_hello', { p_nick: state.nick || firstName(user) || null, p_test_date: state.testDate || null });
+    const have = new Set(r.sessions.map((x) => x.id));
+    const missing = state.sessions.filter((x) => !have.has(x.id));
+    if (missing.length) await rpc('sq_log', { p_summaries: missing });
+    const before = JSON.stringify([state.owner, state.nick, state.testDate, state.paid, state.coach, state.sessions.length]);
+    state.owner = user.id; state.nick = r.nick; state.testDate = r.testDate || state.testDate; state.paid = !!r.paid; state.coach = !!r.coach;
+    state.sessions = mergeSessions(state.sessions, r.sessions);
+    save(state); signedIn = true; authNote = '';
+    return before !== JSON.stringify([state.owner, state.nick, state.testDate, state.paid, state.coach, state.sessions.length]);
+  } catch (e) { return false; }
+}
+
+async function doSignIn(btn) {
+  if (btn) { btn.disabled = true; btn.textContent = 'Opening Google…'; }
+  try { await signIn(); } catch (e) { authNote = 'Could not reach the sign-in service. Check your connection and try again.'; route(); }
+}
+
+async function doSignOut() {
+  if (!confirm('Sign out on this device? Your progress stays saved in your account.')) return;
+  try { await signOut(); } catch (e) { /* signing out locally is enough */ }
+  state = blank(); save(state); signedIn = false; route();
+}
+
+const gButton = (label) => `<button class="gbtn" data-act="signin"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62z"/><path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.7H.96v2.33A9 9 0 0 0 9 18z"/><path fill="#FBBC05" d="M3.97 10.72a5.4 5.4 0 0 1 0-3.44V4.95H.96a9 9 0 0 0 0 8.1l3.01-2.33z"/><path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.46.89 11.43 0 9 0A9 9 0 0 0 .96 4.95l3.01 2.33C4.68 5.16 6.66 3.58 9 3.58z"/></svg><span>${label}</span></button>`;
+
+// Shown on the home screen: who is signed in, or why to sign in.
+function accountBlock() {
+  if (!cloudOn()) return '';
+  const note = authNote ? `<p class="pace">${esc(authNote)}</p>` : '';
+  if (state.owner && signedIn !== false) return `<p class="fine acct">Signed in. Your progress is saved to your account and follows you to any device. <button class="link" data-act="signout">Sign out</button></p>`;
+  if (state.owner) return `<section class="card signin">${note}<p><b>You have been signed out.</b> Sign in again so new sessions keep saving to your account.</p>${gButton('Sign in with Google')}</section>`;
+  return `<section class="card signin">${note}<p><b>Your progress is saved on this device only.</b> Sign in to keep it on any phone or computer.</p>${gButton('Sign in with Google')}
+    <p class="fine">Use a personal Google account. School accounts often block sign-in to outside sites.</p></section>`;
 }
 
 // ---------- welcome ----------
@@ -41,9 +104,12 @@ function welcome() {
       <label>What should we call you?<input id="nick" maxlength="20" autocomplete="off" placeholder="First name or nickname" required></label>
       <label>When is your test?<input id="date" type="date" value="${esc(state.testDate)}" required></label>
       <button class="primary" type="submit">Start</button>
-      <p class="fine">No account needed. Your progress is saved on this device.</p>
+      <p class="fine">No account needed to try it. Your progress is saved on this device.</p>
     </form>
+    ${cloudOn() ? `<section class="card signin">${authNote ? `<p class="pace">${esc(authNote)}</p>` : ''}<p><b>Already started, or want your progress on every device?</b></p>${gButton('Sign in with Google')}
+      <p class="fine">Use a personal Google account. School accounts often block sign-in to outside sites.</p></section>` : ''}
   </main>`;
+  bind();
   document.getElementById('f').addEventListener('submit', (e) => {
     e.preventDefault();
     state.nick = document.getElementById('nick').value.trim().slice(0, 20);
@@ -83,15 +149,17 @@ function home() {
 
   const sprints = SECTIONS.map((s) => `<button class="tile" data-act="start" data-kind="sprint:${s.id}"><b>${s.name}</b><span>${s.n} questions · ${s.minutes} min</span>${access ? '' : '<i>🔒</i>'}</button>`).join('');
 
-  $app.innerHTML = `<main class="wrap">
+  $app.innerHTML = `<main class="wrap" data-view="home">
     <header class="top"><p class="brand">${esc(CONFIG.name)} <span>HSPT practice</span></p><p class="count">${countdown}</p></header>
     ${todayCard}
     <section class="streak"><div class="dots">${dots}</div><p>${st > 0 ? `<b>${st}</b> ${st === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</p></section>
+    ${state.owner && signedIn !== false ? '' : accountBlock()}
     ${progressBlock()}
     <section><h3>Full sections at real test timing</h3><div class="tiles">${sprints}
       <button class="tile wide" data-act="start" data-kind="full"><b>Full practice test</b><span>298 questions · 2 hours 21 minutes</span>${access ? '' : '<i>🔒</i>'}</button></div></section>
     <footer class="fine"><p>All questions are original. HSPT is a registered trademark of Scholastic Testing Service, Inc., which is not affiliated with and does not endorse this site.</p>
-      <p><button class="link" data-act="settings">Change name or test date</button></p></footer>
+      ${state.owner && signedIn !== false ? accountBlock() : ''}
+      <p><button class="link" data-act="settings">Change name or test date</button>${state.coach ? ' · <button class="link" data-act="coachview">Coach view</button>' : ''}</p></footer>
   </main>`;
   bind();
 }
@@ -140,7 +208,9 @@ function settings() {
     <label>Name<input id="nick" maxlength="20" value="${esc(state.nick)}" required></label>
     <label>Test date<input id="date" type="date" value="${esc(state.testDate)}" required></label>
     <div class="row"><button class="primary" type="submit">Save</button><button class="ghost" type="button" data-act="home">Cancel</button></div></form></main>`;
-  document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); state.nick = document.getElementById('nick').value.trim().slice(0, 20) || state.nick; state.testDate = document.getElementById('date').value || state.testDate; save(state); home(); });
+  document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); state.nick = document.getElementById('nick').value.trim().slice(0, 20) || state.nick; state.testDate = document.getElementById('date').value || state.testDate; save(state);
+    if (state.owner && signedIn !== false) rpc('sq_profile', { p_nick: state.nick, p_test_date: state.testDate }).catch(() => {});
+    home(); });
   bind();
 }
 
@@ -148,7 +218,7 @@ function paywall() {
   $app.innerHTML = `<main class="wrap narrow"><h1>Full practice, through test day</h1>
     <section class="card"><ul class="list"><li>Every section at real length and real timing, as often as you like</li><li>Full 298-question practice tests</li><li>Extra daily sessions</li></ul>
     <p class="price">${esc(CONFIG.price)} <span>one time, until your test</span></p>
-    ${CONFIG.payUrl ? `<a class="primary big" href="${esc(CONFIG.payUrl)}?client_reference_id=${esc(state.id)}">Unlock</a>` : '<p class="fine">Payment is not open yet.</p>'}
+    ${CONFIG.payUrl ? `<a class="primary big" href="${esc(CONFIG.payUrl)}?client_reference_id=${esc(state.owner || state.id)}">Unlock</a>` : '<p class="fine">Payment is not open yet.</p>'}
     <p class="fine">The daily session stays free.</p></section>
     <button class="ghost" data-act="home">Back</button></main>`;
   bind();
@@ -270,7 +340,9 @@ function endBlock(timeUp) {
 function finish(timeUp) {
   const result = score(run.session, run.answers, run.used);
   const id = run.session.seed;
-  recordResult(state, result, id, seenKeysOf(run.session));
+  const summary = recordResult(state, result, id, seenKeysOf(run.session));
+  // Signed in: save it to the account now. If that fails (offline), the next visit sends it.
+  if (state.owner && signedIn !== false) rpc('sq_log', { p_summaries: [summary] }).catch(() => {});
   run = null;
   results(id, timeUp);
 }
@@ -303,6 +375,30 @@ function results(id, timeUp = false) {
   bind();
 }
 
+// ---------- coach view (only for an account marked as coach in the database) ----------
+async function coachView() {
+  stopTicker();
+  $app.innerHTML = '<p class="loading">Loading…</p>';
+  let d;
+  try { d = await rpc('sq_coach', {}); } catch (e) {
+    $app.innerHTML = '<main class="wrap narrow"><h1>Coach view</h1><p>This could not be loaded. Check that you are signed in and online.</p><button class="primary" data-act="home">Home</button></main>';
+    return bind();
+  }
+  const today = localDay();
+  const ago = (iso) => { const m = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000)); return m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
+  const didToday = new Set(d.days.filter((x) => x.day === today && x.daily > 0).map((x) => x.id));
+  const people = d.learners.map((l) => `<tr><td>${esc(l.nick)}</td><td>${didToday.has(l.id) ? '<span class="yes">done</span>' : '<span class="no">not yet</span>'}</td><td>${ago(l.lastSeen)}</td><td>${esc(l.testDate || '')}</td><td>${l.paid ? 'paid' : ''}</td></tr>`).join('');
+  let lastDay = '';
+  const lines = d.days.map((x) => { const head = x.day !== lastDay ? `<tr class="day"><th colspan="4">${esc(x.day)}${x.day === today ? ' (today)' : ''}</th></tr>` : ''; lastDay = x.day;
+    return `${head}<tr><td>${esc(x.nick)}</td><td>${x.sessions} ${x.sessions === 1 ? 'session' : 'sessions'}</td><td>${x.correct}/${x.n} (${pct(x.correct, x.n)}%)</td><td>${x.minutes} min</td></tr>`; }).join('');
+  $app.innerHTML = `<main class="wrap"><header class="top"><p class="brand">${esc(CONFIG.name)} <span>Coach view</span></p><button class="link" data-act="home">Home</button></header>
+    <section class="card"><h3>Learners (${d.learners.length})</h3><div class="scroll"><table class="tbl"><thead><tr><th>Name</th><th>Today's session</th><th>Last seen</th><th>Test date</th><th></th></tr></thead><tbody>${people}</tbody></table></div>
+      <p class="fine">Only people who have signed in appear here. Anyone practising without signing in is not counted.</p></section>
+    <section class="card"><h3>Last 30 days</h3><div class="scroll"><table class="tbl"><tbody>${lines || '<tr><td>No sessions yet.</td></tr>'}</tbody></table></div></section>
+    <button class="primary big" data-act="home">Done</button></main>`;
+  window.scrollTo(0, 0); bind();
+}
+
 // ---------- wiring ----------
 function bind() {
   $app.querySelectorAll('[data-act]').forEach((el) => el.addEventListener('click', () => {
@@ -312,6 +408,9 @@ function bind() {
     else if (a === 'review') results(el.dataset.id);
     else if (a === 'settings') settings();
     else if (a === 'coach') coachPage();
+    else if (a === 'coachview') coachView();
+    else if (a === 'signin') doSignIn(el);
+    else if (a === 'signout') doSignOut();
   }));
 }
 

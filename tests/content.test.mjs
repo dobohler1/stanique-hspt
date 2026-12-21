@@ -183,3 +183,15 @@ test('coaching flags rushing and unanswered questions', () => {
   assert.ok(c.pace.some((p) => p.section === 'math' && p.text.includes('You have time')));
   assert.ok(c.pace.some((p) => p.text.includes('unanswered')));
 });
+
+// ---------- accounts ----------
+import { mergeSessions } from '../js/store.js';
+
+test('sessions from a device and an account merge without duplicates, oldest first', () => {
+  const local = [{ id: 'a', at: '2026-12-20T18:00:00.000Z', day: '2026-12-20' }, { id: 'c', at: '2026-12-22T01:00:00.000Z', day: '2026-12-21' }];
+  const remote = [{ id: 'b', at: '2026-12-21T10:00:00+00:00', day: '2026-12-21' }, { id: 'a', at: '2026-12-20T18:00:00+00:00', day: '2026-12-20' }];
+  const m = mergeSessions(local, remote);
+  assert.deepEqual(m.map((x) => x.id), ['a', 'b', 'c']);
+  assert.deepEqual(mergeSessions([], remote).map((x) => x.id), ['a', 'b']);
+  assert.deepEqual(mergeSessions(local, null).map((x) => x.id), ['a', 'c']);
+});

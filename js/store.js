@@ -1,5 +1,5 @@
 // Everything a learner does is kept in the browser first, so the site works with no account
-// and no network. sync() is the single place where results leave the device (off until configured).
+// and no network. Results leave the device only for a signed-in learner (see cloud.js and app.js).
 import { CONFIG } from './config.js';
 
 const KEY = 'stanique.hspt.v1';
@@ -8,7 +8,7 @@ export const localDay = (d = new Date()) => `${d.getFullYear()}-${String(d.getMo
 
 const uuid = () => (crypto.randomUUID ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => { const r = (Math.random() * 16) | 0; return (c === 'x' ? r : (r & 3) | 8).toString(16); }));
 
-const blank = () => ({ v: 1, id: uuid(), nick: '', testDate: CONFIG.defaultTestDate, created: new Date().toISOString(), sessions: [], results: [], seen: [], run: null, paid: false });
+export const blank = () => ({ v: 1, id: uuid(), nick: '', testDate: CONFIG.defaultTestDate, created: new Date().toISOString(), sessions: [], results: [], seen: [], run: null, paid: false, owner: null, coach: false });
 
 export function load() {
   try {
@@ -32,17 +32,15 @@ export function recordResult(state, result, sessionId, seenKeys) {
   state.seen = [...new Set([...state.seen, ...seenKeys])];
   state.run = null;
   save(state);
-  sync(state, summary);
   return summary;
 }
 
 export const hasAccess = (state) => CONFIG.openAccess || state.paid === true;
 
-// Results leave the device only here. Until a backend is configured this does nothing.
-export async function sync(state, summary) {
-  if (!CONFIG.syncUrl) return;
-  try {
-    await fetch(CONFIG.syncUrl, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(CONFIG.syncKey ? { apikey: CONFIG.syncKey, Authorization: 'Bearer ' + CONFIG.syncKey } : {}) },
-      body: JSON.stringify({ p_learner: state.id, p_nick: state.nick, p_group: state.group || null, p_summary: summary }) });
-  } catch (e) { /* offline: the result is still saved on this device */ }
+// Sessions from this device and from the account, one copy of each, oldest first.
+export function mergeSessions(local, remote) {
+  const by = new Map();
+  for (const x of [...(remote || []), ...(local || [])]) if (x && x.id) by.set(x.id, x);
+  const t = (x) => Date.parse(x.at) || Date.parse(x.day + 'T12:00:00') || 0;
+  return [...by.values()].sort((a, b) => t(a) - t(b));
 }

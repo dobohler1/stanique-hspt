@@ -111,3 +111,16 @@ details { margin: .4rem 0; font-size: .95rem; } summary { cursor: pointer; color
 .coach > .link { display: block; margin-top: .8rem; }
 .bar-row.wide { grid-template-columns: minmax(8rem, 15rem) 1fr 3.2rem auto; }
 @media (max-width: 30rem) { .bar-row.wide { grid-template-columns: 1fr 3.2rem auto; } .bar-row.wide .bar { display: none; } }
+
+/* account and coach view */
+.signin p { margin-top: 0; }
+.gbtn { display: inline-flex; align-items: center; gap: .6rem; background: #fff; color: #1f1f1f; border: 1px solid #747775; border-radius: 12px; padding: .65rem 1.1rem; font-weight: 600; }
+.gbtn:disabled { opacity: .6; cursor: default; }
+.acct { margin-top: 1rem; }
+.scroll { overflow-x: auto; }
+.tbl { width: 100%; border-collapse: collapse; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.tbl th, .tbl td { text-align: left; padding: .4rem .7rem .4rem 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+.tbl thead th { color: var(--muted); font-weight: 600; font-size: .8rem; }
+.tbl tr.day th { padding-top: 1rem; color: var(--accent); border-bottom: 0; }
+.tbl .yes { color: var(--good); font-weight: 700; }
+.tbl .no { color: var(--bad); }
