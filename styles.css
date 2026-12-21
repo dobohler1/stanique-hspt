@@ -124,3 +124,20 @@ details { margin: .4rem 0; font-size: .95rem; } summary { cursor: pointer; color
 .tbl tr.day th { padding-top: 1rem; color: var(--accent); border-bottom: 0; }
 .tbl .yes { color: var(--good); font-weight: 700; }
 .tbl .no { color: var(--bad); }
+
+/* diagnostic */
+.steps { list-style: none; padding: 0; margin: .8rem 0 0; }
+.steps li { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-top: 1px solid var(--rule); font-size: .95rem; color: var(--muted); }
+.steps li.did { color: var(--ink); } .steps li.did span:last-child { color: var(--good); font-weight: 700; }
+.steps li.next { color: var(--ink); font-weight: 600; }
+details.diag summary { cursor: pointer; }
+/* ready-made question HTML: fractions, tables, figures */
+.stemwrap p { margin: .5rem 0; } .stemwrap p:first-child { margin-top: 0; }
+.dir { font-size: .88rem; color: var(--muted); }
+.fr { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: .82em; line-height: 1.15; margin: 0 .12em; }
+.fr > span:first-child { border-bottom: 1.5px solid currentColor; padding: 0 .2em; } .fr > span:last-child { padding: 0 .2em; }
+.mx { white-space: nowrap; } .mx i { font-family: Georgia, "Times New Roman", serif; }
+.qt { border-collapse: collapse; margin: .6rem 0; font-size: .92rem; display: block; overflow-x: auto; max-width: 100%; }
+.qt th, .qt td { border: 1px solid var(--rule); padding: .35rem .6rem; text-align: left; white-space: nowrap; }
+.qt th { background: var(--soft); font-weight: 600; }
+.fig { display: block; max-width: 100%; width: 420px; height: auto; margin: .7rem 0; background: #fff; border-radius: 8px; padding: 6px; }

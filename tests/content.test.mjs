@@ -195,3 +195,38 @@ test('sessions from a device and an account merge without duplicates, oldest fir
   assert.deepEqual(mergeSessions([], remote).map((x) => x.id), ['a', 'b']);
   assert.deepEqual(mergeSessions(local, null).map((x) => x.id), ['a', 'c']);
 });
+
+// ---------- diagnostic ----------
+import { existsSync } from 'node:fs';
+const diag = JSON.parse(readFileSync(new URL('../data/diagnostic.json', import.meta.url)));
+
+test('the diagnostic is a full-length fixed form with valid items', () => {
+  const want = { verbal: 60, quant: 52, reading: 62, math: 64, language: 60 };
+  const keys = new Set();
+  for (const [sec, n] of Object.entries(want)) {
+    const items = diag.sections[sec];
+    assert.equal(items.length, n, sec);
+    for (const it of items) {
+      assert.equal(it.section, sec);
+      assert.ok(it.choices.length === 4 || (sec === 'verbal' && it.choices.length === 3), it.key);
+      assert.ok(Number.isInteger(it.answer) && it.answer >= 0 && it.answer < it.choices.length, it.key);
+      assert.equal(new Set(it.choices).size, it.choices.length, it.key);
+      assert.ok(SKILLS[it.skill] && SKILLS[it.skill].section === sec, it.key + ' ' + it.skill);
+      assert.ok(it.stem && it.explain, it.key);
+      assert.ok(!keys.has(it.key)); keys.add(it.key);
+      if (it.passage) assert.ok(diag.passages.some((p) => p.id === it.passage), it.key);
+      for (const m of it.stem.matchAll(/src="([^"]+)"/g)) assert.ok(existsSync(new URL('../' + m[1], import.meta.url)), m[1]);
+    }
+  }
+  assert.equal(keys.size, 298);
+});
+
+test('a diagnostic section is the same for every learner and scores by skill', () => {
+  const D = { ...data, diag };
+  const a = buildSession('diag:quant', 'one', D), b = buildSession('diag:quant', 'two', D);
+  assert.equal(a.blocks[0].seconds, 30 * 60);
+  assert.deepEqual(a.blocks[0].items.map((x) => x.key), b.blocks[0].items.map((x) => x.key));
+  const answers = Object.fromEntries(a.blocks[0].items.map((x) => [x.id, { pick: x.answer, ms: 1000 }]));
+  const r = score(a, answers, 600);
+  assert.equal(r.correct, 52); assert.ok(r.byType.series && r.byType.comparison && r.byType.reasoning);
+});

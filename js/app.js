@@ -13,6 +13,13 @@ const clock = (sec) => { sec = Math.max(0, Math.ceil(sec)); return `${Math.floor
 const mins = (sec) => { const m = Math.round(sec / 60); return m === 1 ? '1 minute' : `${m} minutes`; };
 const pct = (c, n) => (n ? Math.round((100 * c) / n) : 0);
 const LETTERS = ['a', 'b', 'c', 'd'];
+// Diagnostic items carry ready-made HTML (fractions, tables, figures); generated items are plain text.
+const stemHtml = (it) => (it.html ? it.stem : `<p class="stem">${rich(it.stem)}</p>`);
+const choiceHtml = (it, c) => (it.html ? c : esc(c));
+const whyHtml = (it) => (it.html ? it.explain : esc(it.explain));
+const passageOf = (id) => (id ? data.reading.passages.find((p) => p.id === id) || data.diag.passages.find((p) => p.id === id) : null);
+const passageBody = (p) => (p.html ? p.html : p.text.split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join(''));
+const diagDone = () => { const m = {}; for (const x of state.sessions) if (x.kind.startsWith('diag:') && !m[x.kind.slice(5)]) m[x.kind.slice(5)] = x; return m; };
 
 let state = load();
 let data = null;
@@ -23,8 +30,8 @@ let authNote = '';
 
 async function boot() {
   try {
-    const [verbal, language, reading] = await Promise.all(['verbal', 'language', 'reading'].map((f) => fetch(`data/${f}.json?v=2`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
-    data = { verbal, language, reading };
+    const [verbal, language, reading, diag] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic'].map((f) => fetch(`data/${f}.json?v=3`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
+    data = { verbal, language, reading, diag };
   } catch (e) {
     $app.innerHTML = '<main class="wrap"><h1>Something did not load</h1><p>Check your connection and refresh the page.</p></main>';
     return;
@@ -151,6 +158,7 @@ function home() {
 
   $app.innerHTML = `<main class="wrap" data-view="home">
     <header class="top"><p class="brand">${esc(CONFIG.name)} <span>HSPT practice</span></p><p class="count">${countdown}</p></header>
+    ${diagCard()}
     ${todayCard}
     <section class="streak"><div class="dots">${dots}</div><p>${st > 0 ? `<b>${st}</b> ${st === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</p></section>
     ${state.owner && signedIn !== false ? '' : accountBlock()}
@@ -162,6 +170,23 @@ function home() {
       <p><button class="link" data-act="settings">Change name or test date</button>${state.coach ? ' · <button class="link" data-act="coachview">Coach view</button>' : ''}</p></footer>
   </main>`;
   bind();
+}
+
+// The diagnostic: one full-length test, taken a section at a time. First thing on the page until it is finished.
+function diagCard() {
+  const done = diagDone(), k = SECTIONS.filter((x) => done[x.id]).length;
+  const next = SECTIONS.find((x) => !done[x.id]);
+  const rows = SECTIONS.map((x) => { const r = done[x.id];
+    return `<li class="${r ? 'did' : x === next ? 'next' : ''}"><span>${x.name}</span><span>${r ? `${r.correct} of ${r.n}` : `${x.n} questions · ${x.minutes} min`}</span></li>`; }).join('');
+  if (!next) {
+    const c = SECTIONS.reduce((t, x) => t + done[x.id].correct, 0), n = SECTIONS.reduce((t, x) => t + done[x.id].n, 0);
+    return `<details class="card diag"><summary><b>Diagnostic complete:</b> ${c} of ${n}</summary><ul class="steps">${rows}</ul><p class="fine">This is a raw score. It cannot be turned into an HSPT percentile.</p></details>`;
+  }
+  return `<section class="card hero diag"><p class="eyebrow">${k ? `Diagnostic · ${k} of 5 sections done` : 'Start here'}</p>
+    <h2>${k ? 'Keep going with your diagnostic' : 'Take the diagnostic'}</h2>
+    <p>A full-length practice test in five timed sections. Do one section at a time or several in a row. It shows which question types to work on first.</p>
+    <ul class="steps">${rows}</ul>
+    <button class="primary big" data-act="start" data-kind="diag:${next.id}">${k ? 'Next' : 'Start'}: ${next.name} · ${next.minutes} min</button></section>`;
 }
 
 function progressBlock() {
@@ -227,7 +252,9 @@ function paywall() {
 // ---------- session ----------
 function start(kind) {
   const today = localDay();
-  const isExtra = kind !== 'daily' || state.sessions.some((s) => s.kind === 'daily' && s.day === today);
+  const isDiag = kind.startsWith('diag:');
+  if (isDiag && diagDone()[kind.slice(5)]) return home();
+  const isExtra = !isDiag && (kind !== 'daily' || state.sessions.some((s) => s.kind === 'daily' && s.day === today));
   if (isExtra && !hasAccess(state)) return paywall();
   const count = state.sessions.filter((s) => s.day === today).length;
   const seed = `${state.id}:${today}:${kind}:${count}`;
@@ -237,7 +264,7 @@ function start(kind) {
 function intro(kind, seed) {
   const session = buildSession(kind, seed, data, state.seen);
   const total = session.blocks.reduce((s, b) => s + b.seconds, 0), n = session.blocks.reduce((s, b) => s + b.items.length, 0);
-  const title = kind === 'daily' ? "Today's session" : kind === 'full' ? 'Full practice test' : kind.startsWith('drill:') ? 'Practice: ' + skillName(kind.slice(6)) : SECTION[kind.slice(7)].name;
+  const title = kind === 'daily' ? "Today's session" : kind === 'full' ? 'Full practice test' : kind.startsWith('drill:') ? 'Practice: ' + skillName(kind.slice(6)) : kind.startsWith('diag:') ? 'Diagnostic: ' + SECTION[kind.slice(5)].name : SECTION[kind.slice(7)].name;
   const tip = kind.startsWith('drill:') && SKILLS[kind.slice(6)] ? `<p class="why">${esc(SKILLS[kind.slice(6)].tip)}</p>` : '';
   $app.innerHTML = `<main class="wrap narrow"><h1>${esc(title)}</h1>
     <section class="card"><p class="lead">${n} questions · ${mins(total)}</p>${tip}
@@ -290,16 +317,16 @@ function stopTicker() { if (ticker) { clearInterval(ticker); ticker = null; } }
 function question() {
   const b = run.session.blocks[run.bi], it = b.items[run.qi];
   run.qStart = Date.now(); run.pick = null;
-  const passage = it.passage ? data.reading.passages.find((p) => p.id === it.passage) : null;
+  const passage = passageOf(it.passage);
   const left = (run.deadline - Date.now()) / 1000;
   const secName = SECTION[it.section] ? SECTION[it.section].name : b.name;
   $app.innerHTML = `<main class="wrap session">
     <header class="sbar"><span class="sec">${esc(secName)}</span><span class="qn">${run.qi + 1} of ${b.items.length}</span><span id="clock" class="clock ${left <= 60 ? 'low' : ''}">${clock(left)}</span></header>
     <div class="track"><div class="q" style="width:${(100 * run.qi) / b.items.length}%"></div></div>
     <div class="track time"><div id="timebar" style="width:${Math.max(0, 100 - (100 * left) / b.seconds)}%"></div></div>
-    ${passage ? `<article class="passage"><h4>${esc(passage.title)}</h4>${passage.text.split(/\n\n+/).map((p) => `<p>${esc(p)}</p>`).join('')}</article>` : ''}
-    <section class="qcard"><p class="stem">${rich(it.stem)}</p>
-      <div class="choices">${it.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="letter">${LETTERS[i]}</span><span>${esc(c)}</span></button>`).join('')}</div>
+    ${passage ? `<article class="passage">${passage.title ? `<h4>${esc(passage.title)}</h4>` : ''}${passageBody(passage)}</article>` : ''}
+    <section class="qcard"><div class="stemwrap">${stemHtml(it)}</div>
+      <div class="choices">${it.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="letter">${LETTERS[i]}</span><span>${choiceHtml(it, c)}</span></button>`).join('')}</div>
       <button class="primary big" id="next" disabled>${run.qi === b.items.length - 1 ? 'Finish' : 'Next'}</button></section>
   </main>`;
   window.scrollTo(0, 0);
@@ -358,12 +385,12 @@ function results(id, timeUp = false) {
     : share < 0.6 && r.correct < r.n ? `You finished in ${clock(r.secondsUsed)} of ${clock(r.secondsAllowed)}. You had time to spare, so slow down a little and check each answer.`
     : `You used ${clock(r.secondsUsed)} of ${clock(r.secondsAllowed)}.`;
   const miss = r.misses.map((m) => {
-    const p = m.passage ? data.reading.passages.find((x) => x.id === m.passage) : null;
+    const p = passageOf(m.passage);
     return `<article class="miss"><p class="tag">${esc(SECTION[m.section].name)} · ${esc(m.skill ? skillName(m.skill) : TYPE_NAMES[m.type] || mathName(m.type))}</p>
-      ${p ? `<details><summary>Passage: ${esc(p.title)}</summary>${p.text.split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join('')}</details>` : ''}
-      <p class="stem">${rich(m.stem)}</p>
-      <ul class="rev">${m.choices.map((c, i) => `<li class="${i === m.answer ? 'right' : i === m.pick ? 'wrong' : ''}"><span class="letter">${LETTERS[i]}</span><span>${esc(c)}${i === m.answer ? ' <em>correct</em>' : i === m.pick ? ' <em>your answer</em>' : ''}</span></li>`).join('')}</ul>
-      ${m.pick == null ? '<p class="fine">Not answered.</p>' : ''}<p class="why">${esc(m.explain)}</p></article>`;
+      ${p ? `<details><summary>${p.title ? 'Passage: ' + esc(p.title) : 'Show the passage'}</summary>${passageBody(p)}</details>` : ''}
+      <div class="stemwrap">${stemHtml(m)}</div>
+      <ul class="rev">${m.choices.map((c, i) => `<li class="${i === m.answer ? 'right' : i === m.pick ? 'wrong' : ''}"><span class="letter">${LETTERS[i]}</span><span>${choiceHtml(m, c)}${i === m.answer ? ' <em>correct</em>' : i === m.pick ? ' <em>your answer</em>' : ''}</span></li>`).join('')}</ul>
+      ${m.pick == null ? '<p class="fine">Not answered.</p>' : ''}<p class="why">${whyHtml(m)}</p></article>`;
   }).join('');
   $app.innerHTML = `<main class="wrap">
     <section class="card hero"><p class="eyebrow">${timeUp ? 'Time is up' : 'Finished'}</p><h1 class="scoreline">${r.correct} <span>of ${r.n}</span></h1><p>${paceNote}</p>${rows}

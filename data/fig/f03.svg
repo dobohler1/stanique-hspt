@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="335" viewBox="0 0 420 335" font-family="Helvetica, Arial, sans-serif">
+<rect width="420" height="335" fill="white"/>
+<line x1="70" y1="290" x2="400" y2="290" stroke="black" stroke-width="1.5"/>
+<text x="60.0" y="295.0" font-size="15" text-anchor="end" font-weight="normal"  fill="black">0</text>
+<line x1="70" y1="250" x2="400" y2="250" stroke="#999" stroke-width="1"/>
+<text x="60.0" y="255.0" font-size="15" text-anchor="end" font-weight="normal"  fill="black">10</text>
+<line x1="70" y1="210" x2="400" y2="210" stroke="#999" stroke-width="1"/>
+<text x="60.0" y="215.0" font-size="15" text-anchor="end" font-weight="normal"  fill="black">20</text>
+<line x1="70" y1="170" x2="400" y2="170" stroke="#999" stroke-width="1"/>
+<text x="60.0" y="175.0" font-size="15" text-anchor="end" font-weight="normal"  fill="black">30</text>
+<line x1="70" y1="130" x2="400" y2="130" stroke="#999" stroke-width="1"/>
+<text x="60.0" y="135.0" font-size="15" text-anchor="end" font-weight="normal"  fill="black">40</text>
+<line x1="70" y1="90" x2="400" y2="90" stroke="#999" stroke-width="1"/>
+<text x="60.0" y="95.0" font-size="15" text-anchor="end" font-weight="normal"  fill="black">50</text>
+<line x1="70" y1="50" x2="400" y2="50" stroke="#999" stroke-width="1"/>
+<text x="60.0" y="55.0" font-size="15" text-anchor="end" font-weight="normal"  fill="black">60</text>
+<line x1="70" y1="290" x2="70" y2="50" stroke="black" stroke-width="1.5"/>
+<rect x="100" y="230" width="50" height="60" fill="#555555" stroke="black"/>
+<text x="125.0" y="314.0" font-size="18" text-anchor="middle" font-weight="bold"  fill="black">E</text>
+<rect x="180" y="130" width="50" height="160" fill="#555555" stroke="black"/>
+<text x="205.0" y="314.0" font-size="18" text-anchor="middle" font-weight="bold"  fill="black">F</text>
+<rect x="260" y="190" width="50" height="100" fill="#555555" stroke="black"/>
+<text x="285.0" y="314.0" font-size="18" text-anchor="middle" font-weight="bold"  fill="black">G</text>
+<rect x="340" y="70" width="50" height="220" fill="#555555" stroke="black"/>
+<text x="365.0" y="314.0" font-size="18" text-anchor="middle" font-weight="bold"  fill="black">H</text>
+</svg>

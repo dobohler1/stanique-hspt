@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380" font-family="Helvetica, Arial, sans-serif">
+<rect width="420" height="380" fill="white"/>
+<circle cx="210" cy="190" r="160" fill="white" stroke="black" stroke-width="2.5"/>
+<line x1="210" y1="190" x2="210.00" y2="30.00" stroke="black" stroke-width="2"/>
+<text x="292.8" y="127.8" font-size="19" text-anchor="middle" font-weight="bold"  fill="black">P</text>
+<text x="292.8" y="146.8" font-size="16" text-anchor="middle" font-weight="normal"  fill="black">30%</text>
+<line x1="210" y1="190" x2="362.17" y2="239.44" stroke="black" stroke-width="2"/>
+<text x="270.2" y="270.8" font-size="19" text-anchor="middle" font-weight="bold"  fill="black">Q</text>
+<text x="270.2" y="289.8" font-size="16" text-anchor="middle" font-weight="normal"  fill="black">20%</text>
+<line x1="210" y1="190" x2="210.00" y2="350.00" stroke="black" stroke-width="2"/>
+<text x="163.5" y="279.2" font-size="19" text-anchor="middle" font-weight="bold"  fill="black">R</text>
+<text x="163.5" y="298.2" font-size="16" text-anchor="middle" font-weight="normal"  fill="black">15%</text>
+<line x1="210" y1="190" x2="80.56" y2="284.05" stroke="black" stroke-width="2"/>
+<text x="108.9" y="172.0" font-size="19" text-anchor="middle" font-weight="bold"  fill="black">S</text>
+<text x="108.9" y="191.0" font-size="16" text-anchor="middle" font-weight="normal"  fill="black">25%</text>
+<line x1="210" y1="190" x2="115.95" y2="60.56" stroke="black" stroke-width="2"/>
+<text x="178.4" y="90.6" font-size="19" text-anchor="middle" font-weight="bold"  fill="black">T</text>
+<text x="178.4" y="109.6" font-size="16" text-anchor="middle" font-weight="normal"  fill="black">10%</text>
+</svg>

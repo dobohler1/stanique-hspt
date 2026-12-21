@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="376" viewBox="0 0 420 376" font-family="Helvetica, Arial, sans-serif">
+<rect width="420" height="376" fill="white"/>
+<rect x="70" y="20" width="64" height="44" fill="#808080"/>
+<polygon points="198,20 198,64 262,64" fill="#808080"/>
+<rect x="326" y="20" width="64" height="44" fill="#808080"/>
+<polygon points="134,64 198,64 198,108" fill="#808080"/>
+<rect x="262" y="64" width="64" height="44" fill="#808080"/>
+<line x1="70" y1="20" x2="390" y2="20" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="64" x2="390" y2="64" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="108" x2="390" y2="108" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="20" x2="70" y2="108" stroke="black" stroke-width="1.5"/>
+<line x1="134" y1="20" x2="134" y2="108" stroke="black" stroke-width="1.5"/>
+<line x1="198" y1="20" x2="198" y2="108" stroke="black" stroke-width="1.5"/>
+<line x1="262" y1="20" x2="262" y2="108" stroke="black" stroke-width="1.5"/>
+<line x1="326" y1="20" x2="326" y2="108" stroke="black" stroke-width="1.5"/>
+<line x1="390" y1="20" x2="390" y2="108" stroke="black" stroke-width="1.5"/>
+<text x="36.0" y="70.0" font-size="18" text-anchor="middle" font-weight="normal"  fill="black">(a)</text>
+<polygon points="70,142 70,186 134,186" fill="#808080"/>
+<rect x="134" y="142" width="64" height="44" fill="#808080"/>
+<polygon points="262,142 326,142 326,186" fill="#808080"/>
+<polygon points="134,186 134,230 198,230" fill="#808080"/>
+<rect x="198" y="186" width="64" height="44" fill="#808080"/>
+<polygon points="326,186 390,186 390,230" fill="#808080"/>
+<line x1="70" y1="142" x2="390" y2="142" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="186" x2="390" y2="186" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="230" x2="390" y2="230" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="142" x2="70" y2="230" stroke="black" stroke-width="1.5"/>
+<line x1="134" y1="142" x2="134" y2="230" stroke="black" stroke-width="1.5"/>
+<line x1="198" y1="142" x2="198" y2="230" stroke="black" stroke-width="1.5"/>
+<line x1="262" y1="142" x2="262" y2="230" stroke="black" stroke-width="1.5"/>
+<line x1="326" y1="142" x2="326" y2="230" stroke="black" stroke-width="1.5"/>
+<line x1="390" y1="142" x2="390" y2="230" stroke="black" stroke-width="1.5"/>
+<text x="36.0" y="192.0" font-size="18" text-anchor="middle" font-weight="normal"  fill="black">(b)</text>
+<rect x="134" y="264" width="64" height="44" fill="#808080"/>
+<polygon points="198,264 198,308 262,308" fill="#808080"/>
+<rect x="326" y="264" width="64" height="44" fill="#808080"/>
+<polygon points="70,308 134,308 134,352" fill="#808080"/>
+<rect x="134" y="308" width="64" height="44" fill="#808080"/>
+<polygon points="262,308 262,352 326,352" fill="#808080"/>
+<line x1="70" y1="264" x2="390" y2="264" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="308" x2="390" y2="308" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="352" x2="390" y2="352" stroke="black" stroke-width="1.5"/>
+<line x1="70" y1="264" x2="70" y2="352" stroke="black" stroke-width="1.5"/>
+<line x1="134" y1="264" x2="134" y2="352" stroke="black" stroke-width="1.5"/>
+<line x1="198" y1="264" x2="198" y2="352" stroke="black" stroke-width="1.5"/>
+<line x1="262" y1="264" x2="262" y2="352" stroke="black" stroke-width="1.5"/>
+<line x1="326" y1="264" x2="326" y2="352" stroke="black" stroke-width="1.5"/>
+<line x1="390" y1="264" x2="390" y2="352" stroke="black" stroke-width="1.5"/>
+<text x="36.0" y="314.0" font-size="18" text-anchor="middle" font-weight="normal"  fill="black">(c)</text>
+</svg>

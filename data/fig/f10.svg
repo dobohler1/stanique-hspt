@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="155" viewBox="0 0 420 155">
+<rect x="0" y="0" width="420" height="155" fill="white"/>
+<rect x="20" y="84" width="90" height="36" fill="none" stroke="black" stroke-width="2"/>
+<rect x="165" y="30" width="225" height="90" fill="none" stroke="black" stroke-width="2"/>
+<text x="65.0" y="108.0" font-size="16" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >A</text>
+<text x="277.5" y="81.0" font-size="16" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >B</text>
+<text x="65.0" y="140.0" font-size="16" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >10</text>
+<text x="118.0" y="108.0" font-size="16" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="black" >4</text>
+<text x="277.5" y="140.0" font-size="16" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >?</text>
+<text x="398.0" y="81.0" font-size="16" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="black" >10</text>
+</svg>

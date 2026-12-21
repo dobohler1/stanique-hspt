@@ -143,9 +143,13 @@ export function buildSession(kind, seed, data, seenKeys = []) {
     const skill = kind.slice(6), items = drillItems(skill, 10, rng, data, seen, used);
     const sec = SKILLS[skill].section;
     blocks.push({ section: sec, name: SKILLS[skill].name, seconds: Math.ceil((items.length * secondsPer(sec)) / 30) * 30, items });
+  } else if (kind.startsWith('diag:')) {
+    // The diagnostic is a fixed form: the same questions in the same order for everyone.
+    const s = SECTION[kind.slice(5)];
+    blocks.push({ section: s.id, name: s.name, seconds: s.minutes * 60, items: data.diag.sections[s.id].map((it) => ({ ...it, choices: [...it.choices] })) });
   } else throw new Error('unknown session kind ' + kind);
   let i = 0;
-  for (const b of blocks) for (const it of b.items) { it.id = `${seed}#${i++}`; it.skill = skillOf(it); }
+  for (const b of blocks) for (const it of b.items) { it.id = `${seed}#${i++}`; it.skill = it.skill || skillOf(it); }
   return { kind, seed: String(seed), blocks };
 }
 
@@ -166,7 +170,7 @@ export function score(session, answers, secondsUsed) {
       S.n++; if (ok) S.correct++; S.ms += a ? a.ms || 0 : 0;
       const T = (byType[it.skill || it.type] ||= { n: 0, correct: 0, section: it.section });
       T.n++; if (ok) T.correct++;
-      if (!ok) misses.push({ id: it.id, section: it.section, type: it.type, skill: it.skill || it.type, passage: it.passage || null, stem: it.stem, choices: it.choices, answer: it.answer, pick: a ? a.pick : null, explain: it.explain });
+      if (!ok) misses.push({ id: it.id, section: it.section, type: it.type, skill: it.skill || it.type, passage: it.passage || null, stem: it.stem, choices: it.choices, answer: it.answer, pick: a ? a.pick : null, explain: it.explain, html: !!it.html });
     }
   }
   return { kind: session.kind, n, correct, unanswered, secondsUsed: Math.round(secondsUsed), secondsAllowed: limit, bySection, byType, misses };
