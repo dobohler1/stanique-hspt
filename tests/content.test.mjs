@@ -230,3 +230,13 @@ test('a diagnostic section is the same for every learner and scores by skill', (
   const r = score(a, answers, 600);
   assert.equal(r.correct, 52); assert.ok(r.byType.series && r.byType.comparison && r.byType.reasoning);
 });
+
+test('daily session can be limited to the sections already diagnosed', () => {
+  const one = buildSession('daily', 'lim', data, [], ['verbal']);
+  assert.ok(one.blocks[0].items.length >= 20);
+  for (const it of one.blocks[0].items) assert.equal(it.section, 'verbal');
+  assert.deepEqual(buildSession('daily', 'lim', data, [], ['verbal']), one);
+  const two = buildSession('daily', 'lim2', data, [], ['quant', 'math']);
+  assert.deepEqual([...new Set(two.blocks[0].items.map((i) => i.section))].sort(), ['math', 'quant']);
+  assert.equal(buildSession('daily', 'seed-a', data, []).only, null);
+});

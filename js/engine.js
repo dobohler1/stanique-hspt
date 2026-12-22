@@ -123,14 +123,17 @@ const DAILY = { verbal: 8, quant: 6, reading: 8, math: 6, language: 6 };
  * Returns { kind, seed, blocks: [{ section, name, seconds, items }] }.
  * A block is timed as a unit, like a section of the real test.
  */
-export function buildSession(kind, seed, data, seenKeys = []) {
+export function buildSession(kind, seed, data, seenKeys = [], only = null) {
   const rng = makeRng(String(seed));
   const seen = new Set(seenKeys), used = new Set();
   const blocks = [];
   if (kind === 'daily') {
     let items = [], seconds = 0;
-    for (const s of SECTIONS) {
-      const part = buildSection(s.id, DAILY[s.id], rng, data, seen, used);
+    // `only` limits the session to some sections (those already diagnosed), scaled up to a useful length.
+    const secs = only && only.length ? SECTIONS.filter((s) => only.includes(s.id)) : SECTIONS;
+    const base = secs.reduce((t, s) => t + DAILY[s.id], 0), k = Math.min(3, 34 / base);
+    for (const s of secs) {
+      const part = buildSection(s.id, Math.min(s.n, Math.round(DAILY[s.id] * k)), rng, data, seen, used);
       items = items.concat(part); seconds += part.length * secondsPer(s.id);
     }
     blocks.push({ section: 'mixed', name: "Today's session", seconds: Math.round(seconds / 30) * 30, items });
@@ -150,7 +153,7 @@ export function buildSession(kind, seed, data, seenKeys = []) {
   } else throw new Error('unknown session kind ' + kind);
   let i = 0;
   for (const b of blocks) for (const it of b.items) { it.id = `${seed}#${i++}`; it.skill = it.skill || skillOf(it); }
-  return { kind, seed: String(seed), blocks };
+  return { kind, seed: String(seed), only: only && only.length ? [...only] : null, blocks };
 }
 
 /**

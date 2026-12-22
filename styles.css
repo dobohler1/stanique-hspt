@@ -141,3 +141,5 @@ details.diag summary { cursor: pointer; }
 .qt th, .qt td { border: 1px solid var(--rule); padding: .35rem .6rem; text-align: left; white-space: nowrap; }
 .qt th { background: var(--soft); font-weight: 600; }
 .fig { display: block; max-width: 100%; width: 420px; height: auto; margin: .7rem 0; background: #fff; border-radius: 8px; padding: 6px; }
+
+.steps li .link { margin-left: .6rem; font-weight: 600; }

@@ -144,27 +144,31 @@ function home() {
   const dots = week.map((day) => `<span class="dot ${dailies.some((s) => s.day === day) ? 'on' : ''} ${day === today ? 'today' : ''}" title="${day}">${'SMTWTFS'[new Date(day + 'T12:00:00').getDay()]}</span>`).join('');
   const last = doneToday[doneToday.length - 1];
   const access = hasAccess(state);
+  // Until a diagnostic section is done there is nothing to practise from; after that, practice covers the sections diagnosed so far.
+  const dg = diagDone(), open = SECTIONS.filter((x) => dg[x.id]), allDiag = open.length === SECTIONS.length;
+  const mix = dailyMix(open);
 
-  const todayCard = last
+  const todayCard = !open.length ? '' : last
     ? `<section class="card hero done"><p class="eyebrow">Today</p><h2>Done. ${last.correct} of ${last.n}.</h2>
          <p>See you tomorrow, ${esc(state.nick)}.</p>
          <div class="row"><button class="primary" data-act="review" data-id="${esc(last.id)}">Review my misses</button>
          <button class="ghost" data-act="start" data-kind="daily">${access ? 'Do another session' : 'Do another session 🔒'}</button></div></section>`
     : `<section class="card hero"><p class="eyebrow">Today</p><h2>Today's session</h2>
-         <p>34 questions · 15 minutes · all five sections</p>
+         <p>${mix.n} questions · ${mins(mix.seconds)} · ${allDiag ? 'all five sections' : esc(open.map((x) => x.name).join(', '))}</p>
          <button class="primary big" data-act="start" data-kind="daily">Start</button></section>`;
 
-  const sprints = SECTIONS.map((s) => `<button class="tile" data-act="start" data-kind="sprint:${s.id}"><b>${s.name}</b><span>${s.n} questions · ${s.minutes} min</span>${access ? '' : '<i>🔒</i>'}</button>`).join('');
+  const sprints = open.map((s) => `<button class="tile" data-act="start" data-kind="sprint:${s.id}"><b>${s.name}</b><span>${s.n} questions · ${s.minutes} min</span>${access ? '' : '<i>🔒</i>'}</button>`).join('');
 
   $app.innerHTML = `<main class="wrap" data-view="home">
     <header class="top"><p class="brand">${esc(CONFIG.name)} <span>HSPT practice</span></p><p class="count">${countdown}</p></header>
     ${diagCard()}
     ${todayCard}
-    <section class="streak"><div class="dots">${dots}</div><p>${st > 0 ? `<b>${st}</b> ${st === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</p></section>
+    ${open.length ? `<section class="streak"><div class="dots">${dots}</div><p>${st > 0 ? `<b>${st}</b> ${st === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</p></section>` : ''}
     ${state.owner && signedIn !== false ? '' : accountBlock()}
     ${progressBlock()}
-    <section><h3>Full sections at real test timing</h3><div class="tiles">${sprints}
-      <button class="tile wide" data-act="start" data-kind="full"><b>Full practice test</b><span>298 questions · 2 hours 21 minutes</span>${access ? '' : '<i>🔒</i>'}</button></div></section>
+    ${open.length ? `<section><h3>Full sections at real test timing</h3><div class="tiles">${sprints}
+      ${allDiag ? `<button class="tile wide" data-act="start" data-kind="full"><b>Full practice test</b><span>298 questions · 2 hours 21 minutes</span>${access ? '' : '<i>🔒</i>'}</button>` : ''}</div>
+      ${allDiag ? '' : '<p class="fine">Practice opens for each section once you have taken its diagnostic.</p>'}</section>` : ''}
     <footer class="fine"><p>All questions are original. HSPT is a registered trademark of Scholastic Testing Service, Inc., which is not affiliated with and does not endorse this site.</p>
       ${state.owner && signedIn !== false ? accountBlock() : ''}
       <p><button class="link" data-act="settings">Change name or test date</button>${state.coach ? ' · <button class="link" data-act="coachview">Coach view</button>' : ''}</p></footer>
@@ -177,17 +181,25 @@ function diagCard() {
   const done = diagDone(), k = SECTIONS.filter((x) => done[x.id]).length;
   const next = SECTIONS.find((x) => !done[x.id]);
   const rows = SECTIONS.map((x) => { const r = done[x.id];
-    return `<li class="${r ? 'did' : x === next ? 'next' : ''}"><span>${x.name}</span><span>${r ? `${r.correct} of ${r.n}` : `${x.n} questions · ${x.minutes} min`}</span></li>`; }).join('');
+    return `<li class="${r ? 'did' : x === next ? 'next' : ''}"><span>${x.name}</span><span>${r ? `${r.correct} of ${r.n}` : `${x.n} questions · ${x.minutes} min <button class="link" data-act="start" data-kind="diag:${x.id}">Start</button>`}</span></li>`; }).join('');
   if (!next) {
     const c = SECTIONS.reduce((t, x) => t + done[x.id].correct, 0), n = SECTIONS.reduce((t, x) => t + done[x.id].n, 0);
     return `<details class="card diag"><summary><b>Diagnostic complete:</b> ${c} of ${n}</summary><ul class="steps">${rows}</ul><p class="fine">This is a raw score. It cannot be turned into an HSPT percentile.</p></details>`;
   }
   return `<section class="card hero diag"><p class="eyebrow">${k ? `Diagnostic · ${k} of 5 sections done` : 'Start here'}</p>
     <h2>${k ? 'Keep going with your diagnostic' : 'Take the diagnostic'}</h2>
-    <p>A full-length practice test in five timed sections. Do one section at a time or several in a row. It shows which question types to work on first.</p>
+    <p>A full-length practice test in five timed sections. Take the sections in any order, one at a time or several in a row. Each one you finish opens practice and coaching for that section.</p>
     <ul class="steps">${rows}</ul>
     <button class="primary big" data-act="start" data-kind="diag:${next.id}">${k ? 'Next' : 'Start'}: ${next.name} · ${next.minutes} min</button></section>`;
 }
+
+// What the daily session holds while only some sections are diagnosed (mirrors the engine's mix).
+function dailyMix(open) {
+  if (!open.length) return { n: 0, seconds: 0 };
+  const s = buildSession('daily', 'mix', data, [], open.length === SECTIONS.length ? null : open.map((x) => x.id));
+  return { n: s.blocks[0].items.length, seconds: s.blocks[0].seconds };
+}
+function dailyOnly() { const dg = diagDone(), open = SECTIONS.filter((x) => dg[x.id]); return open.length === SECTIONS.length ? null : open.map((x) => x.id); }
 
 function progressBlock() {
   const recent = state.sessions.slice(-14);
@@ -253,7 +265,11 @@ function paywall() {
 function start(kind) {
   const today = localDay();
   const isDiag = kind.startsWith('diag:');
-  if (isDiag && diagDone()[kind.slice(5)]) return home();
+  const dg = diagDone(), nDiag = SECTIONS.filter((x) => dg[x.id]).length;
+  if (isDiag && dg[kind.slice(5)]) return home();
+  if (kind === 'daily' && !nDiag) return home();
+  if (kind.startsWith('sprint:') && !dg[kind.slice(7)]) return home();
+  if (kind === 'full' && nDiag < SECTIONS.length) return home();
   const isExtra = !isDiag && (kind !== 'daily' || state.sessions.some((s) => s.kind === 'daily' && s.day === today));
   if (isExtra && !hasAccess(state)) return paywall();
   const count = state.sessions.filter((s) => s.day === today).length;
@@ -262,7 +278,7 @@ function start(kind) {
 }
 
 function intro(kind, seed) {
-  const session = buildSession(kind, seed, data, state.seen);
+  const session = buildSession(kind, seed, data, state.seen, kind === 'daily' ? dailyOnly() : null);
   const total = session.blocks.reduce((s, b) => s + b.seconds, 0), n = session.blocks.reduce((s, b) => s + b.items.length, 0);
   const title = kind === 'daily' ? "Today's session" : kind === 'full' ? 'Full practice test' : kind.startsWith('drill:') ? 'Practice: ' + skillName(kind.slice(6)) : kind.startsWith('diag:') ? 'Diagnostic: ' + SECTION[kind.slice(5)].name : SECTION[kind.slice(7)].name;
   const tip = kind.startsWith('drill:') && SKILLS[kind.slice(6)] ? `<p class="why">${esc(SKILLS[kind.slice(6)].tip)}</p>` : '';
@@ -281,14 +297,14 @@ function begin(session) {
 }
 
 function persistRun() {
-  state.run = { kind: run.session.kind, seed: run.session.seed, seen: state.seen, bi: run.bi, qi: run.qi, answers: run.answers, deadline: run.deadline, used: run.used, blockStarted: run.blockStarted };
+  state.run = { kind: run.session.kind, seed: run.session.seed, only: run.session.only, seen: state.seen, bi: run.bi, qi: run.qi, answers: run.answers, deadline: run.deadline, used: run.used, blockStarted: run.blockStarted };
   save(state);
 }
 
 function resume() {
   const r = state.run;
   try {
-    const session = buildSession(r.kind, r.seed, data, r.seen);
+    const session = buildSession(r.kind, r.seed, data, r.seen, r.only || null);
     run = { session, bi: r.bi, qi: r.qi, answers: r.answers || {}, used: r.used || 0, deadline: r.deadline, blockStarted: r.blockStarted, qStart: Date.now(), pick: null };
     if (Date.now() >= run.deadline) return endBlock(true);
     startTicker(); question();
