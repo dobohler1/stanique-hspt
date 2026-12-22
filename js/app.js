@@ -32,7 +32,7 @@ let authNote = '';
 
 async function boot() {
   try {
-    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=5`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
+    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=6`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
     data = { verbal, language, reading, diag, forms: tests.forms || [] };
   } catch (e) {
     $app.innerHTML = '<main class="wrap"><h1>Something did not load</h1><p>Check your connection and refresh the page.</p></main>';

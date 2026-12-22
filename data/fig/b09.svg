@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="335" viewBox="0 0 420 335">
+<rect x="0" y="0" width="420" height="335" fill="white"/>
+<text x="225.0" y="24.0" font-size="16" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" font-weight="bold">Loaves of Bread Sold</text>
+<line x1="60" y1="280.0" x2="400" y2="280.0" stroke="black" stroke-width="2"/>
+<text x="52.0" y="285.0" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >0</text>
+<line x1="60" y1="247.1" x2="400" y2="247.1" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="252.1" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >10</text>
+<line x1="60" y1="214.3" x2="400" y2="214.3" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="219.3" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >20</text>
+<line x1="60" y1="181.4" x2="400" y2="181.4" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="186.4" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >30</text>
+<line x1="60" y1="148.6" x2="400" y2="148.6" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="153.6" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >40</text>
+<line x1="60" y1="115.7" x2="400" y2="115.7" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="120.7" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >50</text>
+<line x1="60" y1="82.9" x2="400" y2="82.9" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="87.9" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >60</text>
+<line x1="60" y1="50.0" x2="400" y2="50.0" stroke="#999" stroke-width="1"/>
+<text x="52.0" y="55.0" font-size="14" text-anchor="end" font-family="Helvetica, Arial, sans-serif" fill="black" >70</text>
+<line x1="60" y1="280" x2="60" y2="50" stroke="black" stroke-width="2"/>
+<rect x="82" y="132.1" width="40" height="147.9" fill="#808080" stroke="black" stroke-width="1.5"/>
+<rect x="89" y="111.1" width="26" height="18" fill="white"/>
+<text x="102.0" y="126.1" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >45</text>
+<text x="102.0" y="300.0" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >Mon</text>
+<rect x="148" y="181.4" width="40" height="98.6" fill="#808080" stroke="black" stroke-width="1.5"/>
+<rect x="155" y="160.4" width="26" height="18" fill="white"/>
+<text x="168.0" y="175.4" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >30</text>
+<text x="168.0" y="300.0" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >Tue</text>
+<rect x="214" y="99.3" width="40" height="180.7" fill="#808080" stroke="black" stroke-width="1.5"/>
+<rect x="221" y="78.3" width="26" height="18" fill="white"/>
+<text x="234.0" y="93.3" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >55</text>
+<text x="234.0" y="300.0" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >Wed</text>
+<rect x="280" y="148.6" width="40" height="131.4" fill="#808080" stroke="black" stroke-width="1.5"/>
+<rect x="287" y="127.6" width="26" height="18" fill="white"/>
+<text x="300.0" y="142.6" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >40</text>
+<text x="300.0" y="300.0" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >Thu</text>
+<rect x="346" y="82.9" width="40" height="197.1" fill="#808080" stroke="black" stroke-width="1.5"/>
+<rect x="353" y="61.9" width="26" height="18" fill="white"/>
+<text x="366.0" y="76.9" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >60</text>
+<text x="366.0" y="300.0" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >Fri</text>
+<text x="230.0" y="322.0" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" >Day</text>
+<text x="18" y="165" font-size="15" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="black" transform="rotate(-90 18 165)">Loaves</text>
+</svg>
