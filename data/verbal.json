@@ -5452,6 +5452,1054 @@
      "mouth"
     ]
    ]
+  },
+  {
+   "relation": "tool and its action",
+   "explain": "A {a} is used to {b}.",
+   "pairs": [
+    [
+     "razor",
+     "shave"
+    ],
+    [
+     "ladle",
+     "scoop"
+    ],
+    [
+     "sponge",
+     "absorb"
+    ],
+    [
+     "whisk",
+     "beat"
+    ],
+    [
+     "crane",
+     "lift"
+    ],
+    [
+     "drill",
+     "bore"
+    ],
+    [
+     "sieve",
+     "strain"
+    ]
+   ]
+  },
+  {
+   "relation": "worker and workplace (set two)",
+   "explain": "A {a} works in a {b}.",
+   "pairs": [
+    [
+     "nurse",
+     "hospital"
+    ],
+    [
+     "waiter",
+     "restaurant"
+    ],
+    [
+     "mechanic",
+     "garage"
+    ],
+    [
+     "pharmacist",
+     "pharmacy"
+    ],
+    [
+     "curator",
+     "museum"
+    ],
+    [
+     "blacksmith",
+     "forge"
+    ],
+    [
+     "professor",
+     "university"
+    ],
+    [
+     "ranger",
+     "park"
+    ]
+   ]
+  },
+  {
+   "relation": "part and whole (set two)",
+   "explain": "A {a} is part of a {b}.",
+   "pairs": [
+    [
+     "spoke",
+     "wheel"
+    ],
+    [
+     "string",
+     "guitar"
+    ],
+    [
+     "keel",
+     "ship"
+    ],
+    [
+     "wick",
+     "candle"
+    ],
+    [
+     "drawer",
+     "dresser"
+    ],
+    [
+     "bristle",
+     "brush"
+    ],
+    [
+     "wing",
+     "jet"
+    ]
+   ]
+  },
+  {
+   "relation": "cause and effect (set two)",
+   "explain": "Often, {a} leads to {b}.",
+   "pairs": [
+    [
+     "study",
+     "knowledge"
+    ],
+    [
+     "exercise",
+     "strength"
+    ],
+    [
+     "rain",
+     "puddles"
+    ],
+    [
+     "wind",
+     "waves"
+    ],
+    [
+     "grief",
+     "tears"
+    ],
+    [
+     "carelessness",
+     "accidents"
+    ],
+    [
+     "boredom",
+     "yawning"
+    ]
+   ]
+  },
+  {
+   "relation": "degree: action to stronger action",
+   "explain": "To {b} is to {a} with much more force or feeling.",
+   "pairs": [
+    [
+     "like",
+     "adore"
+    ],
+    [
+     "dislike",
+     "loathe"
+    ],
+    [
+     "ask",
+     "beg"
+    ],
+    [
+     "cry",
+     "sob"
+    ],
+    [
+     "eat",
+     "devour"
+    ],
+    [
+     "push",
+     "shove"
+    ],
+    [
+     "tap",
+     "pound"
+    ]
+   ]
+  },
+  {
+   "relation": "degree: adjective to stronger adjective (set two)",
+   "explain": "To be {b} is to be very {a}.",
+   "pairs": [
+    [
+     "cold",
+     "freezing"
+    ],
+    [
+     "sad",
+     "miserable"
+    ],
+    [
+     "dirty",
+     "filthy"
+    ],
+    [
+     "loud",
+     "deafening"
+    ],
+    [
+     "old",
+     "ancient"
+    ],
+    [
+     "funny",
+     "hilarious"
+    ],
+    [
+     "happy",
+     "ecstatic"
+    ]
+   ]
+  },
+  {
+   "relation": "unit and what it measures (science units)",
+   "explain": "The {a} is a unit used to measure {b}.",
+   "pairs": [
+    [
+     "watt",
+     "power"
+    ],
+    [
+     "calorie",
+     "energy"
+    ],
+    [
+     "knot",
+     "speed"
+    ],
+    [
+     "newton",
+     "force"
+    ],
+    [
+     "hertz",
+     "frequency"
+    ]
+   ]
+  },
+  {
+   "relation": "creator and creation (set two)",
+   "explain": "A {a} creates a {b}.",
+   "pairs": [
+    [
+     "playwright",
+     "play"
+    ],
+    [
+     "cartographer",
+     "map"
+    ],
+    [
+     "choreographer",
+     "dance"
+    ],
+    [
+     "weaver",
+     "tapestry"
+    ],
+    [
+     "potter",
+     "vase"
+    ],
+    [
+     "jeweler",
+     "necklace"
+    ],
+    [
+     "cartoonist",
+     "comic"
+    ]
+   ]
+  },
+  {
+   "relation": "material and product (set two)",
+   "explain": "You can make {b} from {a}.",
+   "pairs": [
+    [
+     "cocoa",
+     "chocolate"
+    ],
+    [
+     "wheat",
+     "flour"
+    ],
+    [
+     "apples",
+     "cider"
+    ],
+    [
+     "cream",
+     "butter"
+    ],
+    [
+     "iron",
+     "steel"
+    ],
+    [
+     "clay",
+     "bricks"
+    ],
+    [
+     "wax",
+     "candles"
+    ],
+    [
+     "cucumbers",
+     "pickles"
+    ]
+   ]
+  },
+  {
+   "relation": "people and their group",
+   "explain": "The word {b} names a group of {a}.",
+   "pairs": [
+    [
+     "singers",
+     "choir"
+    ],
+    [
+     "actors",
+     "cast"
+    ],
+    [
+     "soldiers",
+     "army"
+    ],
+    [
+     "jurors",
+     "jury"
+    ],
+    [
+     "students",
+     "class"
+    ],
+    [
+     "worshippers",
+     "congregation"
+    ],
+    [
+     "relatives",
+     "family"
+    ]
+   ]
+  },
+  {
+   "relation": "things and their group",
+   "explain": "The word {b} names a group of {a}.",
+   "pairs": [
+    [
+     "ships",
+     "fleet"
+    ],
+    [
+     "stars",
+     "constellation"
+    ],
+    [
+     "islands",
+     "archipelago"
+    ],
+    [
+     "flowers",
+     "bouquet"
+    ],
+    [
+     "trees",
+     "grove"
+    ],
+    [
+     "mountains",
+     "range"
+    ],
+    [
+     "cards",
+     "deck"
+    ]
+   ]
+  },
+  {
+   "relation": "synonyms (naming words)",
+   "explain": "The words {a} and {b} mean nearly the same thing.",
+   "pairs": [
+    [
+     "error",
+     "mistake"
+    ],
+    [
+     "gift",
+     "present"
+    ],
+    [
+     "peak",
+     "summit"
+    ],
+    [
+     "odor",
+     "scent"
+    ],
+    [
+     "journey",
+     "trip"
+    ],
+    [
+     "foe",
+     "enemy"
+    ],
+    [
+     "physician",
+     "doctor"
+    ],
+    [
+     "cure",
+     "remedy"
+    ]
+   ]
+  },
+  {
+   "relation": "synonyms (harder describing words)",
+   "explain": "The words {a} and {b} mean nearly the same thing.",
+   "pairs": [
+    [
+     "fragile",
+     "delicate"
+    ],
+    [
+     "vacant",
+     "empty"
+    ],
+    [
+     "drowsy",
+     "sleepy"
+    ],
+    [
+     "sturdy",
+     "strong"
+    ],
+    [
+     "courteous",
+     "polite"
+    ],
+    [
+     "humorous",
+     "funny"
+    ],
+    [
+     "obvious",
+     "clear"
+    ],
+    [
+     "gigantic",
+     "huge"
+    ]
+   ]
+  },
+  {
+   "relation": "synonyms (more action words)",
+   "explain": "The words {a} and {b} mean nearly the same thing.",
+   "pairs": [
+    [
+     "leap",
+     "jump"
+    ],
+    [
+     "weep",
+     "cry"
+    ],
+    [
+     "respond",
+     "answer"
+    ],
+    [
+     "construct",
+     "build"
+    ],
+    [
+     "observe",
+     "watch"
+    ],
+    [
+     "permit",
+     "allow"
+    ],
+    [
+     "seize",
+     "grab"
+    ],
+    [
+     "vanish",
+     "disappear"
+    ]
+   ]
+  },
+  {
+   "relation": "antonyms (naming words)",
+   "explain": "The words {a} and {b} are opposites.",
+   "pairs": [
+    [
+     "victory",
+     "defeat"
+    ],
+    [
+     "war",
+     "peace"
+    ],
+    [
+     "entrance",
+     "exit"
+    ],
+    [
+     "dawn",
+     "dusk"
+    ],
+    [
+     "joy",
+     "sorrow"
+    ],
+    [
+     "strength",
+     "weakness"
+    ],
+    [
+     "question",
+     "answer"
+    ],
+    [
+     "ceiling",
+     "floor"
+    ]
+   ]
+  },
+  {
+   "relation": "antonyms (harder describing words)",
+   "explain": "The words {a} and {b} are opposites.",
+   "pairs": [
+    [
+     "temporary",
+     "permanent"
+    ],
+    [
+     "transparent",
+     "opaque"
+    ],
+    [
+     "cautious",
+     "reckless"
+    ],
+    [
+     "fertile",
+     "barren"
+    ],
+    [
+     "genuine",
+     "fake"
+    ],
+    [
+     "guilty",
+     "innocent"
+    ],
+    [
+     "wild",
+     "tame"
+    ],
+    [
+     "brief",
+     "lengthy"
+    ]
+   ]
+  },
+  {
+   "relation": "antonyms (more action words)",
+   "explain": "The words {a} and {b} are opposites.",
+   "pairs": [
+    [
+     "attack",
+     "defend"
+    ],
+    [
+     "include",
+     "exclude"
+    ],
+    [
+     "allow",
+     "forbid"
+    ],
+    [
+     "tighten",
+     "loosen"
+    ],
+    [
+     "ascend",
+     "descend"
+    ],
+    [
+     "gather",
+     "scatter"
+    ],
+    [
+     "reveal",
+     "hide"
+    ],
+    [
+     "freeze",
+     "melt"
+    ]
+   ]
+  },
+  {
+   "relation": "worker and what they work with",
+   "explain": "A {a} works mainly with {b}.",
+   "pairs": [
+    [
+     "dentist",
+     "teeth"
+    ],
+    [
+     "veterinarian",
+     "animals"
+    ],
+    [
+     "florist",
+     "flowers"
+    ],
+    [
+     "barber",
+     "hair"
+    ],
+    [
+     "mechanic",
+     "engines"
+    ],
+    [
+     "librarian",
+     "books"
+    ],
+    [
+     "banker",
+     "money"
+    ],
+    [
+     "tailor",
+     "clothing"
+    ]
+   ]
+  },
+  {
+   "relation": "things and where they are kept",
+   "explain": "A {b} is a place where {a} are kept.",
+   "pairs": [
+    [
+     "paintings",
+     "gallery"
+    ],
+    [
+     "airplanes",
+     "hangar"
+    ],
+    [
+     "books",
+     "library"
+    ],
+    [
+     "dishes",
+     "cupboard"
+    ],
+    [
+     "cars",
+     "garage"
+    ],
+    [
+     "jewels",
+     "vault"
+    ],
+    [
+     "cows",
+     "barn"
+    ]
+   ]
+  },
+  {
+   "relation": "sport and its playing area",
+   "explain": "The place for {a} is a {b}.",
+   "pairs": [
+    [
+     "tennis",
+     "court"
+    ],
+    [
+     "golf",
+     "course"
+    ],
+    [
+     "hockey",
+     "rink"
+    ],
+    [
+     "baseball",
+     "diamond"
+    ],
+    [
+     "boxing",
+     "ring"
+    ],
+    [
+     "bowling",
+     "lane"
+    ],
+    [
+     "skiing",
+     "slope"
+    ]
+   ]
+  },
+  {
+   "relation": "earlier stage and later stage",
+   "explain": "The {a} is an earlier stage; the {b} is what it can become.",
+   "pairs": [
+    [
+     "caterpillar",
+     "butterfly"
+    ],
+    [
+     "tadpole",
+     "frog"
+    ],
+    [
+     "acorn",
+     "oak"
+    ],
+    [
+     "bud",
+     "blossom"
+    ],
+    [
+     "boy",
+     "man"
+    ],
+    [
+     "girl",
+     "woman"
+    ],
+    [
+     "prince",
+     "king"
+    ]
+   ]
+  },
+  {
+   "relation": "symbol and what it stands for",
+   "explain": "A {a} is a common symbol of {b}.",
+   "pairs": [
+    [
+     "dove",
+     "peace"
+    ],
+    [
+     "heart",
+     "love"
+    ],
+    [
+     "lion",
+     "courage"
+    ],
+    [
+     "fox",
+     "cunning"
+    ],
+    [
+     "clover",
+     "luck"
+    ],
+    [
+     "skull",
+     "danger"
+    ],
+    [
+     "laurel",
+     "victory"
+    ]
+   ]
+  },
+  {
+   "relation": "reference and its contents",
+   "explain": "In a {a} you find a list or set of {b}.",
+   "pairs": [
+    [
+     "dictionary",
+     "definitions"
+    ],
+    [
+     "thesaurus",
+     "synonyms"
+    ],
+    [
+     "cookbook",
+     "recipes"
+    ],
+    [
+     "schedule",
+     "times"
+    ],
+    [
+     "timeline",
+     "events"
+    ],
+    [
+     "playlist",
+     "songs"
+    ],
+    [
+     "directory",
+     "addresses"
+    ]
+   ]
+  },
+  {
+   "relation": "word and the number it names",
+   "explain": "The word {a} refers to a count of {b}.",
+   "pairs": [
+    [
+     "solo",
+     "one"
+    ],
+    [
+     "duet",
+     "two"
+    ],
+    [
+     "trio",
+     "three"
+    ],
+    [
+     "quartet",
+     "four"
+    ],
+    [
+     "dozen",
+     "twelve"
+    ],
+    [
+     "decade",
+     "ten"
+    ],
+    [
+     "century",
+     "one hundred"
+    ]
+   ]
+  },
+  {
+   "relation": "leader and what is led",
+   "explain": "A {a} leads a {b}.",
+   "pairs": [
+    [
+     "captain",
+     "ship"
+    ],
+    [
+     "principal",
+     "school"
+    ],
+    [
+     "mayor",
+     "city"
+    ],
+    [
+     "governor",
+     "state"
+    ],
+    [
+     "shepherd",
+     "flock"
+    ],
+    [
+     "chief",
+     "tribe"
+    ],
+    [
+     "monarch",
+     "kingdom"
+    ]
+   ]
+  },
+  {
+   "relation": "animal and how it moves",
+   "explain": "A typical way for a {a} to move is to {b}.",
+   "pairs": [
+    [
+     "snake",
+     "slither"
+    ],
+    [
+     "frog",
+     "hop"
+    ],
+    [
+     "horse",
+     "gallop"
+    ],
+    [
+     "duck",
+     "waddle"
+    ],
+    [
+     "monkey",
+     "swing"
+    ],
+    [
+     "hawk",
+     "soar"
+    ],
+    [
+     "crab",
+     "scuttle"
+    ]
+   ]
+  },
+  {
+   "relation": "substance and its quality",
+   "explain": "{a} is naturally {b}.",
+   "pairs": [
+    [
+     "ice",
+     "cold"
+    ],
+    [
+     "sugar",
+     "sweet"
+    ],
+    [
+     "vinegar",
+     "sour"
+    ],
+    [
+     "velvet",
+     "soft"
+    ],
+    [
+     "sandpaper",
+     "rough"
+    ],
+    [
+     "steel",
+     "strong"
+    ],
+    [
+     "pepper",
+     "spicy"
+    ]
+   ]
+  },
+  {
+   "relation": "sequence (set two)",
+   "explain": "In order, {b} comes right after {a}.",
+   "pairs": [
+    [
+     "Thursday",
+     "Friday"
+    ],
+    [
+     "March",
+     "April"
+    ],
+    [
+     "August",
+     "September"
+    ],
+    [
+     "third",
+     "fourth"
+    ],
+    [
+     "ninth",
+     "tenth"
+    ],
+    [
+     "childhood",
+     "adolescence"
+    ],
+    [
+     "twenty",
+     "twenty-one"
+    ]
+   ]
+  },
+  {
+   "relation": "contents and container (set two)",
+   "explain": "A {b} is made to hold {a}.",
+   "pairs": [
+    [
+     "letters",
+     "mailbox"
+    ],
+    [
+     "swords",
+     "scabbard"
+    ],
+    [
+     "salt",
+     "shaker"
+    ],
+    [
+     "gasoline",
+     "tank"
+    ],
+    [
+     "coins",
+     "purse"
+    ],
+    [
+     "tea",
+     "teapot"
+    ],
+    [
+     "eggs",
+     "carton"
+    ]
+   ]
+  },
+  {
+   "relation": "protection and what it guards against",
+   "explain": "The purpose of {a} is protection against {b}.",
+   "pairs": [
+    [
+     "umbrellas",
+     "rain"
+    ],
+    [
+     "sunglasses",
+     "glare"
+    ],
+    [
+     "vaccines",
+     "disease"
+    ],
+    [
+     "locks",
+     "theft"
+    ],
+    [
+     "sunscreen",
+     "sunburn"
+    ],
+    [
+     "mittens",
+     "frostbite"
+    ],
+    [
+     "helmets",
+     "injury"
+    ]
+   ]
   }
  ],
  "classification": [
@@ -6936,6 +7984,890 @@
     "hideous"
    ],
    "explain": "{odd} does not mean beautiful; the other words do."
+  },
+  {
+   "category": "rodents",
+   "members": [
+    "mouse",
+    "rat",
+    "squirrel",
+    "beaver",
+    "hamster",
+    "porcupine",
+    "chipmunk"
+   ],
+   "intruders": [
+    "raccoon",
+    "weasel",
+    "otter",
+    "skunk"
+   ],
+   "explain": "{odd} is not a rodent."
+  },
+  {
+   "category": "primates",
+   "members": [
+    "monkey",
+    "gorilla",
+    "chimpanzee",
+    "lemur",
+    "baboon",
+    "orangutan"
+   ],
+   "intruders": [
+    "sloth",
+    "koala",
+    "raccoon",
+    "panda"
+   ],
+   "explain": "{odd} is not a primate."
+  },
+  {
+   "category": "marsupials",
+   "members": [
+    "kangaroo",
+    "koala",
+    "opossum",
+    "wombat",
+    "wallaby"
+   ],
+   "intruders": [
+    "raccoon",
+    "beaver",
+    "sloth",
+    "otter"
+   ],
+   "explain": "{odd} is not a marsupial, a mammal that carries its young in a pouch."
+  },
+  {
+   "category": "birds of prey",
+   "members": [
+    "eagle",
+    "hawk",
+    "falcon",
+    "owl",
+    "osprey"
+   ],
+   "intruders": [
+    "sparrow",
+    "robin",
+    "pigeon",
+    "swan"
+   ],
+   "explain": "{odd} is not a bird of prey, a bird that hunts other animals."
+  },
+  {
+   "category": "flightless birds",
+   "members": [
+    "ostrich",
+    "emu",
+    "penguin",
+    "cassowary",
+    "rhea",
+    "kiwi"
+   ],
+   "intruders": [
+    "eagle",
+    "swan",
+    "pelican",
+    "crow"
+   ],
+   "explain": "{odd} is a bird that can fly; the others are flightless."
+  },
+  {
+   "category": "arachnids",
+   "members": [
+    "spider",
+    "scorpion",
+    "tick",
+    "mite",
+    "tarantula"
+   ],
+   "intruders": [
+    "ant",
+    "beetle",
+    "cricket",
+    "wasp"
+   ],
+   "explain": "{odd} is not an arachnid; arachnids have eight legs."
+  },
+  {
+   "category": "stone fruits",
+   "members": [
+    "peach",
+    "plum",
+    "cherry",
+    "apricot",
+    "nectarine"
+   ],
+   "intruders": [
+    "apple",
+    "pear",
+    "banana",
+    "grape"
+   ],
+   "explain": "{odd} is not a stone fruit; it has no single hard pit."
+  },
+  {
+   "category": "legumes",
+   "members": [
+    "pea",
+    "lentil",
+    "peanut",
+    "soybean",
+    "chickpea"
+   ],
+   "intruders": [
+    "corn",
+    "rice",
+    "walnut",
+    "potato"
+   ],
+   "explain": "{odd} is not a legume, a plant whose seeds grow in pods."
+  },
+  {
+   "category": "spices",
+   "members": [
+    "cinnamon",
+    "pepper",
+    "nutmeg",
+    "ginger",
+    "paprika",
+    "cumin"
+   ],
+   "intruders": [
+    "flour",
+    "butter",
+    "vinegar",
+    "yeast"
+   ],
+   "explain": "{odd} is not a spice."
+  },
+  {
+   "category": "kitchen utensils",
+   "members": [
+    "spatula",
+    "ladle",
+    "whisk",
+    "tongs",
+    "grater",
+    "peeler"
+   ],
+   "intruders": [
+    "oven",
+    "stove",
+    "refrigerator",
+    "toaster"
+   ],
+   "explain": "{odd} is not a hand-held kitchen utensil; it is an appliance."
+  },
+  {
+   "category": "furniture",
+   "members": [
+    "sofa",
+    "table",
+    "chair",
+    "dresser",
+    "bookcase",
+    "desk"
+   ],
+   "intruders": [
+    "rug",
+    "curtain",
+    "window",
+    "ceiling"
+   ],
+   "explain": "{odd} is not a piece of furniture."
+  },
+  {
+   "category": "percussion instruments",
+   "members": [
+    "drum",
+    "cymbal",
+    "tambourine",
+    "xylophone",
+    "triangle",
+    "maracas"
+   ],
+   "intruders": [
+    "flute",
+    "violin",
+    "trumpet",
+    "harp"
+   ],
+   "explain": "{odd} is not a percussion instrument; you do not strike or shake it."
+  },
+  {
+   "category": "dances",
+   "members": [
+    "waltz",
+    "tango",
+    "polka",
+    "ballet",
+    "salsa",
+    "jig"
+   ],
+   "intruders": [
+    "opera",
+    "sonnet",
+    "anthem",
+    "hymn"
+   ],
+   "explain": "{odd} is not a kind of dance."
+  },
+  {
+   "category": "kinds of money",
+   "members": [
+    "dollar",
+    "euro",
+    "peso",
+    "yen",
+    "rupee",
+    "franc"
+   ],
+   "intruders": [
+    "ounce",
+    "liter",
+    "meter",
+    "acre"
+   ],
+   "explain": "{odd} is not a kind of money; it is a unit of measure."
+  },
+  {
+   "category": "units of weight",
+   "members": [
+    "ounce",
+    "pound",
+    "ton",
+    "gram",
+    "kilogram"
+   ],
+   "intruders": [
+    "inch",
+    "quart",
+    "liter",
+    "yard"
+   ],
+   "explain": "{odd} is not a unit of weight."
+  },
+  {
+   "category": "units of liquid volume",
+   "members": [
+    "cup",
+    "pint",
+    "quart",
+    "gallon",
+    "liter",
+    "teaspoon"
+   ],
+   "intruders": [
+    "inch",
+    "pound",
+    "mile",
+    "gram"
+   ],
+   "explain": "{odd} is not a unit of liquid volume."
+  },
+  {
+   "category": "continents",
+   "members": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "Australia",
+    "Antarctica"
+   ],
+   "intruders": [
+    "Canada",
+    "Brazil",
+    "Egypt",
+    "India",
+    "Japan"
+   ],
+   "explain": "{odd} is not a continent; it is a country."
+  },
+  {
+   "category": "polygons",
+   "members": [
+    "triangle",
+    "pentagon",
+    "hexagon",
+    "octagon",
+    "rectangle",
+    "rhombus"
+   ],
+   "intruders": [
+    "circle",
+    "oval",
+    "sphere",
+    "cone"
+   ],
+   "explain": "{odd} is not a polygon, a flat shape with straight sides."
+  },
+  {
+   "category": "internal organs",
+   "members": [
+    "heart",
+    "lung",
+    "liver",
+    "kidney",
+    "stomach",
+    "brain"
+   ],
+   "intruders": [
+    "femur",
+    "rib",
+    "skull",
+    "spine"
+   ],
+   "explain": "{odd} is not an organ; it is a bone."
+  },
+  {
+   "category": "joints",
+   "members": [
+    "knee",
+    "elbow",
+    "ankle",
+    "wrist",
+    "hip",
+    "shoulder"
+   ],
+   "intruders": [
+    "thigh",
+    "shin",
+    "forearm",
+    "palm"
+   ],
+   "explain": "{odd} is not a joint, a place where bones meet and bend."
+  },
+  {
+   "category": "parts of a ship",
+   "members": [
+    "sail",
+    "anchor",
+    "rudder",
+    "mast",
+    "hull",
+    "keel",
+    "deck"
+   ],
+   "intruders": [
+    "hubcap",
+    "tailpipe",
+    "tire",
+    "axle"
+   ],
+   "explain": "{odd} is not a part of a ship; it is a part of a car."
+  },
+  {
+   "category": "parts of a bicycle",
+   "members": [
+    "pedal",
+    "handlebar",
+    "chain",
+    "spoke",
+    "kickstand",
+    "seat"
+   ],
+   "intruders": [
+    "windshield",
+    "propeller",
+    "rudder",
+    "bumper"
+   ],
+   "explain": "{odd} is not a part of a bicycle."
+  },
+  {
+   "category": "parts of a shoe",
+   "members": [
+    "sole",
+    "heel",
+    "lace",
+    "tongue",
+    "insole"
+   ],
+   "intruders": [
+    "cuff",
+    "collar",
+    "sleeve",
+    "brim",
+    "lapel"
+   ],
+   "explain": "{odd} is not a part of a shoe."
+  },
+  {
+   "category": "gases",
+   "members": [
+    "oxygen",
+    "nitrogen",
+    "helium",
+    "hydrogen",
+    "neon",
+    "argon"
+   ],
+   "intruders": [
+    "iron",
+    "copper",
+    "quartz",
+    "salt"
+   ],
+   "explain": "{odd} is not a gas; it is a solid."
+  },
+  {
+   "category": "kinds of rock",
+   "members": [
+    "granite",
+    "marble",
+    "limestone",
+    "sandstone",
+    "slate",
+    "basalt"
+   ],
+   "intruders": [
+    "oak",
+    "steel",
+    "bronze",
+    "plastic"
+   ],
+   "explain": "{odd} is not a kind of rock."
+  },
+  {
+   "category": "shades of green",
+   "members": [
+    "emerald",
+    "olive",
+    "lime",
+    "jade",
+    "mint"
+   ],
+   "intruders": [
+    "crimson",
+    "scarlet",
+    "lavender",
+    "amber"
+   ],
+   "explain": "{odd} is not a shade of green."
+  },
+  {
+   "category": "outerwear",
+   "members": [
+    "coat",
+    "jacket",
+    "parka",
+    "poncho",
+    "raincoat",
+    "cloak"
+   ],
+   "intruders": [
+    "sock",
+    "sandal",
+    "slipper",
+    "belt"
+   ],
+   "explain": "{odd} is not an outer garment worn over other clothes."
+  },
+  {
+   "category": "jewelry",
+   "members": [
+    "ring",
+    "necklace",
+    "bracelet",
+    "earring",
+    "brooch",
+    "pendant"
+   ],
+   "intruders": [
+    "scarf",
+    "glove",
+    "sock",
+    "cap"
+   ],
+   "explain": "{odd} is not a piece of jewelry."
+  },
+  {
+   "category": "places of worship",
+   "members": [
+    "church",
+    "temple",
+    "mosque",
+    "synagogue",
+    "chapel",
+    "cathedral"
+   ],
+   "intruders": [
+    "library",
+    "bank",
+    "theater",
+    "museum"
+   ],
+   "explain": "{odd} is not a place of worship."
+  },
+  {
+   "category": "school subjects",
+   "members": [
+    "algebra",
+    "history",
+    "biology",
+    "geometry",
+    "chemistry",
+    "geography"
+   ],
+   "intruders": [
+    "recess",
+    "cafeteria",
+    "locker",
+    "principal"
+   ],
+   "explain": "{odd} is not a school subject."
+  },
+  {
+   "category": "military ranks",
+   "members": [
+    "general",
+    "colonel",
+    "captain",
+    "sergeant",
+    "lieutenant",
+    "major",
+    "corporal"
+   ],
+   "intruders": [
+    "mayor",
+    "judge",
+    "senator",
+    "ambassador"
+   ],
+   "explain": "{odd} is not a military rank."
+  },
+  {
+   "category": "building trades",
+   "members": [
+    "plumber",
+    "electrician",
+    "carpenter",
+    "mason",
+    "roofer",
+    "welder"
+   ],
+   "intruders": [
+    "lawyer",
+    "nurse",
+    "banker",
+    "teacher"
+   ],
+   "explain": "{odd} is not a job in the building trades."
+  },
+  {
+   "category": "performers",
+   "members": [
+    "actor",
+    "singer",
+    "dancer",
+    "juggler",
+    "magician",
+    "comedian"
+   ],
+   "intruders": [
+    "usher",
+    "spectator",
+    "critic",
+    "cashier"
+   ],
+   "explain": "{odd} is not a performer."
+  },
+  {
+   "category": "water sports",
+   "members": [
+    "swimming",
+    "diving",
+    "surfing",
+    "rowing",
+    "sailing",
+    "kayaking"
+   ],
+   "intruders": [
+    "hiking",
+    "cycling",
+    "archery",
+    "fencing"
+   ],
+   "explain": "{odd} is not a water sport."
+  },
+  {
+   "category": "aircraft",
+   "members": [
+    "airplane",
+    "helicopter",
+    "glider",
+    "jet",
+    "blimp"
+   ],
+   "intruders": [
+    "submarine",
+    "ferry",
+    "tractor",
+    "trolley"
+   ],
+   "explain": "{odd} is not an aircraft; it does not fly."
+  },
+  {
+   "category": "conjunctions",
+   "members": [
+    "and",
+    "but",
+    "or",
+    "because",
+    "although",
+    "unless"
+   ],
+   "intruders": [
+    "quickly",
+    "between",
+    "they",
+    "very"
+   ],
+   "explain": "{odd} is not a conjunction, a word that joins words or groups of words."
+  },
+  {
+   "category": "elements of a story",
+   "members": [
+    "plot",
+    "setting",
+    "character",
+    "theme",
+    "conflict",
+    "climax"
+   ],
+   "intruders": [
+    "glossary",
+    "index",
+    "footnote",
+    "bibliography"
+   ],
+   "explain": "{odd} is not an element of a story."
+  },
+  {
+   "category": "kinds of poems",
+   "members": [
+    "sonnet",
+    "haiku",
+    "limerick",
+    "ode",
+    "ballad",
+    "epic"
+   ],
+   "intruders": [
+    "novel",
+    "essay",
+    "memoir",
+    "editorial"
+   ],
+   "explain": "{odd} is not a kind of poem."
+  },
+  {
+   "category": "reference books",
+   "members": [
+    "dictionary",
+    "atlas",
+    "encyclopedia",
+    "thesaurus",
+    "almanac"
+   ],
+   "intruders": [
+    "novel",
+    "diary",
+    "fable",
+    "mystery"
+   ],
+   "explain": "{odd} is not a reference book."
+  },
+  {
+   "category": "ways of laughing",
+   "members": [
+    "giggle",
+    "chuckle",
+    "snicker",
+    "cackle",
+    "guffaw"
+   ],
+   "intruders": [
+    "sob",
+    "groan",
+    "sigh",
+    "whimper"
+   ],
+   "explain": "{odd} is not a way of laughing; the other words are."
+  },
+  {
+   "category": "words meaning to shine",
+   "members": [
+    "gleam",
+    "glow",
+    "sparkle",
+    "glitter",
+    "shimmer",
+    "twinkle"
+   ],
+   "intruders": [
+    "fade",
+    "darken",
+    "dim",
+    "vanish"
+   ],
+   "explain": "{odd} does not mean to shine; the other words do."
+  },
+  {
+   "category": "words meaning to jump",
+   "members": [
+    "leap",
+    "hop",
+    "bound",
+    "spring",
+    "vault"
+   ],
+   "intruders": [
+    "crawl",
+    "stumble",
+    "slide",
+    "kneel"
+   ],
+   "explain": "{odd} does not mean to jump; the other words do."
+  },
+  {
+   "category": "words meaning lazy",
+   "members": [
+    "idle",
+    "sluggish",
+    "lethargic",
+    "inactive",
+    "slothful"
+   ],
+   "intruders": [
+    "diligent",
+    "busy",
+    "energetic",
+    "eager"
+   ],
+   "explain": "{odd} does not mean lazy; the other words do."
+  },
+  {
+   "category": "words meaning polite",
+   "members": [
+    "courteous",
+    "respectful",
+    "civil",
+    "mannerly",
+    "gracious"
+   ],
+   "intruders": [
+    "rude",
+    "bossy",
+    "sarcastic",
+    "grumpy"
+   ],
+   "explain": "{odd} does not mean polite; the other words do."
+  },
+  {
+   "category": "words meaning to hurry",
+   "members": [
+    "rush",
+    "dash",
+    "hasten",
+    "scurry",
+    "race"
+   ],
+   "intruders": [
+    "linger",
+    "dawdle",
+    "stroll",
+    "pause"
+   ],
+   "explain": "{odd} does not mean to hurry; the other words do."
+  },
+  {
+   "category": "words meaning dangerous",
+   "members": [
+    "risky",
+    "hazardous",
+    "perilous",
+    "unsafe",
+    "treacherous"
+   ],
+   "intruders": [
+    "secure",
+    "harmless",
+    "sheltered",
+    "protected"
+   ],
+   "explain": "{odd} does not mean dangerous; the other words do."
+  },
+  {
+   "category": "words meaning to argue",
+   "members": [
+    "quarrel",
+    "bicker",
+    "squabble",
+    "dispute",
+    "feud"
+   ],
+   "intruders": [
+    "agree",
+    "cooperate",
+    "compromise",
+    "unite"
+   ],
+   "explain": "{odd} does not mean to argue; the other words do."
+  },
+  {
+   "category": "words meaning calm",
+   "members": [
+    "peaceful",
+    "serene",
+    "tranquil",
+    "placid",
+    "relaxed"
+   ],
+   "intruders": [
+    "frantic",
+    "restless",
+    "agitated",
+    "tense"
+   ],
+   "explain": "{odd} does not mean calm; the other words do."
+  },
+  {
+   "category": "words meaning wet",
+   "members": [
+    "damp",
+    "moist",
+    "soggy",
+    "soaked",
+    "drenched"
+   ],
+   "intruders": [
+    "arid",
+    "parched",
+    "dusty",
+    "dry"
+   ],
+   "explain": "{odd} does not mean wet; the other words do."
+  },
+  {
+   "category": "words meaning to decrease",
+   "members": [
+    "shrink",
+    "dwindle",
+    "diminish",
+    "lessen",
+    "decline"
+   ],
+   "intruders": [
+    "swell",
+    "multiply",
+    "soar",
+    "expand"
+   ],
+   "explain": "{odd} does not mean to decrease; the other words do."
   }
  ]
 }

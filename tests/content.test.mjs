@@ -240,3 +240,27 @@ test('daily session can be limited to the sections already diagnosed', () => {
   assert.deepEqual([...new Set(two.blocks[0].items.map((i) => i.section))].sort(), ['math', 'quant']);
   assert.equal(buildSession('daily', 'seed-a', data, []).only, null);
 });
+
+// ---------- fixed practice tests ----------
+const tests = JSON.parse(readFileSync(new URL('../data/tests.json', import.meta.url)));
+test('each fixed practice test is full length with valid items', () => {
+  const ids = new Set(), keys = new Set();
+  for (const f of tests.forms) {
+    assert.ok(f.id && f.name && !ids.has(f.id)); ids.add(f.id);
+    for (const sec of SECTIONS) {
+      const items = f.sections[sec.id];
+      assert.equal(items.length, sec.n, `${f.id} ${sec.id}`);
+      for (const it of items) {
+        assert.equal(it.section, sec.id); assert.ok(SKILLS[it.skill], `${it.key}: ${it.skill}`); assert.equal(SKILLS[it.skill].section, sec.id, it.key);
+        assert.ok(it.choices.length === 4 || (it.skill === 'logic' && it.choices.length === 3), it.key);
+        assert.ok(Number.isInteger(it.answer) && it.answer >= 0 && it.answer < it.choices.length, it.key);
+        assert.ok(it.explain && it.html === true && !keys.has(it.key), it.key); keys.add(it.key);
+        assert.ok(!/[\\{}]/.test(it.stem + it.choices.join('') + it.explain), `${it.key}: leftover markup`);
+        if (it.passage) assert.ok(f.passages.some((p) => p.id === it.passage), it.key);
+        for (const m of (it.stem.match(/data\/fig\/[a-z0-9]+\.svg/g) || [])) assert.ok(existsSync(new URL('../' + m, import.meta.url)), `${it.key}: ${m}`);
+      }
+    }
+    const s = buildSession(`test:${f.id}:math`, 'x', { ...data, diag, forms: tests.forms });
+    assert.equal(s.blocks[0].items.length, 64); assert.equal(s.blocks[0].seconds, 45 * 60);
+  }
+});

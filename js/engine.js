@@ -150,6 +150,11 @@ export function buildSession(kind, seed, data, seenKeys = [], only = null) {
     // The diagnostic is a fixed form: the same questions in the same order for everyone.
     const s = SECTION[kind.slice(5)];
     blocks.push({ section: s.id, name: s.name, seconds: s.minutes * 60, items: data.diag.sections[s.id].map((it) => ({ ...it, choices: [...it.choices] })) });
+  } else if (kind.startsWith('test:')) {
+    // A fixed practice test, one section at a time: 'test:<form id>:<section id>'.
+    const [, fid, sid] = kind.split(':'), s = SECTION[sid], form = (data.forms || []).find((f) => f.id === fid);
+    if (!form || !s) throw new Error('unknown practice test ' + kind);
+    blocks.push({ section: s.id, name: s.name, seconds: s.minutes * 60, items: form.sections[s.id].map((it) => ({ ...it, choices: [...it.choices] })) });
   } else throw new Error('unknown session kind ' + kind);
   let i = 0;
   for (const b of blocks) for (const it of b.items) { it.id = `${seed}#${i++}`; it.skill = it.skill || skillOf(it); }

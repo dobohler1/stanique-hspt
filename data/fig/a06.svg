@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="285" viewBox="0 0 420 285" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="420" height="285" fill="white"/>
+<polygon points="60.0,250.0 340.0,250.0 255.4,40.5" fill="none" stroke="black" stroke-width="2.5"/>
+<text x="112.0" y="238.0" font-size="18" text-anchor="middle" fill="black" >47°</text>
+<text x="300.0" y="238.0" font-size="18" text-anchor="middle" fill="black" >68°</text>
+<text x="253.4" y="98.5" font-size="18" text-anchor="middle" fill="black" >x°</text>
+</svg>

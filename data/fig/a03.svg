@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="Helvetica, Arial, sans-serif">
+<rect width="420" height="190" fill="white"/>
+<polygon points="20,50 100,50 100,130 20,130" fill="none" stroke="black" stroke-width="2"/>
+<text x="60" y="42" font-size="16" text-anchor="middle" fill="black">5</text>
+<text x="112" y="96" font-size="16" text-anchor="middle" fill="black">5</text>
+<text x="60" y="170" font-size="18" text-anchor="middle" fill="black">(a)</text>
+<polygon points="140,82 252,82 252,130 140,130" fill="none" stroke="black" stroke-width="2"/>
+<text x="196" y="74" font-size="16" text-anchor="middle" fill="black">7</text>
+<text x="264" y="112" font-size="16" text-anchor="middle" fill="black">3</text>
+<text x="196" y="170" font-size="18" text-anchor="middle" fill="black">(b)</text>
+<polygon points="290,130 402,130 346,33" fill="none" stroke="black" stroke-width="2"/>
+<text x="346" y="150" font-size="16" text-anchor="middle" fill="black">7</text>
+<text x="306" y="80" font-size="16" text-anchor="middle" fill="black">7</text>
+<text x="386" y="80" font-size="16" text-anchor="middle" fill="black">7</text>
+<text x="346" y="175" font-size="18" text-anchor="middle" fill="black">(c)</text>
+</svg>

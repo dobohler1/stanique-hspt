@@ -17,7 +17,9 @@ const LETTERS = ['a', 'b', 'c', 'd'];
 const stemHtml = (it) => (it.html ? it.stem : `<p class="stem">${rich(it.stem)}</p>`);
 const choiceHtml = (it, c) => (it.html ? c : esc(c));
 const whyHtml = (it) => (it.html ? it.explain : esc(it.explain));
-const passageOf = (id) => (id ? data.reading.passages.find((p) => p.id === id) || data.diag.passages.find((p) => p.id === id) : null);
+const passageOf = (id) => (id ? data.reading.passages.find((p) => p.id === id) || data.diag.passages.find((p) => p.id === id) || data.forms.flatMap((f) => f.passages).find((p) => p.id === id) : null);
+// Fixed practice tests: first result for each 'test:<form>:<section>'.
+const testsDone = () => { const m = {}; for (const x of state.sessions) if (x.kind.startsWith('test:') && !m[x.kind]) m[x.kind] = x; return m; };
 const passageBody = (p) => (p.html ? p.html : p.text.split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join(''));
 const diagDone = () => { const m = {}; for (const x of state.sessions) if (x.kind.startsWith('diag:') && !m[x.kind.slice(5)]) m[x.kind.slice(5)] = x; return m; };
 
@@ -30,8 +32,8 @@ let authNote = '';
 
 async function boot() {
   try {
-    const [verbal, language, reading, diag] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic'].map((f) => fetch(`data/${f}.json?v=3`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
-    data = { verbal, language, reading, diag };
+    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=5`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
+    data = { verbal, language, reading, diag, forms: tests.forms || [] };
   } catch (e) {
     $app.innerHTML = '<main class="wrap"><h1>Something did not load</h1><p>Check your connection and refresh the page.</p></main>';
     return;
@@ -163,11 +165,12 @@ function home() {
     <header class="top"><p class="brand">${esc(CONFIG.name)} <span>HSPT practice</span></p><p class="count">${countdown}</p></header>
     ${diagCard()}
     ${todayCard}
+    ${testsCard(dg, access)}
     ${open.length ? `<section class="streak"><div class="dots">${dots}</div><p>${st > 0 ? `<b>${st}</b> ${st === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</p></section>` : ''}
     ${state.owner && signedIn !== false ? '' : accountBlock()}
     ${progressBlock()}
-    ${open.length ? `<section><h3>Full sections at real test timing</h3><div class="tiles">${sprints}
-      ${allDiag ? `<button class="tile wide" data-act="start" data-kind="full"><b>Full practice test</b><span>298 questions · 2 hours 21 minutes</span>${access ? '' : '<i>🔒</i>'}</button>` : ''}</div>
+    ${open.length ? `<section><h3>Extra full sections, new questions each time</h3><div class="tiles">${sprints}
+      ${allDiag && !data.forms.length ? `<button class="tile wide" data-act="start" data-kind="full"><b>Full practice test</b><span>298 questions · 2 hours 21 minutes</span>${access ? '' : '<i>🔒</i>'}</button>` : ''}</div>
       ${allDiag ? '' : '<p class="fine">Practice opens for each section once you have taken its diagnostic.</p>'}</section>` : ''}
     <footer class="fine"><p>All questions are original. HSPT is a registered trademark of Scholastic Testing Service, Inc., which is not affiliated with and does not endorse this site.</p>
       ${state.owner && signedIn !== false ? accountBlock() : ''}
@@ -200,6 +203,20 @@ function dailyMix(open) {
   return { n: s.blocks[0].items.length, seconds: s.blocks[0].seconds };
 }
 function dailyOnly() { const dg = diagDone(), open = SECTIONS.filter((x) => dg[x.id]); return open.length === SECTIONS.length ? null : open.map((x) => x.id); }
+
+// The fixed practice tests, a section at a time. A section opens once its diagnostic section is done.
+function testsCard(dg, access) {
+  if (!data.forms.length || !SECTIONS.some((x) => dg[x.id])) return '';
+  const done = testsDone();
+  const forms = data.forms.map((f) => {
+    const got = SECTIONS.filter((x) => done[`test:${f.id}:${x.id}`]);
+    const rows = SECTIONS.map((x) => { const r = done[`test:${f.id}:${x.id}`];
+      const right = r ? `${r.correct} of ${r.n}` : dg[x.id] ? `${x.n} questions · ${x.minutes} min <button class="link" data-act="start" data-kind="test:${f.id}:${x.id}">Start${access ? '' : ' 🔒'}</button>` : 'after its diagnostic';
+      return `<li class="${r ? 'did' : ''}"><span>${x.name}</span><span>${right}</span></li>`; }).join('');
+    const sum = got.length === SECTIONS.length ? `${got.reduce((t, x) => t + done[`test:${f.id}:${x.id}`].correct, 0)} of ${got.reduce((t, x) => t + done[`test:${f.id}:${x.id}`].n, 0)}` : got.length ? `${got.length} of 5 sections done` : '298 questions · 2 hours 21 minutes';
+    return `<details class="ptest"${got.length && got.length < SECTIONS.length ? ' open' : ''}><summary><b>${esc(f.name)}</b> <span>${sum}</span></summary><ul class="steps">${rows}</ul></details>`; }).join('');
+  return `<section class="card"><h3>Full-length practice tests</h3><p class="fine">Real test timing, one section at a time. Each section can be taken once.</p>${forms}</section>`;
+}
 
 function progressBlock() {
   const recent = state.sessions.slice(-14);
@@ -270,6 +287,7 @@ function start(kind) {
   if (kind === 'daily' && !nDiag) return home();
   if (kind.startsWith('sprint:') && !dg[kind.slice(7)]) return home();
   if (kind === 'full' && nDiag < SECTIONS.length) return home();
+  if (kind.startsWith('test:') && (!dg[kind.split(':')[2]] || testsDone()[kind])) return home();
   const isExtra = !isDiag && (kind !== 'daily' || state.sessions.some((s) => s.kind === 'daily' && s.day === today));
   if (isExtra && !hasAccess(state)) return paywall();
   const count = state.sessions.filter((s) => s.day === today).length;
@@ -280,7 +298,7 @@ function start(kind) {
 function intro(kind, seed) {
   const session = buildSession(kind, seed, data, state.seen, kind === 'daily' ? dailyOnly() : null);
   const total = session.blocks.reduce((s, b) => s + b.seconds, 0), n = session.blocks.reduce((s, b) => s + b.items.length, 0);
-  const title = kind === 'daily' ? "Today's session" : kind === 'full' ? 'Full practice test' : kind.startsWith('drill:') ? 'Practice: ' + skillName(kind.slice(6)) : kind.startsWith('diag:') ? 'Diagnostic: ' + SECTION[kind.slice(5)].name : SECTION[kind.slice(7)].name;
+  const title = kind === 'daily' ? "Today's session" : kind === 'full' ? 'Full practice test' : kind.startsWith('drill:') ? 'Practice: ' + skillName(kind.slice(6)) : kind.startsWith('diag:') ? 'Diagnostic: ' + SECTION[kind.slice(5)].name : kind.startsWith('test:') ? `${(data.forms.find((f) => f.id === kind.split(':')[1]) || {}).name || 'Practice test'}: ${SECTION[kind.split(':')[2]].name}` : SECTION[kind.slice(7)].name;
   const tip = kind.startsWith('drill:') && SKILLS[kind.slice(6)] ? `<p class="why">${esc(SKILLS[kind.slice(6)].tip)}</p>` : '';
   $app.innerHTML = `<main class="wrap narrow"><h1>${esc(title)}</h1>
     <section class="card"><p class="lead">${n} questions · ${mins(total)}</p>${tip}

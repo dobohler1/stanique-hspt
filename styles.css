@@ -143,3 +143,6 @@ details.diag summary { cursor: pointer; }
 .fig { display: block; max-width: 100%; width: 420px; height: auto; margin: .7rem 0; background: #fff; border-radius: 8px; padding: 6px; }
 
 .steps li .link { margin-left: .6rem; font-weight: 600; }
+.ptest { border-top: 1px solid var(--rule); padding: .55rem 0; } .ptest summary { cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; }
+.ptest summary span { color: var(--muted); font-size: .9rem; } .ptest .steps { margin-top: .4rem; }
+.rt { border-top: 1.5px solid currentColor; padding: 0 .1em; }

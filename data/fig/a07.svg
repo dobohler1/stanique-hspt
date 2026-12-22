@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="420" height="140" fill="white"/>
+<line x1="25.0" y1="80.0" x2="395.0" y2="80.0" stroke="black" stroke-width="2.5"/>
+<line x1="50.0" y1="66.0" x2="50.0" y2="94.0" stroke="black" stroke-width="2"/>
+<line x1="90.0" y1="71.0" x2="90.0" y2="89.0" stroke="black" stroke-width="2"/>
+<line x1="130.0" y1="71.0" x2="130.0" y2="89.0" stroke="black" stroke-width="2"/>
+<line x1="170.0" y1="71.0" x2="170.0" y2="89.0" stroke="black" stroke-width="2"/>
+<line x1="210.0" y1="71.0" x2="210.0" y2="89.0" stroke="black" stroke-width="2"/>
+<line x1="250.0" y1="71.0" x2="250.0" y2="89.0" stroke="black" stroke-width="2"/>
+<line x1="290.0" y1="71.0" x2="290.0" y2="89.0" stroke="black" stroke-width="2"/>
+<line x1="330.0" y1="71.0" x2="330.0" y2="89.0" stroke="black" stroke-width="2"/>
+<line x1="370.0" y1="66.0" x2="370.0" y2="94.0" stroke="black" stroke-width="2"/>
+<text x="50.0" y="120.0" font-size="18" text-anchor="middle" fill="black" >2</text>
+<text x="370.0" y="120.0" font-size="18" text-anchor="middle" fill="black" >3</text>
+<circle cx="250.0" cy="80.0" r="6" fill="black"/>
+<text x="250.0" y="56.0" font-size="18" text-anchor="middle" fill="black" font-weight="bold">P</text>
+</svg>

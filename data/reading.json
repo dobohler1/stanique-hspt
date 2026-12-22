@@ -1,1194 +1,2384 @@
 {
-  "passages": [
+ "passages": [
+  {
+   "id": "p01",
+   "title": "The Dance of the Honeybee",
+   "genre": "science",
+   "text": "When a honeybee finds a rich patch of flowers, she does not keep the discovery to herself. She flies back to the hive and shares the news in a surprising way: she dances.\n\nScientists call this performance the waggle dance. On the crowded surface of the honeycomb, the returning bee runs forward in a straight line while shaking her body rapidly from side to side. Then she circles back to her starting point and repeats the run, tracing a pattern shaped like a figure eight. Other workers gather around her, following her movements closely with their antennae because the inside of the hive is dark.\n\nThe dance carries two important pieces of information. The direction of the straight run shows where the flowers lie in relation to the sun. The length of the run shows how far away they are; a longer waggle means a longer flight. A bee that has found especially good food dances with more energy and repeats the run many more times, which recruits more followers.\n\nAfter watching, the other bees leave the hive and fly toward the food on their own. In this way, a colony can quickly send many workers to the best flowers in the area instead of wasting effort on random searching. For an insect with such a tiny brain, it is a remarkably precise language.",
+   "questions": [
     {
-      "id": "p01",
-      "title": "The Dance of the Honeybee",
-      "genre": "science",
-      "text": "When a honeybee finds a rich patch of flowers, she does not keep the discovery to herself. She flies back to the hive and shares the news in a surprising way: she dances.\n\nScientists call this performance the waggle dance. On the crowded surface of the honeycomb, the returning bee runs forward in a straight line while shaking her body rapidly from side to side. Then she circles back to her starting point and repeats the run, tracing a pattern shaped like a figure eight. Other workers gather around her, following her movements closely with their antennae because the inside of the hive is dark.\n\nThe dance carries two important pieces of information. The direction of the straight run shows where the flowers lie in relation to the sun. The length of the run shows how far away they are; a longer waggle means a longer flight. A bee that has found especially good food dances with more energy and repeats the run many more times, which recruits more followers.\n\nAfter watching, the other bees leave the hive and fly toward the food on their own. In this way, a colony can quickly send many workers to the best flowers in the area instead of wasting effort on random searching. For an insect with such a tiny brain, it is a remarkably precise language.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "how honeybees tell one another where food is",
-          "wrong": [
-            "how honeybees turn flower nectar into honey",
-            "why honeybees live together in large hives",
-            "how scientists study insects in dark places"
-          ],
-          "explain": "Every paragraph describes the waggle dance, which a bee uses to 'share the news' of a flower patch. Honey-making and hive life are never explained."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the length of the straight run shows",
-          "correct": "how far away the flowers are",
-          "wrong": [
-            "which direction the flowers lie",
-            "what color the flowers are",
-            "what time the flowers open"
-          ],
-          "explain": "The third paragraph says 'The length of the run shows how far away they are.' Direction is shown by the direction of the run, not its length."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the other bees follow the dancer with their antennae because",
-          "correct": "the hive is dark inside",
-          "wrong": [
-            "the dancer makes no sound",
-            "the dancer moves too quickly",
-            "their eyes are weak in sunlight"
-          ],
-          "explain": "The second paragraph says they follow 'with their antennae because the inside of the hive is dark.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that a bee returning from a poor patch of flowers would most likely",
-          "correct": "dance with little energy",
-          "wrong": [
-            "repeat her run many times",
-            "attract a large crowd of followers",
-            "guide the others there herself"
-          ],
-          "explain": "A bee with 'especially good food dances with more energy and repeats the run many more times,' so poor food would bring a weaker, shorter dance and fewer followers."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that a colony without the waggle dance would",
-          "correct": "spend more effort finding food",
-          "wrong": [
-            "send more workers to each flower",
-            "have no need of the sun",
-            "find the best flowers sooner"
-          ],
-          "explain": "The last paragraph says the dance lets a colony avoid 'wasting effort on random searching,' so without it the bees would have to search more."
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"recruits\" most nearly means",
-          "correct": "draws in",
-          "wrong": [
-            "sends away",
-            "warns",
-            "feeds"
-          ],
-          "explain": "An energetic dance 'recruits more followers,' meaning it attracts more bees to join in and fly to the food."
-        },
-        {
-          "type": "tone",
-          "stem": "The author's attitude toward honeybees can best be described as",
-          "correct": "admiring",
-          "wrong": [
-            "worried",
-            "doubtful",
-            "indifferent"
-          ],
-          "explain": "The author calls the dance 'a remarkably precise language' for such a tiny-brained insect, which shows admiration."
-        }
-      ]
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how honeybees tell one another where food is",
+     "wrong": [
+      "how honeybees turn flower nectar into honey",
+      "why honeybees live together in large hives",
+      "how scientists study insects in dark places"
+     ],
+     "explain": "Every paragraph describes the waggle dance, which a bee uses to 'share the news' of a flower patch. Honey-making and hive life are never explained."
     },
     {
-      "id": "p02",
-      "title": "Why Leaves Change Color",
-      "genre": "science",
-      "text": "All summer, the leaves of a maple or an oak are busy factories. Each leaf is packed with chlorophyll, a green substance that captures sunlight. Using that energy, the leaf turns water and carbon dioxide into sugar, the food that keeps the tree alive and growing.\n\nChlorophyll is not the only pigment in a leaf. Yellow and orange pigments are present the whole time, but there is so much green that they stay hidden. As autumn approaches, the days grow shorter and the nights grow cooler. The tree responds to these signals by preparing for winter. It stops making new chlorophyll, and the green that remains slowly breaks down. With the green gone, the yellows and oranges that were concealed all summer finally show through.\n\nRed and purple are a different story. These colors come from pigments that many trees produce only in the fall, from sugar trapped in the leaves. A stretch of sunny days and cool, but not freezing, nights tends to produce the most brilliant reds, which is why autumn color varies from one year to the next.\n\nEventually a layer of cells forms where each leaf stem meets the branch and seals the leaf off. The leaf falls, and the tree rests through the cold months, living on stored food until spring.",
-      "questions": [
-        {
-          "type": "best title",
-          "stem": "The best title for this passage is",
-          "correct": "Why Leaves Change Color in Autumn",
-          "wrong": [
-            "How Trees Grow New Leaves in Spring",
-            "The Many Uses of Maple Trees",
-            "How Sunlight Reaches the Forest Floor"
-          ],
-          "explain": "The passage explains where autumn's yellows, oranges, and reds come from. Spring growth, uses of maples, and the forest floor are not discussed."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, chlorophyll",
-          "correct": "captures sunlight",
-          "wrong": [
-            "stores water",
-            "produces red pigment",
-            "seals off the leaf"
-          ],
-          "explain": "The first paragraph calls chlorophyll 'a green substance that captures sunlight.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the yellow and orange pigments are",
-          "correct": "present in the leaf all summer",
-          "wrong": [
-            "produced only in the fall",
-            "made from trapped sugar",
-            "found only in maple trees"
-          ],
-          "explain": "The second paragraph says these pigments 'are present the whole time' but stay hidden by the green. It is the reds and purples that are made in fall from trapped sugar."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that an autumn of cloudy days and warm nights would most likely bring",
-          "correct": "duller red leaves",
-          "wrong": [
-            "brighter red leaves",
-            "no fallen leaves",
-            "new green leaves"
-          ],
-          "explain": "The passage says 'sunny days and cool' nights produce 'the most brilliant reds,' so the opposite weather would produce weaker reds."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that a tree in winter",
-          "correct": "makes little or no new food",
-          "wrong": [
-            "produces extra chlorophyll",
-            "grows faster than in summer",
-            "turns stored food into pigment"
-          ],
-          "explain": "Leaves make the tree's sugar, and in winter the leaves have fallen and the tree is 'living on stored food until spring.'"
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"concealed\" most nearly means",
-          "correct": "hidden",
-          "wrong": [
-            "damaged",
-            "created",
-            "collected"
-          ],
-          "explain": "Earlier the passage says the yellow and orange pigments 'stay hidden' under the green; 'concealed all summer' repeats that idea."
-        },
-        {
-          "type": "sequence",
-          "stem": "According to the passage, which of these happens first?",
-          "correct": "The days grow shorter.",
-          "wrong": [
-            "The chlorophyll breaks down.",
-            "Yellow pigments show through.",
-            "The leaf is sealed off."
-          ],
-          "explain": "Shorter days and cooler nights are the 'signals' the tree responds to; the loss of green, the yellow color, and the sealing of the leaf all follow."
-        }
-      ]
+     "type": "detail",
+     "stem": "According to the passage, the length of the straight run shows",
+     "correct": "how far away the flowers are",
+     "wrong": [
+      "which direction the flowers lie",
+      "what color the flowers are",
+      "what time the flowers open"
+     ],
+     "explain": "The third paragraph says 'The length of the run shows how far away they are.' Direction is shown by the direction of the run, not its length."
     },
     {
-      "id": "p03",
-      "title": "The Rhythm of the Tides",
-      "genre": "science",
-      "text": "Anyone who spends a full day at the seashore will notice that the ocean does not stay in one place. For hours the water creeps up the beach, covering rocks and sandcastles. Then it gradually retreats, leaving behind wet sand and shallow pools. This regular rise and fall of the sea is called the tide.\n\nTides are caused mainly by the moon. The moon's gravity pulls on the earth, and because water moves easily, the ocean bulges slightly toward the moon. A second bulge forms on the opposite side of the planet. As the earth spins, a coastline passes through both bulges, so most shores experience two high tides and two low tides roughly every day.\n\nThe sun plays a part as well, though its effect is weaker because it is so much farther away. When the sun, moon, and earth line up, at the new moon and the full moon, their pulls combine. The result is an especially large range between high and low water, known as a spring tide. Despite its name, a spring tide has nothing to do with the season. When the sun and moon pull at right angles to each other, the range is smaller, and the tide is called a neap tide.\n\nPeople who live by the sea have long depended on this rhythm. Fishing crews, harbor pilots, and clam diggers all consult tide tables, which predict the water's height far in advance.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "what causes tides and why they vary",
-          "wrong": [
-            "how to stay safe at the seashore",
-            "why the moon appears to change shape",
-            "how fishing crews plan their catch"
-          ],
-          "explain": "The passage explains the moon's and sun's pull on the ocean and the difference between spring and neap tides. Fishing crews are only a brief example at the end."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, most shores experience roughly every day",
-          "correct": "two high tides and two low tides",
-          "wrong": [
-            "one high tide and one low tide",
-            "two high tides and one low tide",
-            "one high tide and two low tides"
-          ],
-          "explain": "The second paragraph states that 'most shores experience two high tides and two low tides roughly every day.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the sun affects tides less than the moon does because the sun is",
-          "correct": "much farther away",
-          "wrong": [
-            "much hotter",
-            "hidden at night",
-            "slower to move"
-          ],
-          "explain": "The third paragraph says the sun's 'effect is weaker because it is so much farther away.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that a spring tide can occur",
-          "correct": "in any season of the year",
-          "wrong": [
-            "only during the spring months",
-            "only when the moon is full",
-            "only along rocky coastlines"
-          ],
-          "explain": "Spring tides come 'at the new moon and the full moon' and have 'nothing to do with the season,' so they can happen all year."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that tide tables are possible because tides",
-          "correct": "follow a regular pattern",
-          "wrong": [
-            "change very little",
-            "depend on the wind",
-            "are the same everywhere"
-          ],
-          "explain": "The passage calls the tide a 'regular rise and fall' and a 'rhythm,' which is why its height can be predicted 'far in advance.'"
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"retreats\" most nearly means",
-          "correct": "moves back",
-          "wrong": [
-            "gives up",
-            "grows deeper",
-            "hides away"
-          ],
-          "explain": "After creeping up the beach, the water 'gradually retreats, leaving behind wet sand,' so it is moving back down the shore."
-        },
-        {
-          "type": "author's purpose",
-          "stem": "The author most likely wrote this passage to",
-          "correct": "explain a natural event",
-          "wrong": [
-            "warn swimmers about danger",
-            "tell a story about a beach",
-            "urge readers to visit the sea"
-          ],
-          "explain": "The passage gives causes and definitions ('Tides are caused mainly by the moon'). It contains no warning, story, or appeal."
-        }
-      ]
+     "type": "detail",
+     "stem": "According to the passage, the other bees follow the dancer with their antennae because",
+     "correct": "the hive is dark inside",
+     "wrong": [
+      "the dancer makes no sound",
+      "the dancer moves too quickly",
+      "their eyes are weak in sunlight"
+     ],
+     "explain": "The second paragraph says they follow 'with their antennae because the inside of the hive is dark.'"
     },
     {
-      "id": "p04",
-      "title": "How Volcanoes Are Born",
-      "genre": "science",
-      "text": "The ground beneath our feet seems solid and still, but deep below the surface the earth is extremely hot. In some places, rock melts into a thick liquid called magma. Because magma is lighter than the solid rock around it, it slowly rises, collecting in underground chambers.\n\nThe earth's outer shell is broken into enormous slabs called plates, which move a few centimeters each year. Most volcanoes form along the edges of these plates. Where two plates pull apart, magma wells up to fill the gap. Where one plate slides beneath another, the sinking plate helps melt the rock above it, and the new magma pushes upward. A few volcanoes, such as those of Hawaii, form far from any plate edge, above unusually hot spots deep in the earth.\n\nWhen magma reaches the surface, it is called lava. Some eruptions are gentle, with runny lava that flows in glowing rivers. Others are more forceful, because thick, sticky magma traps gas until the pressure is released all at once. Each eruption adds a fresh layer of lava or ash, and over thousands of years these layers can build a mountain.\n\nVolcanoes are not only destroyers. Volcanic ash breaks down into some of the most fertile soil in the world, and whole islands owe their existence to eruptions on the ocean floor.",
-      "questions": [
-        {
-          "type": "best title",
-          "stem": "The best title for this passage is",
-          "correct": "How Volcanoes Form and Grow",
-          "wrong": [
-            "The Islands of Hawaii",
-            "Farming in Volcanic Soil",
-            "Why the Earth's Plates Move"
-          ],
-          "explain": "The passage follows magma from deep underground to eruptions that 'build a mountain.' Hawaii and soil are small details, and the cause of plate motion is never given."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, magma rises because it is",
-          "correct": "lighter than the rock around it",
-          "wrong": [
-            "hotter than the lava above it",
-            "pushed upward by ocean water",
-            "pulled along by moving plates"
-          ],
-          "explain": "The first paragraph says 'Because magma is lighter than the solid rock around it, it slowly rises.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, most volcanoes form",
-          "correct": "along the edges of plates",
-          "wrong": [
-            "above unusually hot spots",
-            "in the middle of plates",
-            "on islands in the ocean"
-          ],
-          "explain": "The second paragraph says 'Most volcanoes form along the edges of these plates'; only 'a few' form above hot spots."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that eruptions of runny lava are gentle because",
-          "correct": "gas can escape from it easily",
-          "wrong": [
-            "the lava is cooler than magma",
-            "the eruptions happen under water",
-            "the volcano is far from plates"
-          ],
-          "explain": "Forceful eruptions happen when 'thick, sticky magma traps gas.' By contrast, runny lava must let the gas out without a sudden release."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that a tall volcanic mountain most likely",
-          "correct": "has erupted many times",
-          "wrong": [
-            "erupted once with great force",
-            "formed in only a few years",
-            "no longer contains any magma"
-          ],
-          "explain": "'Each eruption adds a fresh layer,' and 'over thousands of years these layers can build a mountain,' so a tall one took many eruptions."
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"fertile\" most nearly means",
-          "correct": "rich",
-          "wrong": [
-            "dusty",
-            "rocky",
-            "rare"
-          ],
-          "explain": "The sentence is an example of how volcanoes do good, so 'fertile soil' is rich soil in which plants grow well."
-        },
-        {
-          "type": "author's purpose",
-          "stem": "The author most likely includes the last paragraph to",
-          "correct": "show that volcanoes also bring benefits",
-          "wrong": [
-            "warn readers to avoid volcanoes",
-            "explain how lava cools into rock",
-            "describe the climate of ocean islands"
-          ],
-          "explain": "The paragraph opens with 'Volcanoes are not only destroyers' and then names two benefits: fertile soil and new islands."
-        }
-      ]
+     "type": "inference",
+     "stem": "It can be inferred that a bee returning from a poor patch of flowers would most likely",
+     "correct": "dance with little energy",
+     "wrong": [
+      "repeat her run many times",
+      "attract a large crowd of followers",
+      "guide the others there herself"
+     ],
+     "explain": "A bee with 'especially good food dances with more energy and repeats the run many more times,' so poor food would bring a weaker, shorter dance and fewer followers."
     },
     {
-      "id": "p05",
-      "title": "Gutenberg's Press",
-      "genre": "history",
-      "text": "For centuries in Europe, nearly every book was copied by hand. A scribe might spend many months on a single volume, so books were rare and costly, and few people ever owned one.\n\nIn the middle of the 1400s, a German craftsman named Johannes Gutenberg changed this. His key idea was movable type: small metal blocks, each bearing one raised letter. A printer could arrange the blocks into words and lines, lock them in a frame, coat them with ink, and press paper against them. After printing as many copies of the page as he wanted, he could take the type apart and reuse the same letters for the next page.\n\nPrinting itself was not new. Printers in China and Korea had used carved blocks and even movable type long before. But Gutenberg combined several things that suited European alphabets well: a way to cast large numbers of identical metal letters, an oily ink that clung to metal, and a press adapted from those used to squeeze grapes and olives. His most famous work was a large, handsome Bible.\n\nThe effects spread quickly. Print shops opened in city after city, and the price of books dropped. As books grew cheaper, more people had a reason to learn to read. Ideas, discoveries, and news could now travel farther and faster than any scribe could carry them.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "how Gutenberg's press made books common",
-          "wrong": [
-            "how scribes copied books by hand",
-            "how printing first developed in China",
-            "how Gutenberg's Bible came to be written"
-          ],
-          "explain": "The passage moves from rare hand-copied books to Gutenberg's method and then to its effects: 'the price of books dropped.' Scribes and China are background only."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, after printing a page the printer could",
-          "correct": "reuse the same letters",
-          "wrong": [
-            "carve a new block",
-            "melt down the frame",
-            "sell the used type"
-          ],
-          "explain": "The second paragraph says he could 'take the type apart and reuse the same letters for the next page.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, Gutenberg's press was adapted from presses used to",
-          "correct": "squeeze grapes and olives",
-          "wrong": [
-            "stamp metal coins",
-            "flatten sheets of paper",
-            "bind leather covers"
-          ],
-          "explain": "The third paragraph mentions 'a press adapted from those used to squeeze grapes and olives.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that movable type was faster than hand copying mainly because",
-          "correct": "one setup could produce many copies",
-          "wrong": [
-            "printers worked longer hours than scribes",
-            "printed books had far fewer pages",
-            "metal letters were smaller than handwriting"
-          ],
-          "explain": "A scribe needed months for one volume, but a printer could print 'as many copies of the page as he wanted' from one arrangement of type."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred from the passage that Gutenberg",
-          "correct": "was not the first to use movable type",
-          "wrong": [
-            "learned his craft while living in China",
-            "invented both paper and the alphabet",
-            "kept his printing method a secret"
-          ],
-          "explain": "The passage says 'Printing itself was not new' and that printers in China and Korea had used 'even movable type long before.'"
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"bearing\" most nearly means",
-          "correct": "carrying",
-          "wrong": [
-            "enduring",
-            "turning",
-            "hiding"
-          ],
-          "explain": "Each block was 'bearing one raised letter,' meaning each block carried a letter on its surface."
-        },
-        {
-          "type": "sequence",
-          "stem": "In the printing process described, what is done just after the blocks are locked in a frame?",
-          "correct": "They are coated with ink.",
-          "wrong": [
-            "They are arranged into words.",
-            "They are taken apart.",
-            "They are pressed against paper."
-          ],
-          "explain": "The steps are listed in order: 'arrange the blocks into words and lines, lock them in a frame, coat them with ink, and press paper against them.'"
-        }
-      ]
+     "type": "inference",
+     "stem": "It can be inferred that a colony without the waggle dance would",
+     "correct": "spend more effort finding food",
+     "wrong": [
+      "send more workers to each flower",
+      "have no need of the sun",
+      "find the best flowers sooner"
+     ],
+     "explain": "The last paragraph says the dance lets a colony avoid 'wasting effort on random searching,' so without it the bees would have to search more."
     },
     {
-      "id": "p06",
-      "title": "Water for Rome",
-      "genre": "history",
-      "text": "The city of ancient Rome needed enormous amounts of water. Its people filled public fountains, bathhouses, and gardens, and the springs and wells inside the city could not supply them all. Roman engineers solved the problem by bringing water from distant hills through channels called aqueducts.\n\nAn aqueduct worked without any pumps. Its builders relied entirely on gravity. They surveyed the land carefully and laid out a route that sloped very gently downhill all the way from the source to the city. If the slope was too steep, rushing water would wear away the channel; if it was too flat, the water would stand still.\n\nAlthough the tall stone arches are what visitors remember, most of an aqueduct's length ran underground, where the water stayed cool and clean. Arched bridges were built only where the channel had to cross a valley and still keep its steady slope. Tunnels carried it through hills.\n\nWhen the water reached Rome, it flowed into large tanks and then through pipes to fountains, baths, and some private houses. Because the flow never stopped, extra water ran on to rinse the city's drains. Workers regularly inspected the channels and cleared away mineral deposits. Thanks to this care, some aqueducts served for centuries, and a few of their arches still stand today.",
-      "questions": [
-        {
-          "type": "best title",
-          "stem": "The best title for this passage is",
-          "correct": "How Rome Brought Water to the City",
-          "wrong": [
-            "The Bathhouses of Ancient Rome",
-            "Building Bridges across Valleys",
-            "The Daily Life of a Roman Engineer"
-          ],
-          "explain": "The whole passage explains aqueducts, which brought 'water from distant hills' to Rome. Bathhouses and bridges are only details."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, aqueducts moved water by means of",
-          "correct": "gravity",
-          "wrong": [
-            "pumps",
-            "wind",
-            "animals"
-          ],
-          "explain": "The second paragraph says an aqueduct 'worked without any pumps' and that 'its builders relied entirely on gravity.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, most of an aqueduct's length ran",
-          "correct": "underground",
-          "wrong": [
-            "on stone arches",
-            "across open valleys",
-            "inside the city walls"
-          ],
-          "explain": "The third paragraph says 'most of an aqueduct's length ran underground'; arches were built 'only where the channel had to cross a valley.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that without an arched bridge, a valley would",
-          "correct": "break the channel's gentle slope",
-          "wrong": [
-            "make the water much too warm",
-            "hide the aqueduct from visitors",
-            "fill the channel with minerals"
-          ],
-          "explain": "Bridges were built where the channel 'had to cross a valley and still keep its steady slope,' so the valley's dip would otherwise interrupt that slope."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that the people who planned an aqueduct's route",
-          "correct": "measured the land with great precision",
-          "wrong": [
-            "chose the steepest slopes available",
-            "avoided building through any hills",
-            "depended on pumps in flat places"
-          ],
-          "explain": "The slope could be neither 'too steep' nor 'too flat' over a long distance, so the careful surveying had to be very exact."
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"steady\" most nearly means",
-          "correct": "constant",
-          "wrong": [
-            "calm",
-            "loyal",
-            "serious"
-          ],
-          "explain": "The channel had to slope 'very gently downhill all the way,' so a 'steady slope' is one that stays the same, or constant."
-        },
-        {
-          "type": "tone",
-          "stem": "The author's attitude toward the Roman engineers can best be described as",
-          "correct": "respectful",
-          "wrong": [
-            "critical",
-            "humorous",
-            "uncertain"
-          ],
-          "explain": "The author says the engineers 'solved the problem' and notes that their aqueducts 'served for centuries,' which shows respect for their skill."
-        }
-      ]
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"recruits\" most nearly means",
+     "correct": "draws in",
+     "wrong": [
+      "sends away",
+      "warns",
+      "feeds"
+     ],
+     "explain": "An energetic dance 'recruits more followers,' meaning it attracts more bees to join in and fly to the food."
     },
     {
-      "id": "p07",
-      "title": "Rails across a Continent",
-      "genre": "history",
-      "text": "In the middle of the 1800s, traveling from the eastern United States to California was a long ordeal. A family could cross the plains and mountains by wagon, or sail all the way around South America. Either way, the trip took months.\n\nIn the 1860s, two companies set out to link the coasts by rail. The Central Pacific started in Sacramento, California, and built eastward. The Union Pacific started near Omaha, Nebraska, and built westward. Because the government rewarded each company with land and loans for every mile of track it laid, the project became a race.\n\nThe two crews faced very different obstacles. The Central Pacific, whose workers were mostly immigrants from China, had to cross the Sierra Nevada almost at once. There the crews chipped and blasted tunnels through solid granite, sometimes advancing only inches a day, and worked through winters of deep snow. The Union Pacific, which hired many Irish immigrants and former soldiers, moved faster across the open Great Plains but had to haul in nearly all its timber and supplies.\n\nIn May of 1869 the rails met at Promontory Summit in Utah, where a ceremonial golden spike marked the final link. The news flashed across the country by telegraph. A journey that had once taken months could now be made in about a week, and goods, mail, and settlers soon streamed west.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "the building of a coast-to-coast railroad",
-          "wrong": [
-            "the dangers of sailing around South America",
-            "the daily lives of immigrants in California",
-            "the invention and spread of the telegraph"
-          ],
-          "explain": "The passage describes how 'two companies set out to link the coasts by rail' and what happened when the rails met. The sea route and telegraph are brief mentions."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the Central Pacific built",
-          "correct": "eastward from Sacramento",
-          "wrong": [
-            "westward from Sacramento",
-            "eastward from Omaha",
-            "westward from Omaha"
-          ],
-          "explain": "The second paragraph says 'The Central Pacific started in Sacramento, California, and built eastward.' The Union Pacific built westward from near Omaha."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the project became a race because",
-          "correct": "each mile of track earned rewards",
-          "wrong": [
-            "the first crew to finish won a prize",
-            "the workers wanted to return home",
-            "the winter snows were approaching"
-          ],
-          "explain": "The government 'rewarded each company with land and loans for every mile of track it laid,' so each company wanted to lay as many miles as it could."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that the Union Pacific had to haul in timber because",
-          "correct": "few trees grew on the plains",
-          "wrong": [
-            "its workers refused to cut trees",
-            "the government supplied free lumber",
-            "mountain snow had buried the forests"
-          ],
-          "explain": "The Union Pacific crossed 'the open Great Plains,' and open land has few trees to cut, so the wood had to be brought in."
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that the Central Pacific's progress in the mountains was",
-          "correct": "slower than progress on the plains",
-          "wrong": [
-            "faster than anyone had expected",
-            "stopped completely every winter",
-            "made easier by the open ground"
-          ],
-          "explain": "In the Sierra Nevada crews were 'sometimes advancing only inches a day,' while the Union Pacific 'moved faster across the open Great Plains.'"
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"ordeal\" most nearly means",
-          "correct": "difficult experience",
-          "wrong": [
-            "exciting adventure",
-            "careful plan",
-            "brief delay"
-          ],
-          "explain": "The trip meant crossing plains and mountains by wagon or sailing around a continent, and 'took months,' so it was a hard experience."
-        },
-        {
-          "type": "sequence",
-          "stem": "According to the passage, which event happened last?",
-          "correct": "Settlers and goods streamed west.",
-          "wrong": [
-            "The rails met in Utah.",
-            "Crews tunneled through granite.",
-            "The two companies began building."
-          ],
-          "explain": "The final sentence says goods, mail, and settlers 'soon streamed west' after the rails met at Promontory Summit."
-        }
-      ]
-    },
-    {
-      "id": "p08",
-      "title": "Slow Hands",
-      "genre": "narrative",
-      "text": "Farid had expected the bakery to be warm, but at four in the morning it was colder than the street. His aunt Soraya was already there, sleeves rolled, a streak of flour across her forehead. She nodded toward the long wooden table. “Wash your hands. Then watch.”\n\nHe watched her fold and turn the dough as if it weighed nothing. When she slid a lump toward him, it clung to his fingers like wet clay. The harder he pressed, the worse it stuck. His first loaf came out of the oven flat and pale; the second was scorched on one side. Aunt Soraya examined each without a word and set them on the shelf by the window, where everyone would see them.\n\nFarid's ears burned. “You could throw those away,” he muttered. “Why? They're bread,” his aunt said. She dusted the table again. “You're fighting it. Dough is not an enemy. Slow hands.”\n\nHe took a breath and tried once more, pushing gently, letting the dough stretch and spring back. Something had changed; it felt smooth and alive under his palms. This time the loaf rose round and golden, and the crust crackled when she tapped it. Aunt Soraya said nothing. She simply placed the third loaf on the shelf, slightly in front of the other two, and handed him a fresh lump of dough. Farid found that he was smiling.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about a boy who",
-          "correct": "learns a skill by trying again patiently",
-          "wrong": [
-            "decides that baking is not for him",
-            "teaches his aunt a faster method",
-            "sells his first loaves to customers"
-          ],
-          "explain": "Farid fails twice, hears 'Slow hands,' tries 'once more, pushing gently,' and succeeds. He does not quit, teach his aunt, or sell anything."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, Farid's second loaf was",
-          "correct": "scorched on one side",
-          "wrong": [
-            "flat and pale",
-            "round and golden",
-            "raw in the middle"
-          ],
-          "explain": "The second paragraph says the first loaf was 'flat and pale; the second was scorched on one side.' The third was round and golden."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, Aunt Soraya put the first two loaves",
-          "correct": "on the shelf by the window",
-          "wrong": [
-            "into the bin by the door",
-            "back inside the hot oven",
-            "under the long wooden table"
-          ],
-          "explain": "She 'set them on the shelf by the window, where everyone would see them.'"
-        },
-        {
-          "type": "inference",
-          "stem": "Farid's ears most likely burned because he was",
-          "correct": "embarrassed",
-          "wrong": [
-            "overheated",
-            "feverish",
-            "amused"
-          ],
-          "explain": "His poor loaves had just been placed 'where everyone would see them,' and he mutters that she 'could throw those away.' The bakery itself was cold."
-        },
-        {
-          "type": "inference",
-          "stem": "By placing the third loaf in front of the others, Aunt Soraya most likely shows that she is",
-          "correct": "pleased with Farid's improvement",
-          "wrong": [
-            "ashamed of the earlier loaves",
-            "short of space on the shelf",
-            "eager to sell it quickly"
-          ],
-          "explain": "She gives the good loaf the best spot without speaking. She is not ashamed of the others: she displayed them openly and said 'They're bread.'"
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"scorched\" most nearly means",
-          "correct": "burned",
-          "wrong": [
-            "cracked",
-            "soaked",
-            "flattened"
-          ],
-          "explain": "The loaf has just come 'out of the oven' with one side spoiled, so 'scorched' means burned by too much heat."
-        },
-        {
-          "type": "tone",
-          "stem": "The mood at the end of the passage can best be described as",
-          "correct": "quietly satisfied",
-          "wrong": [
-            "bitterly disappointed",
-            "nervously uncertain",
-            "wildly excited"
-          ],
-          "explain": "Nobody cheers or speaks; Aunt Soraya 'said nothing' and Farid simply 'found that he was smiling,' a calm, contented ending."
-        }
-      ]
-    },
-    {
-      "id": "p09",
-      "title": "The Understudy",
-      "genre": "narrative",
-      "text": "Ten minutes before the curtain, Mrs. Abernathy found Lucía behind the scenery, painting the last leaf on a cardboard tree. “Daniel has lost his voice,” the teacher said. “You know the innkeeper's lines, don't you? You've been prompting him for weeks.”\n\nLucía's brush stopped. She did know them. She had whispered them from the wings at every rehearsal while Daniel stared at the ceiling. But knowing words in the dark was not the same as saying them under the lights. She had joined the stage crew precisely so that no one would look at her. “There's no one else,” Mrs. Abernathy said gently, holding out the innkeeper's apron.\n\nOn stage, the lights were hotter than Lucía had imagined, and beyond them the audience was only a dim, rustling shape. Her first line came out thin as thread. Then the boy playing the traveler, who was supposed to ask for a room, asked for a horse instead. For one long second nobody spoke.\n\n“A horse?” Lucía heard herself say. “Sir, this is an inn. But for a traveler as tired as you, I can offer a bed that doesn't kick.” Laughter rolled up from the darkness, warm and surprised. The traveler grinned with relief and found his place. Lucía planted her hands on her hips, the way she imagined an innkeeper would, and discovered that her voice had come back at full size.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "a shy girl who finds she can perform",
-          "wrong": [
-            "a boy who spoils a school play",
-            "a teacher who rewrites a play's ending",
-            "a stage crew that builds new scenery"
-          ],
-          "explain": "Lucía, who joined the crew 'so that no one would look at her,' ends up on stage with her voice 'at full size.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, Lucía knew the innkeeper's lines because she had",
-          "correct": "prompted Daniel at rehearsals",
-          "wrong": [
-            "written the play herself",
-            "played the part last year",
-            "studied the script at home"
-          ],
-          "explain": "The teacher says 'You've been prompting him for weeks,' and Lucía 'had whispered them from the wings at every rehearsal.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the boy playing the traveler mistakenly asked for",
-          "correct": "a horse",
-          "wrong": [
-            "a room",
-            "a bed",
-            "a meal"
-          ],
-          "explain": "The traveler 'was supposed to ask for a room' but 'asked for a horse instead.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that Lucía joined the stage crew because she",
-          "correct": "was uncomfortable being watched",
-          "wrong": [
-            "was the best painter in class",
-            "had missed the play's auditions",
-            "wanted to work beside Daniel"
-          ],
-          "explain": "The passage says she joined 'precisely so that no one would look at her.'"
-        },
-        {
-          "type": "inference",
-          "stem": "The audience's laughter most likely shows that the people watching",
-          "correct": "enjoyed Lucía's quick reply",
-          "wrong": [
-            "were making fun of Lucía",
-            "had grown tired of the play",
-            "expected the traveler's mistake"
-          ],
-          "explain": "The laughter is 'warm and surprised' and comes right after her joke about 'a bed that doesn't kick,' so it is friendly, not mocking."
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"thin\" most nearly means",
-          "correct": "weak",
-          "wrong": [
-            "narrow",
-            "slender",
-            "sharp"
-          ],
-          "explain": "Her nervous first line 'came out thin as thread,' and later her voice returns 'at full size,' so 'thin' describes a weak, faint voice."
-        },
-        {
-          "type": "tone",
-          "stem": "Over the course of the passage, Lucía's mood changes from",
-          "correct": "reluctant to confident",
-          "wrong": [
-            "cheerful to gloomy",
-            "angry to forgiving",
-            "bored to curious"
-          ],
-          "explain": "At first her 'brush stopped' and she did not want to be seen; by the end she 'planted her hands on her hips' and spoke at full voice."
-        }
-      ]
-    },
-    {
-      "id": "p10",
-      "title": "The Plot by the Fence",
-      "genre": "narrative",
-      "text": "Priya's plot in the community garden was the one nobody else had wanted: a strip of hard clay beside the fence, shaded until noon. She planted beans, squash, and a row of marigolds anyway, and by June everything looked as though it regretted being born.\n\nThe plot next to hers belonged to Mr. Kowalski. His tomatoes climbed their stakes in neat green towers, and he tended them every morning without a word to anyone. When Priya said hello, he grunted. She decided he must think she was hopeless.\n\nOne Saturday she arrived to find a dented bucket sitting at the edge of her plot. It was full of dark, crumbly compost. There was no note. She glanced over the fence; Mr. Kowalski was bent over his tomatoes with his back to her, pulling weeds that did not seem to exist. Priya worked the compost into the clay with her hands. The next week another bucket appeared, and the week after that, a bundle of bamboo stakes tied with twine. Her beans began, cautiously, to climb.\n\nIn August she left a paper bag on his side of the fence. Inside were the first six beans, a little crooked, and a marigold. The following morning the bag was gone. Mr. Kowalski still only grunted when she said hello, but now, Priya noticed, he grunted first.",
-      "questions": [
-        {
-          "type": "best title",
-          "stem": "The best title for this passage is",
-          "correct": "An Unspoken Friendship",
-          "wrong": [
-            "The Tomato Contest",
-            "A Summer without Rain",
-            "The Fence Dispute"
-          ],
-          "explain": "Priya and Mr. Kowalski help and thank each other with buckets, stakes, and beans but almost no words. There is no contest, drought, or quarrel."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, Priya's garden plot was",
-          "correct": "shaded until noon",
-          "wrong": [
-            "flooded each spring",
-            "covered with gravel",
-            "far from the fence"
-          ],
-          "explain": "The first sentence describes 'a strip of hard clay beside the fence, shaded until noon.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, the first thing Priya found at the edge of her plot was",
-          "correct": "a bucket of compost",
-          "wrong": [
-            "a bundle of stakes",
-            "a paper bag",
-            "a tray of seedlings"
-          ],
-          "explain": "'One Saturday she arrived to find a dented bucket... full of dark, crumbly compost.' The stakes came two weeks later, and the paper bag was her own gift."
-        },
-        {
-          "type": "inference",
-          "stem": "Mr. Kowalski was most likely pulling weeds \"that did not seem to exist\" because he",
-          "correct": "wished to avoid being thanked",
-          "wrong": [
-            "was angry about the compost",
-            "had trouble seeing small plants",
-            "feared his tomatoes were dying"
-          ],
-          "explain": "He left the bucket with 'no note' and kept 'his back to her,' pretending to be busy. His tomatoes were thriving in 'neat green towers.'"
-        },
-        {
-          "type": "inference",
-          "stem": "The last sentence of the passage suggests that Mr. Kowalski",
-          "correct": "has grown friendlier toward Priya",
-          "wrong": [
-            "is still annoyed by Priya",
-            "wants Priya's plot for himself",
-            "disliked the beans she gave him"
-          ],
-          "explain": "Before, he grunted only after Priya said hello; now 'he grunted first,' which for him is a greeting."
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"tended\" most nearly means",
-          "correct": "cared for",
-          "wrong": [
-            "leaned toward",
-            "counted up",
-            "gave away"
-          ],
-          "explain": "He 'tended them every morning,' and the tomatoes grew in 'neat green towers,' so he was looking after them."
-        },
-        {
-          "type": "tone",
-          "stem": "The tone of the passage can best be described as",
-          "correct": "gently humorous",
-          "wrong": [
-            "sharply critical",
-            "deeply sorrowful",
-            "coldly factual"
-          ],
-          "explain": "Lines such as plants that 'regretted being born' and a neighbor who now 'grunted first' are light, affectionate jokes."
-        }
-      ]
-    },
-    {
-      "id": "p11",
-      "title": "The Lemonade Lesson",
-      "genre": "social studies",
-      "text": "Suppose two friends, Dana and Luis, open a lemonade stand. Before they sell a single cup, they must spend money on lemons, sugar, cups, and ice. These expenses are their costs. The money customers hand over is their revenue. Only what remains after the costs are subtracted from the revenue is profit.\n\nThe first big decision is the price. If each cup costs fifty cents to make and the friends charge fifty cents, they will work all afternoon and earn nothing. If they charge five dollars, each sale will bring a large profit, but few people will stop. Somewhere in between is a price high enough to cover costs and low enough to attract buyers.\n\nThat price is not fixed. On a sweltering day, when many thirsty people walk by, demand is high, and customers will willingly pay a bit more. On a chilly, drizzly day, demand falls, and even a low price may not sell much. Supply matters as well. If three other stands open on the same block, buyers have choices, and each stand must lower its price or offer something better, such as fresh mint or a friendlier smile, to win them.\n\nLarge businesses face the same questions on a grander scale. Whether the product is lemonade or laptops, a seller must understand costs, watch the competition, and pay attention to what customers want.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "basic business ideas shown through a lemonade stand",
-          "wrong": [
-            "the best recipe for making fresh lemonade",
-            "the reasons that large businesses often fail",
-            "the effect of weather on people's health"
-          ],
-          "explain": "The stand is used to explain costs, revenue, profit, price, demand, and competition, ideas that 'large businesses face' too."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, profit is",
-          "correct": "what remains after costs are subtracted",
-          "wrong": [
-            "the money that customers hand over",
-            "the money spent on needed supplies",
-            "the price charged for a single cup"
-          ],
-          "explain": "The first paragraph says 'Only what remains after the costs are subtracted from the revenue is profit.' The money customers hand over is revenue."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, charging five dollars a cup would mean that",
-          "correct": "few people would stop to buy",
-          "wrong": [
-            "each sale would bring no profit",
-            "the cost of supplies would rise",
-            "other stands would have to close"
-          ],
-          "explain": "At five dollars, 'each sale will bring a large profit, but few people will stop.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that the only stand on a block on a hot day could most likely",
-          "correct": "charge a somewhat higher price",
-          "wrong": [
-            "sell very few cups of lemonade",
-            "stop paying for its supplies",
-            "ignore what its customers want"
-          ],
-          "explain": "High demand means customers 'will willingly pay a bit more,' and it is competition from other stands that forces a stand to 'lower its price.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that a stand offering fresh mint is trying to",
-          "correct": "stand out from its competitors",
-          "wrong": [
-            "lower the cost of each cup",
-            "reduce the demand for lemonade",
-            "use up its extra supplies"
-          ],
-          "explain": "When buyers have choices, each stand must 'lower its price or offer something better, such as fresh mint,' in order 'to win them.'"
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"sweltering\" most nearly means",
-          "correct": "very hot",
-          "wrong": [
-            "very busy",
-            "very windy",
-            "very bright"
-          ],
-          "explain": "A sweltering day brings 'many thirsty people' and is contrasted with 'a chilly, drizzly day,' so it must be a very hot one."
-        },
-        {
-          "type": "author's purpose",
-          "stem": "The author most likely mentions laptops in order to show that",
-          "correct": "the same ideas apply to any product",
-          "wrong": [
-            "laptops cost more to make than lemonade",
-            "lemonade stands should use computers",
-            "large businesses always earn more profit"
-          ],
-          "explain": "'Whether the product is lemonade or laptops,' every seller must understand costs, competition, and customers; the point is that the lesson is general."
-        }
-      ]
-    },
-    {
-      "id": "p12",
-      "title": "From Idea to Law",
-      "genre": "social studies",
-      "text": "Every federal law in the United States begins as an idea. The idea may come from a citizen, a group, or an official, but only a member of Congress can formally introduce it. Once written down and introduced, the proposal is called a bill.\n\nCongress has two chambers, the House of Representatives and the Senate. A bill starts in one of them and is first sent to a committee, a small group of members who specialize in a subject such as farming or transportation. The committee studies the bill, listens to experts, and may rewrite parts of it. Many bills never leave committee at all.\n\nIf the committee approves, the bill goes to the full chamber, where members debate it, propose changes, and vote. A bill that passes must then go through the same process in the other chamber. Both the House and the Senate must agree on exactly the same wording, so differences between their versions have to be worked out.\n\nFinally the bill goes to the president, who may sign it into law or veto it, which means to reject it. Even then the matter is not necessarily closed: Congress can override a veto if two-thirds of the members of each chamber vote to do so. The path is deliberately slow, giving many people a chance to examine a proposal before it binds the whole nation.",
-      "questions": [
-        {
-          "type": "best title",
-          "stem": "The best title for this passage is",
-          "correct": "How a Bill Becomes a Law",
-          "wrong": [
-            "The Powers of the President",
-            "How Committees Choose Members",
-            "Why Citizens Should Vote"
-          ],
-          "explain": "The passage traces a proposal from idea, to bill, to committee, to both chambers, to the president. The president is only the last step."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, a bill can be formally introduced only by",
-          "correct": "a member of Congress",
-          "wrong": [
-            "the president",
-            "a committee expert",
-            "a group of citizens"
-          ],
-          "explain": "The first paragraph says the idea may come from anyone, 'but only a member of Congress can formally introduce it.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, overriding a veto requires the votes of",
-          "correct": "two-thirds of each chamber",
-          "wrong": [
-            "half of each chamber",
-            "two-thirds of one chamber",
-            "every member of Congress"
-          ],
-          "explain": "The last paragraph says Congress can override 'if two-thirds of the members of each chamber vote to do so.'"
-        },
-        {
-          "type": "inference",
-          "stem": "It can be inferred that a bill passed by the House alone",
-          "correct": "cannot yet become a law",
-          "wrong": [
-            "goes directly to the president",
-            "is treated as if vetoed",
-            "no longer needs a committee"
-          ],
-          "explain": "A bill that passes one chamber 'must then go through the same process in the other chamber,' and both must agree before it reaches the president."
-        },
-        {
-          "type": "inference",
-          "stem": "The author suggests that the slowness of the lawmaking process is",
-          "correct": "a useful safeguard",
-          "wrong": [
-            "an accidental flaw",
-            "a recent change",
-            "a needless burden"
-          ],
-          "explain": "The path is 'deliberately slow, giving many people a chance to examine a proposal,' so the slowness is intended and helpful."
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"override\" most nearly means",
-          "correct": "overturn",
-          "wrong": [
-            "postpone",
-            "repeat",
-            "support"
-          ],
-          "explain": "After a veto 'the matter is not necessarily closed' because Congress can override it, that is, cancel the president's rejection."
-        },
-        {
-          "type": "sequence",
-          "stem": "According to the passage, where does a bill go right after a committee approves it?",
-          "correct": "to the full chamber",
-          "wrong": [
-            "to the other chamber",
-            "to the president",
-            "to a panel of experts"
-          ],
-          "explain": "The third paragraph begins, 'If the committee approves, the bill goes to the full chamber,' where it is debated and voted on."
-        }
-      ]
-    },
-    {
-      "id": "p13",
-      "title": "The Clockmaker of Halden: A Fictional Portrait",
-      "genre": "biography-style",
-      "text": "Ilse Brandt is an invented character, but her story resembles that of many real craftspeople. In this fictional account, she was born in the mountain town of Halden, the youngest child of a family of shepherds. No one in her family had ever owned a clock. They told time by the sun, and that was enough.\n\nWhen Ilse was eleven, a traveling peddler left a broken pocket watch at the inn in payment for a meal. The innkeeper, thinking it worthless, gave it to the curious girl who swept his floors. Ilse spent the winter taking the watch apart and putting it back together, drawing each tiny wheel in a notebook so that she would always know where it belonged. By spring it was ticking.\n\nWord spread. Farmers brought her their silent clocks, and she repaired them in exchange for eggs or wool. At sixteen she walked three days to the city and persuaded a master clockmaker to take her on as an apprentice, though he had never before trained a girl. She stayed seven years.\n\nIlse could have remained in the city and grown wealthy. Instead she returned to Halden and built the clock that still stands, in this story, above its market square. She asked no fee for it. “A town that shares one clock,” she liked to say, “arrives together.”",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "an invented clockmaker's path from curiosity to mastery",
-          "wrong": [
-            "the history of the pocket watch in Europe",
-            "a shepherd family's struggle through a hard winter",
-            "a city clockmaker's search for an apprentice"
-          ],
-          "explain": "The passage follows the fictional Ilse from a broken watch at eleven, to an apprenticeship, to building Halden's town clock."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, Ilse was given the broken watch by",
-          "correct": "the innkeeper",
-          "wrong": [
-            "the peddler",
-            "her father",
-            "a farmer"
-          ],
-          "explain": "The peddler left the watch at the inn, but it was 'the innkeeper, thinking it worthless,' who 'gave it to the curious girl.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, farmers paid Ilse for her repairs with",
-          "correct": "eggs or wool",
-          "wrong": [
-            "silver coins",
-            "meals at the inn",
-            "old pocket watches"
-          ],
-          "explain": "The third paragraph says 'she repaired them in exchange for eggs or wool.'"
-        },
-        {
-          "type": "inference",
-          "stem": "Ilse's use of a notebook suggests that she was",
-          "correct": "patient and methodical",
-          "wrong": [
-            "hasty and careless",
-            "proud and boastful",
-            "timid and fearful"
-          ],
-          "explain": "She spent a whole winter 'drawing each tiny wheel in a notebook so that she would always know where it belonged,' which is slow, orderly work."
-        },
-        {
-          "type": "inference",
-          "stem": "Ilse's saying about a shared clock suggests that she most valued",
-          "correct": "the good of her community",
-          "wrong": [
-            "the wealth of the city",
-            "the fame of her teacher",
-            "the customs of shepherds"
-          ],
-          "explain": "She gave up growing wealthy, built the town a clock, 'asked no fee,' and spoke of a town that 'arrives together.'"
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"fee\" most nearly means",
-          "correct": "payment",
-          "wrong": [
-            "praise",
-            "permission",
-            "help"
-          ],
-          "explain": "The passage has just said she 'could have... grown wealthy' but chose otherwise; asking 'no fee' means she took no money for the clock."
-        },
-        {
-          "type": "sequence",
-          "stem": "According to the passage, which of these happened first?",
-          "correct": "Ilse got a pocket watch ticking.",
-          "wrong": [
-            "Ilse walked to the city.",
-            "Ilse built the town clock.",
-            "Ilse became an apprentice."
-          ],
-          "explain": "She fixed the watch at eleven ('By spring it was ticking'), went to the city at sixteen to become an apprentice, and built the clock after returning."
-        }
-      ]
-    },
-    {
-      "id": "p14",
-      "title": "Six Dots",
-      "genre": "biography-style",
-      "text": "Louis Braille was born in a small French village in the early 1800s. His father made harnesses and saddles, and when Louis was a small child, an accident in the workshop cost him his sight. He proved to be a quick and determined student, and at ten he was sent to a school for blind children in Paris.\n\nThe school's library held only a few books. Their pages were printed with large raised letters that a reader traced with a finger, one at a time. The books were heavy, reading them was slow, and there was no practical way for students to write.\n\nThen a former army officer named Charles Barbier visited the school to demonstrate a code he had devised so that soldiers could read messages in the dark. It used patterns of raised dots instead of letters. Louis recognized its promise at once, but he also saw its weaknesses: the patterns were too large to feel with a single fingertip, and they stood for sounds rather than spelling.\n\nLouis set to work. Over several years, while still a teenager, he trimmed the system down to a small cell of six dots, enough to represent every letter, number, and punctuation mark. A reader could now recognize a character with one touch, and with a simple tool could write as well. Braille later became a teacher at the school. His system spread slowly, but today it is used around the world.",
-      "questions": [
-        {
-          "type": "main idea",
-          "stem": "The passage is mainly about",
-          "correct": "how Braille created a reading system for the blind",
-          "wrong": [
-            "how soldiers once sent messages in the dark",
-            "how a famous school in Paris was founded",
-            "how harnesses and saddles used to be made"
-          ],
-          "explain": "The passage follows Louis Braille from the problem of raised-letter books, to Barbier's code, to his own six-dot system."
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, Barbier first devised his code for",
-          "correct": "soldiers",
-          "wrong": [
-            "teachers",
-            "sailors",
-            "printers"
-          ],
-          "explain": "The third paragraph says Barbier devised the code 'so that soldiers could read messages in the dark.'"
-        },
-        {
-          "type": "detail",
-          "stem": "According to the passage, each cell in Braille's system is made up of",
-          "correct": "six dots",
-          "wrong": [
-            "four dots",
-            "ten dots",
-            "twelve dots"
-          ],
-          "explain": "The last paragraph says he 'trimmed the system down to a small cell of six dots.'"
-        },
-        {
-          "type": "inference",
-          "stem": "Louis's reaction to Barbier's code suggests that he was",
-          "correct": "appreciative but critical",
-          "wrong": [
-            "jealous and resentful",
-            "confused and discouraged",
-            "polite but uninterested"
-          ],
-          "explain": "He 'recognized its promise at once, but he also saw its weaknesses,' so he valued the idea while judging its faults."
-        },
-        {
-          "type": "inference",
-          "stem": "The statement that the system \"spread slowly\" suggests that it",
-          "correct": "was not adopted everywhere at once",
-          "wrong": [
-            "was kept secret by the school",
-            "was replaced by raised letters",
-            "was used mainly by soldiers"
-          ],
-          "explain": "Something that spreads slowly is taken up a little at a time; the contrast with 'today it is used around the world' shows wide acceptance came later."
-        },
-        {
-          "type": "vocabulary in context",
-          "stem": "As used in the passage, the word \"promise\" most nearly means",
-          "correct": "potential",
-          "wrong": [
-            "vow",
-            "agreement",
-            "secret"
-          ],
-          "explain": "Louis saw the code's 'promise' and also 'its weaknesses,' so 'promise' means what the code could become, its potential."
-        },
-        {
-          "type": "author's purpose",
-          "stem": "The author most likely wrote this passage to",
-          "correct": "describe an inventor's achievement",
-          "wrong": [
-            "persuade readers to learn braille",
-            "compare two schools in Paris",
-            "criticize the work of Barbier"
-          ],
-          "explain": "The passage tells what Braille made and why it mattered. It does not urge readers to act, and it credits Barbier's code with 'promise.'"
-        }
-      ]
+     "type": "tone",
+     "stem": "The author's attitude toward honeybees can best be described as",
+     "correct": "admiring",
+     "wrong": [
+      "worried",
+      "doubtful",
+      "indifferent"
+     ],
+     "explain": "The author calls the dance 'a remarkably precise language' for such a tiny-brained insect, which shows admiration."
     }
-  ]
+   ]
+  },
+  {
+   "id": "p02",
+   "title": "Why Leaves Change Color",
+   "genre": "science",
+   "text": "All summer, the leaves of a maple or an oak are busy factories. Each leaf is packed with chlorophyll, a green substance that captures sunlight. Using that energy, the leaf turns water and carbon dioxide into sugar, the food that keeps the tree alive and growing.\n\nChlorophyll is not the only pigment in a leaf. Yellow and orange pigments are present the whole time, but there is so much green that they stay hidden. As autumn approaches, the days grow shorter and the nights grow cooler. The tree responds to these signals by preparing for winter. It stops making new chlorophyll, and the green that remains slowly breaks down. With the green gone, the yellows and oranges that were concealed all summer finally show through.\n\nRed and purple are a different story. These colors come from pigments that many trees produce only in the fall, from sugar trapped in the leaves. A stretch of sunny days and cool, but not freezing, nights tends to produce the most brilliant reds, which is why autumn color varies from one year to the next.\n\nEventually a layer of cells forms where each leaf stem meets the branch and seals the leaf off. The leaf falls, and the tree rests through the cold months, living on stored food until spring.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "Why Leaves Change Color in Autumn",
+     "wrong": [
+      "How Trees Grow New Leaves in Spring",
+      "The Many Uses of Maple Trees",
+      "How Sunlight Reaches the Forest Floor"
+     ],
+     "explain": "The passage explains where autumn's yellows, oranges, and reds come from. Spring growth, uses of maples, and the forest floor are not discussed."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, chlorophyll",
+     "correct": "captures sunlight",
+     "wrong": [
+      "stores water",
+      "produces red pigment",
+      "seals off the leaf"
+     ],
+     "explain": "The first paragraph calls chlorophyll 'a green substance that captures sunlight.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the yellow and orange pigments are",
+     "correct": "present in the leaf all summer",
+     "wrong": [
+      "produced only in the fall",
+      "made from trapped sugar",
+      "found only in maple trees"
+     ],
+     "explain": "The second paragraph says these pigments 'are present the whole time' but stay hidden by the green. It is the reds and purples that are made in fall from trapped sugar."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that an autumn of cloudy days and warm nights would most likely bring",
+     "correct": "duller red leaves",
+     "wrong": [
+      "brighter red leaves",
+      "no fallen leaves",
+      "new green leaves"
+     ],
+     "explain": "The passage says 'sunny days and cool' nights produce 'the most brilliant reds,' so the opposite weather would produce weaker reds."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that a tree in winter",
+     "correct": "makes little or no new food",
+     "wrong": [
+      "produces extra chlorophyll",
+      "grows faster than in summer",
+      "turns stored food into pigment"
+     ],
+     "explain": "Leaves make the tree's sugar, and in winter the leaves have fallen and the tree is 'living on stored food until spring.'"
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"concealed\" most nearly means",
+     "correct": "hidden",
+     "wrong": [
+      "damaged",
+      "created",
+      "collected"
+     ],
+     "explain": "Earlier the passage says the yellow and orange pigments 'stay hidden' under the green; 'concealed all summer' repeats that idea."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, which of these happens first?",
+     "correct": "The days grow shorter.",
+     "wrong": [
+      "The chlorophyll breaks down.",
+      "Yellow pigments show through.",
+      "The leaf is sealed off."
+     ],
+     "explain": "Shorter days and cooler nights are the 'signals' the tree responds to; the loss of green, the yellow color, and the sealing of the leaf all follow."
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "title": "The Rhythm of the Tides",
+   "genre": "science",
+   "text": "Anyone who spends a full day at the seashore will notice that the ocean does not stay in one place. For hours the water creeps up the beach, covering rocks and sandcastles. Then it gradually retreats, leaving behind wet sand and shallow pools. This regular rise and fall of the sea is called the tide.\n\nTides are caused mainly by the moon. The moon's gravity pulls on the earth, and because water moves easily, the ocean bulges slightly toward the moon. A second bulge forms on the opposite side of the planet. As the earth spins, a coastline passes through both bulges, so most shores experience two high tides and two low tides roughly every day.\n\nThe sun plays a part as well, though its effect is weaker because it is so much farther away. When the sun, moon, and earth line up, at the new moon and the full moon, their pulls combine. The result is an especially large range between high and low water, known as a spring tide. Despite its name, a spring tide has nothing to do with the season. When the sun and moon pull at right angles to each other, the range is smaller, and the tide is called a neap tide.\n\nPeople who live by the sea have long depended on this rhythm. Fishing crews, harbor pilots, and clam diggers all consult tide tables, which predict the water's height far in advance.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "what causes tides and why they vary",
+     "wrong": [
+      "how to stay safe at the seashore",
+      "why the moon appears to change shape",
+      "how fishing crews plan their catch"
+     ],
+     "explain": "The passage explains the moon's and sun's pull on the ocean and the difference between spring and neap tides. Fishing crews are only a brief example at the end."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, most shores experience roughly every day",
+     "correct": "two high tides and two low tides",
+     "wrong": [
+      "one high tide and one low tide",
+      "two high tides and one low tide",
+      "one high tide and two low tides"
+     ],
+     "explain": "The second paragraph states that 'most shores experience two high tides and two low tides roughly every day.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the sun affects tides less than the moon does because the sun is",
+     "correct": "much farther away",
+     "wrong": [
+      "much hotter",
+      "hidden at night",
+      "slower to move"
+     ],
+     "explain": "The third paragraph says the sun's 'effect is weaker because it is so much farther away.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that a spring tide can occur",
+     "correct": "in any season of the year",
+     "wrong": [
+      "only during the spring months",
+      "only when the moon is full",
+      "only along rocky coastlines"
+     ],
+     "explain": "Spring tides come 'at the new moon and the full moon' and have 'nothing to do with the season,' so they can happen all year."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that tide tables are possible because tides",
+     "correct": "follow a regular pattern",
+     "wrong": [
+      "change very little",
+      "depend on the wind",
+      "are the same everywhere"
+     ],
+     "explain": "The passage calls the tide a 'regular rise and fall' and a 'rhythm,' which is why its height can be predicted 'far in advance.'"
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"retreats\" most nearly means",
+     "correct": "moves back",
+     "wrong": [
+      "gives up",
+      "grows deeper",
+      "hides away"
+     ],
+     "explain": "After creeping up the beach, the water 'gradually retreats, leaving behind wet sand,' so it is moving back down the shore."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely wrote this passage to",
+     "correct": "explain a natural event",
+     "wrong": [
+      "warn swimmers about danger",
+      "tell a story about a beach",
+      "urge readers to visit the sea"
+     ],
+     "explain": "The passage gives causes and definitions ('Tides are caused mainly by the moon'). It contains no warning, story, or appeal."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "title": "How Volcanoes Are Born",
+   "genre": "science",
+   "text": "The ground beneath our feet seems solid and still, but deep below the surface the earth is extremely hot. In some places, rock melts into a thick liquid called magma. Because magma is lighter than the solid rock around it, it slowly rises, collecting in underground chambers.\n\nThe earth's outer shell is broken into enormous slabs called plates, which move a few centimeters each year. Most volcanoes form along the edges of these plates. Where two plates pull apart, magma wells up to fill the gap. Where one plate slides beneath another, the sinking plate helps melt the rock above it, and the new magma pushes upward. A few volcanoes, such as those of Hawaii, form far from any plate edge, above unusually hot spots deep in the earth.\n\nWhen magma reaches the surface, it is called lava. Some eruptions are gentle, with runny lava that flows in glowing rivers. Others are more forceful, because thick, sticky magma traps gas until the pressure is released all at once. Each eruption adds a fresh layer of lava or ash, and over thousands of years these layers can build a mountain.\n\nVolcanoes are not only destroyers. Volcanic ash breaks down into some of the most fertile soil in the world, and whole islands owe their existence to eruptions on the ocean floor.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "How Volcanoes Form and Grow",
+     "wrong": [
+      "The Islands of Hawaii",
+      "Farming in Volcanic Soil",
+      "Why the Earth's Plates Move"
+     ],
+     "explain": "The passage follows magma from deep underground to eruptions that 'build a mountain.' Hawaii and soil are small details, and the cause of plate motion is never given."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, magma rises because it is",
+     "correct": "lighter than the rock around it",
+     "wrong": [
+      "hotter than the lava above it",
+      "pushed upward by ocean water",
+      "pulled along by moving plates"
+     ],
+     "explain": "The first paragraph says 'Because magma is lighter than the solid rock around it, it slowly rises.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, most volcanoes form",
+     "correct": "along the edges of plates",
+     "wrong": [
+      "above unusually hot spots",
+      "in the middle of plates",
+      "on islands in the ocean"
+     ],
+     "explain": "The second paragraph says 'Most volcanoes form along the edges of these plates'; only 'a few' form above hot spots."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that eruptions of runny lava are gentle because",
+     "correct": "gas can escape from it easily",
+     "wrong": [
+      "the lava is cooler than magma",
+      "the eruptions happen under water",
+      "the volcano is far from plates"
+     ],
+     "explain": "Forceful eruptions happen when 'thick, sticky magma traps gas.' By contrast, runny lava must let the gas out without a sudden release."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that a tall volcanic mountain most likely",
+     "correct": "has erupted many times",
+     "wrong": [
+      "erupted once with great force",
+      "formed in only a few years",
+      "no longer contains any magma"
+     ],
+     "explain": "'Each eruption adds a fresh layer,' and 'over thousands of years these layers can build a mountain,' so a tall one took many eruptions."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"fertile\" most nearly means",
+     "correct": "rich",
+     "wrong": [
+      "dusty",
+      "rocky",
+      "rare"
+     ],
+     "explain": "The sentence is an example of how volcanoes do good, so 'fertile soil' is rich soil in which plants grow well."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely includes the last paragraph to",
+     "correct": "show that volcanoes also bring benefits",
+     "wrong": [
+      "warn readers to avoid volcanoes",
+      "explain how lava cools into rock",
+      "describe the climate of ocean islands"
+     ],
+     "explain": "The paragraph opens with 'Volcanoes are not only destroyers' and then names two benefits: fertile soil and new islands."
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "title": "Gutenberg's Press",
+   "genre": "history",
+   "text": "For centuries in Europe, nearly every book was copied by hand. A scribe might spend many months on a single volume, so books were rare and costly, and few people ever owned one.\n\nIn the middle of the 1400s, a German craftsman named Johannes Gutenberg changed this. His key idea was movable type: small metal blocks, each bearing one raised letter. A printer could arrange the blocks into words and lines, lock them in a frame, coat them with ink, and press paper against them. After printing as many copies of the page as he wanted, he could take the type apart and reuse the same letters for the next page.\n\nPrinting itself was not new. Printers in China and Korea had used carved blocks and even movable type long before. But Gutenberg combined several things that suited European alphabets well: a way to cast large numbers of identical metal letters, an oily ink that clung to metal, and a press adapted from those used to squeeze grapes and olives. His most famous work was a large, handsome Bible.\n\nThe effects spread quickly. Print shops opened in city after city, and the price of books dropped. As books grew cheaper, more people had a reason to learn to read. Ideas, discoveries, and news could now travel farther and faster than any scribe could carry them.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how Gutenberg's press made books common",
+     "wrong": [
+      "how scribes copied books by hand",
+      "how printing first developed in China",
+      "how Gutenberg's Bible came to be written"
+     ],
+     "explain": "The passage moves from rare hand-copied books to Gutenberg's method and then to its effects: 'the price of books dropped.' Scribes and China are background only."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, after printing a page the printer could",
+     "correct": "reuse the same letters",
+     "wrong": [
+      "carve a new block",
+      "melt down the frame",
+      "sell the used type"
+     ],
+     "explain": "The second paragraph says he could 'take the type apart and reuse the same letters for the next page.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Gutenberg's press was adapted from presses used to",
+     "correct": "squeeze grapes and olives",
+     "wrong": [
+      "stamp metal coins",
+      "flatten sheets of paper",
+      "bind leather covers"
+     ],
+     "explain": "The third paragraph mentions 'a press adapted from those used to squeeze grapes and olives.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that movable type was faster than hand copying mainly because",
+     "correct": "one setup could produce many copies",
+     "wrong": [
+      "printers worked longer hours than scribes",
+      "printed books had far fewer pages",
+      "metal letters were smaller than handwriting"
+     ],
+     "explain": "A scribe needed months for one volume, but a printer could print 'as many copies of the page as he wanted' from one arrangement of type."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred from the passage that Gutenberg",
+     "correct": "was not the first to use movable type",
+     "wrong": [
+      "learned his craft while living in China",
+      "invented both paper and the alphabet",
+      "kept his printing method a secret"
+     ],
+     "explain": "The passage says 'Printing itself was not new' and that printers in China and Korea had used 'even movable type long before.'"
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"bearing\" most nearly means",
+     "correct": "carrying",
+     "wrong": [
+      "enduring",
+      "turning",
+      "hiding"
+     ],
+     "explain": "Each block was 'bearing one raised letter,' meaning each block carried a letter on its surface."
+    },
+    {
+     "type": "sequence",
+     "stem": "In the printing process described, what is done just after the blocks are locked in a frame?",
+     "correct": "They are coated with ink.",
+     "wrong": [
+      "They are arranged into words.",
+      "They are taken apart.",
+      "They are pressed against paper."
+     ],
+     "explain": "The steps are listed in order: 'arrange the blocks into words and lines, lock them in a frame, coat them with ink, and press paper against them.'"
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "title": "Water for Rome",
+   "genre": "history",
+   "text": "The city of ancient Rome needed enormous amounts of water. Its people filled public fountains, bathhouses, and gardens, and the springs and wells inside the city could not supply them all. Roman engineers solved the problem by bringing water from distant hills through channels called aqueducts.\n\nAn aqueduct worked without any pumps. Its builders relied entirely on gravity. They surveyed the land carefully and laid out a route that sloped very gently downhill all the way from the source to the city. If the slope was too steep, rushing water would wear away the channel; if it was too flat, the water would stand still.\n\nAlthough the tall stone arches are what visitors remember, most of an aqueduct's length ran underground, where the water stayed cool and clean. Arched bridges were built only where the channel had to cross a valley and still keep its steady slope. Tunnels carried it through hills.\n\nWhen the water reached Rome, it flowed into large tanks and then through pipes to fountains, baths, and some private houses. Because the flow never stopped, extra water ran on to rinse the city's drains. Workers regularly inspected the channels and cleared away mineral deposits. Thanks to this care, some aqueducts served for centuries, and a few of their arches still stand today.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "How Rome Brought Water to the City",
+     "wrong": [
+      "The Bathhouses of Ancient Rome",
+      "Building Bridges across Valleys",
+      "The Daily Life of a Roman Engineer"
+     ],
+     "explain": "The whole passage explains aqueducts, which brought 'water from distant hills' to Rome. Bathhouses and bridges are only details."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, aqueducts moved water by means of",
+     "correct": "gravity",
+     "wrong": [
+      "pumps",
+      "wind",
+      "animals"
+     ],
+     "explain": "The second paragraph says an aqueduct 'worked without any pumps' and that 'its builders relied entirely on gravity.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, most of an aqueduct's length ran",
+     "correct": "underground",
+     "wrong": [
+      "on stone arches",
+      "across open valleys",
+      "inside the city walls"
+     ],
+     "explain": "The third paragraph says 'most of an aqueduct's length ran underground'; arches were built 'only where the channel had to cross a valley.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that without an arched bridge, a valley would",
+     "correct": "break the channel's gentle slope",
+     "wrong": [
+      "make the water much too warm",
+      "hide the aqueduct from visitors",
+      "fill the channel with minerals"
+     ],
+     "explain": "Bridges were built where the channel 'had to cross a valley and still keep its steady slope,' so the valley's dip would otherwise interrupt that slope."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that the people who planned an aqueduct's route",
+     "correct": "measured the land with great precision",
+     "wrong": [
+      "chose the steepest slopes available",
+      "avoided building through any hills",
+      "depended on pumps in flat places"
+     ],
+     "explain": "The slope could be neither 'too steep' nor 'too flat' over a long distance, so the careful surveying had to be very exact."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"steady\" most nearly means",
+     "correct": "constant",
+     "wrong": [
+      "calm",
+      "loyal",
+      "serious"
+     ],
+     "explain": "The channel had to slope 'very gently downhill all the way,' so a 'steady slope' is one that stays the same, or constant."
+    },
+    {
+     "type": "tone",
+     "stem": "The author's attitude toward the Roman engineers can best be described as",
+     "correct": "respectful",
+     "wrong": [
+      "critical",
+      "humorous",
+      "uncertain"
+     ],
+     "explain": "The author says the engineers 'solved the problem' and notes that their aqueducts 'served for centuries,' which shows respect for their skill."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "title": "Rails across a Continent",
+   "genre": "history",
+   "text": "In the middle of the 1800s, traveling from the eastern United States to California was a long ordeal. A family could cross the plains and mountains by wagon, or sail all the way around South America. Either way, the trip took months.\n\nIn the 1860s, two companies set out to link the coasts by rail. The Central Pacific started in Sacramento, California, and built eastward. The Union Pacific started near Omaha, Nebraska, and built westward. Because the government rewarded each company with land and loans for every mile of track it laid, the project became a race.\n\nThe two crews faced very different obstacles. The Central Pacific, whose workers were mostly immigrants from China, had to cross the Sierra Nevada almost at once. There the crews chipped and blasted tunnels through solid granite, sometimes advancing only inches a day, and worked through winters of deep snow. The Union Pacific, which hired many Irish immigrants and former soldiers, moved faster across the open Great Plains but had to haul in nearly all its timber and supplies.\n\nIn May of 1869 the rails met at Promontory Summit in Utah, where a ceremonial golden spike marked the final link. The news flashed across the country by telegraph. A journey that had once taken months could now be made in about a week, and goods, mail, and settlers soon streamed west.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "the building of a coast-to-coast railroad",
+     "wrong": [
+      "the dangers of sailing around South America",
+      "the daily lives of immigrants in California",
+      "the invention and spread of the telegraph"
+     ],
+     "explain": "The passage describes how 'two companies set out to link the coasts by rail' and what happened when the rails met. The sea route and telegraph are brief mentions."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the Central Pacific built",
+     "correct": "eastward from Sacramento",
+     "wrong": [
+      "westward from Sacramento",
+      "eastward from Omaha",
+      "westward from Omaha"
+     ],
+     "explain": "The second paragraph says 'The Central Pacific started in Sacramento, California, and built eastward.' The Union Pacific built westward from near Omaha."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the project became a race because",
+     "correct": "each mile of track earned rewards",
+     "wrong": [
+      "the first crew to finish won a prize",
+      "the workers wanted to return home",
+      "the winter snows were approaching"
+     ],
+     "explain": "The government 'rewarded each company with land and loans for every mile of track it laid,' so each company wanted to lay as many miles as it could."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that the Union Pacific had to haul in timber because",
+     "correct": "few trees grew on the plains",
+     "wrong": [
+      "its workers refused to cut trees",
+      "the government supplied free lumber",
+      "mountain snow had buried the forests"
+     ],
+     "explain": "The Union Pacific crossed 'the open Great Plains,' and open land has few trees to cut, so the wood had to be brought in."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that the Central Pacific's progress in the mountains was",
+     "correct": "slower than progress on the plains",
+     "wrong": [
+      "faster than anyone had expected",
+      "stopped completely every winter",
+      "made easier by the open ground"
+     ],
+     "explain": "In the Sierra Nevada crews were 'sometimes advancing only inches a day,' while the Union Pacific 'moved faster across the open Great Plains.'"
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"ordeal\" most nearly means",
+     "correct": "difficult experience",
+     "wrong": [
+      "exciting adventure",
+      "careful plan",
+      "brief delay"
+     ],
+     "explain": "The trip meant crossing plains and mountains by wagon or sailing around a continent, and 'took months,' so it was a hard experience."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, which event happened last?",
+     "correct": "Settlers and goods streamed west.",
+     "wrong": [
+      "The rails met in Utah.",
+      "Crews tunneled through granite.",
+      "The two companies began building."
+     ],
+     "explain": "The final sentence says goods, mail, and settlers 'soon streamed west' after the rails met at Promontory Summit."
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "title": "Slow Hands",
+   "genre": "narrative",
+   "text": "Farid had expected the bakery to be warm, but at four in the morning it was colder than the street. His aunt Soraya was already there, sleeves rolled, a streak of flour across her forehead. She nodded toward the long wooden table. “Wash your hands. Then watch.”\n\nHe watched her fold and turn the dough as if it weighed nothing. When she slid a lump toward him, it clung to his fingers like wet clay. The harder he pressed, the worse it stuck. His first loaf came out of the oven flat and pale; the second was scorched on one side. Aunt Soraya examined each without a word and set them on the shelf by the window, where everyone would see them.\n\nFarid's ears burned. “You could throw those away,” he muttered. “Why? They're bread,” his aunt said. She dusted the table again. “You're fighting it. Dough is not an enemy. Slow hands.”\n\nHe took a breath and tried once more, pushing gently, letting the dough stretch and spring back. Something had changed; it felt smooth and alive under his palms. This time the loaf rose round and golden, and the crust crackled when she tapped it. Aunt Soraya said nothing. She simply placed the third loaf on the shelf, slightly in front of the other two, and handed him a fresh lump of dough. Farid found that he was smiling.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about a boy who",
+     "correct": "learns a skill by trying again patiently",
+     "wrong": [
+      "decides that baking is not for him",
+      "teaches his aunt a faster method",
+      "sells his first loaves to customers"
+     ],
+     "explain": "Farid fails twice, hears 'Slow hands,' tries 'once more, pushing gently,' and succeeds. He does not quit, teach his aunt, or sell anything."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Farid's second loaf was",
+     "correct": "scorched on one side",
+     "wrong": [
+      "flat and pale",
+      "round and golden",
+      "raw in the middle"
+     ],
+     "explain": "The second paragraph says the first loaf was 'flat and pale; the second was scorched on one side.' The third was round and golden."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Aunt Soraya put the first two loaves",
+     "correct": "on the shelf by the window",
+     "wrong": [
+      "into the bin by the door",
+      "back inside the hot oven",
+      "under the long wooden table"
+     ],
+     "explain": "She 'set them on the shelf by the window, where everyone would see them.'"
+    },
+    {
+     "type": "inference",
+     "stem": "Farid's ears most likely burned because he was",
+     "correct": "embarrassed",
+     "wrong": [
+      "overheated",
+      "feverish",
+      "amused"
+     ],
+     "explain": "His poor loaves had just been placed 'where everyone would see them,' and he mutters that she 'could throw those away.' The bakery itself was cold."
+    },
+    {
+     "type": "inference",
+     "stem": "By placing the third loaf in front of the others, Aunt Soraya most likely shows that she is",
+     "correct": "pleased with Farid's improvement",
+     "wrong": [
+      "ashamed of the earlier loaves",
+      "short of space on the shelf",
+      "eager to sell it quickly"
+     ],
+     "explain": "She gives the good loaf the best spot without speaking. She is not ashamed of the others: she displayed them openly and said 'They're bread.'"
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"scorched\" most nearly means",
+     "correct": "burned",
+     "wrong": [
+      "cracked",
+      "soaked",
+      "flattened"
+     ],
+     "explain": "The loaf has just come 'out of the oven' with one side spoiled, so 'scorched' means burned by too much heat."
+    },
+    {
+     "type": "tone",
+     "stem": "The mood at the end of the passage can best be described as",
+     "correct": "quietly satisfied",
+     "wrong": [
+      "bitterly disappointed",
+      "nervously uncertain",
+      "wildly excited"
+     ],
+     "explain": "Nobody cheers or speaks; Aunt Soraya 'said nothing' and Farid simply 'found that he was smiling,' a calm, contented ending."
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "title": "The Understudy",
+   "genre": "narrative",
+   "text": "Ten minutes before the curtain, Mrs. Abernathy found Lucía behind the scenery, painting the last leaf on a cardboard tree. “Daniel has lost his voice,” the teacher said. “You know the innkeeper's lines, don't you? You've been prompting him for weeks.”\n\nLucía's brush stopped. She did know them. She had whispered them from the wings at every rehearsal while Daniel stared at the ceiling. But knowing words in the dark was not the same as saying them under the lights. She had joined the stage crew precisely so that no one would look at her. “There's no one else,” Mrs. Abernathy said gently, holding out the innkeeper's apron.\n\nOn stage, the lights were hotter than Lucía had imagined, and beyond them the audience was only a dim, rustling shape. Her first line came out thin as thread. Then the boy playing the traveler, who was supposed to ask for a room, asked for a horse instead. For one long second nobody spoke.\n\n“A horse?” Lucía heard herself say. “Sir, this is an inn. But for a traveler as tired as you, I can offer a bed that doesn't kick.” Laughter rolled up from the darkness, warm and surprised. The traveler grinned with relief and found his place. Lucía planted her hands on her hips, the way she imagined an innkeeper would, and discovered that her voice had come back at full size.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "a shy girl who finds she can perform",
+     "wrong": [
+      "a boy who spoils a school play",
+      "a teacher who rewrites a play's ending",
+      "a stage crew that builds new scenery"
+     ],
+     "explain": "Lucía, who joined the crew 'so that no one would look at her,' ends up on stage with her voice 'at full size.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Lucía knew the innkeeper's lines because she had",
+     "correct": "prompted Daniel at rehearsals",
+     "wrong": [
+      "written the play herself",
+      "played the part last year",
+      "studied the script at home"
+     ],
+     "explain": "The teacher says 'You've been prompting him for weeks,' and Lucía 'had whispered them from the wings at every rehearsal.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the boy playing the traveler mistakenly asked for",
+     "correct": "a horse",
+     "wrong": [
+      "a room",
+      "a bed",
+      "a meal"
+     ],
+     "explain": "The traveler 'was supposed to ask for a room' but 'asked for a horse instead.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that Lucía joined the stage crew because she",
+     "correct": "was uncomfortable being watched",
+     "wrong": [
+      "was the best painter in class",
+      "had missed the play's auditions",
+      "wanted to work beside Daniel"
+     ],
+     "explain": "The passage says she joined 'precisely so that no one would look at her.'"
+    },
+    {
+     "type": "inference",
+     "stem": "The audience's laughter most likely shows that the people watching",
+     "correct": "enjoyed Lucía's quick reply",
+     "wrong": [
+      "were making fun of Lucía",
+      "had grown tired of the play",
+      "expected the traveler's mistake"
+     ],
+     "explain": "The laughter is 'warm and surprised' and comes right after her joke about 'a bed that doesn't kick,' so it is friendly, not mocking."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"thin\" most nearly means",
+     "correct": "weak",
+     "wrong": [
+      "narrow",
+      "slender",
+      "sharp"
+     ],
+     "explain": "Her nervous first line 'came out thin as thread,' and later her voice returns 'at full size,' so 'thin' describes a weak, faint voice."
+    },
+    {
+     "type": "tone",
+     "stem": "Over the course of the passage, Lucía's mood changes from",
+     "correct": "reluctant to confident",
+     "wrong": [
+      "cheerful to gloomy",
+      "angry to forgiving",
+      "bored to curious"
+     ],
+     "explain": "At first her 'brush stopped' and she did not want to be seen; by the end she 'planted her hands on her hips' and spoke at full voice."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "title": "The Plot by the Fence",
+   "genre": "narrative",
+   "text": "Priya's plot in the community garden was the one nobody else had wanted: a strip of hard clay beside the fence, shaded until noon. She planted beans, squash, and a row of marigolds anyway, and by June everything looked as though it regretted being born.\n\nThe plot next to hers belonged to Mr. Kowalski. His tomatoes climbed their stakes in neat green towers, and he tended them every morning without a word to anyone. When Priya said hello, he grunted. She decided he must think she was hopeless.\n\nOne Saturday she arrived to find a dented bucket sitting at the edge of her plot. It was full of dark, crumbly compost. There was no note. She glanced over the fence; Mr. Kowalski was bent over his tomatoes with his back to her, pulling weeds that did not seem to exist. Priya worked the compost into the clay with her hands. The next week another bucket appeared, and the week after that, a bundle of bamboo stakes tied with twine. Her beans began, cautiously, to climb.\n\nIn August she left a paper bag on his side of the fence. Inside were the first six beans, a little crooked, and a marigold. The following morning the bag was gone. Mr. Kowalski still only grunted when she said hello, but now, Priya noticed, he grunted first.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "An Unspoken Friendship",
+     "wrong": [
+      "The Tomato Contest",
+      "A Summer without Rain",
+      "The Fence Dispute"
+     ],
+     "explain": "Priya and Mr. Kowalski help and thank each other with buckets, stakes, and beans but almost no words. There is no contest, drought, or quarrel."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Priya's garden plot was",
+     "correct": "shaded until noon",
+     "wrong": [
+      "flooded each spring",
+      "covered with gravel",
+      "far from the fence"
+     ],
+     "explain": "The first sentence describes 'a strip of hard clay beside the fence, shaded until noon.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the first thing Priya found at the edge of her plot was",
+     "correct": "a bucket of compost",
+     "wrong": [
+      "a bundle of stakes",
+      "a paper bag",
+      "a tray of seedlings"
+     ],
+     "explain": "'One Saturday she arrived to find a dented bucket... full of dark, crumbly compost.' The stakes came two weeks later, and the paper bag was her own gift."
+    },
+    {
+     "type": "inference",
+     "stem": "Mr. Kowalski was most likely pulling weeds \"that did not seem to exist\" because he",
+     "correct": "wished to avoid being thanked",
+     "wrong": [
+      "was angry about the compost",
+      "had trouble seeing small plants",
+      "feared his tomatoes were dying"
+     ],
+     "explain": "He left the bucket with 'no note' and kept 'his back to her,' pretending to be busy. His tomatoes were thriving in 'neat green towers.'"
+    },
+    {
+     "type": "inference",
+     "stem": "The last sentence of the passage suggests that Mr. Kowalski",
+     "correct": "has grown friendlier toward Priya",
+     "wrong": [
+      "is still annoyed by Priya",
+      "wants Priya's plot for himself",
+      "disliked the beans she gave him"
+     ],
+     "explain": "Before, he grunted only after Priya said hello; now 'he grunted first,' which for him is a greeting."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"tended\" most nearly means",
+     "correct": "cared for",
+     "wrong": [
+      "leaned toward",
+      "counted up",
+      "gave away"
+     ],
+     "explain": "He 'tended them every morning,' and the tomatoes grew in 'neat green towers,' so he was looking after them."
+    },
+    {
+     "type": "tone",
+     "stem": "The tone of the passage can best be described as",
+     "correct": "gently humorous",
+     "wrong": [
+      "sharply critical",
+      "deeply sorrowful",
+      "coldly factual"
+     ],
+     "explain": "Lines such as plants that 'regretted being born' and a neighbor who now 'grunted first' are light, affectionate jokes."
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "title": "The Lemonade Lesson",
+   "genre": "social studies",
+   "text": "Suppose two friends, Dana and Luis, open a lemonade stand. Before they sell a single cup, they must spend money on lemons, sugar, cups, and ice. These expenses are their costs. The money customers hand over is their revenue. Only what remains after the costs are subtracted from the revenue is profit.\n\nThe first big decision is the price. If each cup costs fifty cents to make and the friends charge fifty cents, they will work all afternoon and earn nothing. If they charge five dollars, each sale will bring a large profit, but few people will stop. Somewhere in between is a price high enough to cover costs and low enough to attract buyers.\n\nThat price is not fixed. On a sweltering day, when many thirsty people walk by, demand is high, and customers will willingly pay a bit more. On a chilly, drizzly day, demand falls, and even a low price may not sell much. Supply matters as well. If three other stands open on the same block, buyers have choices, and each stand must lower its price or offer something better, such as fresh mint or a friendlier smile, to win them.\n\nLarge businesses face the same questions on a grander scale. Whether the product is lemonade or laptops, a seller must understand costs, watch the competition, and pay attention to what customers want.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "basic business ideas shown through a lemonade stand",
+     "wrong": [
+      "the best recipe for making fresh lemonade",
+      "the reasons that large businesses often fail",
+      "the effect of weather on people's health"
+     ],
+     "explain": "The stand is used to explain costs, revenue, profit, price, demand, and competition, ideas that 'large businesses face' too."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, profit is",
+     "correct": "what remains after costs are subtracted",
+     "wrong": [
+      "the money that customers hand over",
+      "the money spent on needed supplies",
+      "the price charged for a single cup"
+     ],
+     "explain": "The first paragraph says 'Only what remains after the costs are subtracted from the revenue is profit.' The money customers hand over is revenue."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, charging five dollars a cup would mean that",
+     "correct": "few people would stop to buy",
+     "wrong": [
+      "each sale would bring no profit",
+      "the cost of supplies would rise",
+      "other stands would have to close"
+     ],
+     "explain": "At five dollars, 'each sale will bring a large profit, but few people will stop.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that the only stand on a block on a hot day could most likely",
+     "correct": "charge a somewhat higher price",
+     "wrong": [
+      "sell very few cups of lemonade",
+      "stop paying for its supplies",
+      "ignore what its customers want"
+     ],
+     "explain": "High demand means customers 'will willingly pay a bit more,' and it is competition from other stands that forces a stand to 'lower its price.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that a stand offering fresh mint is trying to",
+     "correct": "stand out from its competitors",
+     "wrong": [
+      "lower the cost of each cup",
+      "reduce the demand for lemonade",
+      "use up its extra supplies"
+     ],
+     "explain": "When buyers have choices, each stand must 'lower its price or offer something better, such as fresh mint,' in order 'to win them.'"
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"sweltering\" most nearly means",
+     "correct": "very hot",
+     "wrong": [
+      "very busy",
+      "very windy",
+      "very bright"
+     ],
+     "explain": "A sweltering day brings 'many thirsty people' and is contrasted with 'a chilly, drizzly day,' so it must be a very hot one."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely mentions laptops in order to show that",
+     "correct": "the same ideas apply to any product",
+     "wrong": [
+      "laptops cost more to make than lemonade",
+      "lemonade stands should use computers",
+      "large businesses always earn more profit"
+     ],
+     "explain": "'Whether the product is lemonade or laptops,' every seller must understand costs, competition, and customers; the point is that the lesson is general."
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "title": "From Idea to Law",
+   "genre": "social studies",
+   "text": "Every federal law in the United States begins as an idea. The idea may come from a citizen, a group, or an official, but only a member of Congress can formally introduce it. Once written down and introduced, the proposal is called a bill.\n\nCongress has two chambers, the House of Representatives and the Senate. A bill starts in one of them and is first sent to a committee, a small group of members who specialize in a subject such as farming or transportation. The committee studies the bill, listens to experts, and may rewrite parts of it. Many bills never leave committee at all.\n\nIf the committee approves, the bill goes to the full chamber, where members debate it, propose changes, and vote. A bill that passes must then go through the same process in the other chamber. Both the House and the Senate must agree on exactly the same wording, so differences between their versions have to be worked out.\n\nFinally the bill goes to the president, who may sign it into law or veto it, which means to reject it. Even then the matter is not necessarily closed: Congress can override a veto if two-thirds of the members of each chamber vote to do so. The path is deliberately slow, giving many people a chance to examine a proposal before it binds the whole nation.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "How a Bill Becomes a Law",
+     "wrong": [
+      "The Powers of the President",
+      "How Committees Choose Members",
+      "Why Citizens Should Vote"
+     ],
+     "explain": "The passage traces a proposal from idea, to bill, to committee, to both chambers, to the president. The president is only the last step."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, a bill can be formally introduced only by",
+     "correct": "a member of Congress",
+     "wrong": [
+      "the president",
+      "a committee expert",
+      "a group of citizens"
+     ],
+     "explain": "The first paragraph says the idea may come from anyone, 'but only a member of Congress can formally introduce it.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, overriding a veto requires the votes of",
+     "correct": "two-thirds of each chamber",
+     "wrong": [
+      "half of each chamber",
+      "two-thirds of one chamber",
+      "every member of Congress"
+     ],
+     "explain": "The last paragraph says Congress can override 'if two-thirds of the members of each chamber vote to do so.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that a bill passed by the House alone",
+     "correct": "cannot yet become a law",
+     "wrong": [
+      "goes directly to the president",
+      "is treated as if vetoed",
+      "no longer needs a committee"
+     ],
+     "explain": "A bill that passes one chamber 'must then go through the same process in the other chamber,' and both must agree before it reaches the president."
+    },
+    {
+     "type": "inference",
+     "stem": "The author suggests that the slowness of the lawmaking process is",
+     "correct": "a useful safeguard",
+     "wrong": [
+      "an accidental flaw",
+      "a recent change",
+      "a needless burden"
+     ],
+     "explain": "The path is 'deliberately slow, giving many people a chance to examine a proposal,' so the slowness is intended and helpful."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"override\" most nearly means",
+     "correct": "overturn",
+     "wrong": [
+      "postpone",
+      "repeat",
+      "support"
+     ],
+     "explain": "After a veto 'the matter is not necessarily closed' because Congress can override it, that is, cancel the president's rejection."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, where does a bill go right after a committee approves it?",
+     "correct": "to the full chamber",
+     "wrong": [
+      "to the other chamber",
+      "to the president",
+      "to a panel of experts"
+     ],
+     "explain": "The third paragraph begins, 'If the committee approves, the bill goes to the full chamber,' where it is debated and voted on."
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "title": "The Clockmaker of Halden: A Fictional Portrait",
+   "genre": "biography-style",
+   "text": "Ilse Brandt is an invented character, but her story resembles that of many real craftspeople. In this fictional account, she was born in the mountain town of Halden, the youngest child of a family of shepherds. No one in her family had ever owned a clock. They told time by the sun, and that was enough.\n\nWhen Ilse was eleven, a traveling peddler left a broken pocket watch at the inn in payment for a meal. The innkeeper, thinking it worthless, gave it to the curious girl who swept his floors. Ilse spent the winter taking the watch apart and putting it back together, drawing each tiny wheel in a notebook so that she would always know where it belonged. By spring it was ticking.\n\nWord spread. Farmers brought her their silent clocks, and she repaired them in exchange for eggs or wool. At sixteen she walked three days to the city and persuaded a master clockmaker to take her on as an apprentice, though he had never before trained a girl. She stayed seven years.\n\nIlse could have remained in the city and grown wealthy. Instead she returned to Halden and built the clock that still stands, in this story, above its market square. She asked no fee for it. “A town that shares one clock,” she liked to say, “arrives together.”",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "an invented clockmaker's path from curiosity to mastery",
+     "wrong": [
+      "the history of the pocket watch in Europe",
+      "a shepherd family's struggle through a hard winter",
+      "a city clockmaker's search for an apprentice"
+     ],
+     "explain": "The passage follows the fictional Ilse from a broken watch at eleven, to an apprenticeship, to building Halden's town clock."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Ilse was given the broken watch by",
+     "correct": "the innkeeper",
+     "wrong": [
+      "the peddler",
+      "her father",
+      "a farmer"
+     ],
+     "explain": "The peddler left the watch at the inn, but it was 'the innkeeper, thinking it worthless,' who 'gave it to the curious girl.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, farmers paid Ilse for her repairs with",
+     "correct": "eggs or wool",
+     "wrong": [
+      "silver coins",
+      "meals at the inn",
+      "old pocket watches"
+     ],
+     "explain": "The third paragraph says 'she repaired them in exchange for eggs or wool.'"
+    },
+    {
+     "type": "inference",
+     "stem": "Ilse's use of a notebook suggests that she was",
+     "correct": "patient and methodical",
+     "wrong": [
+      "hasty and careless",
+      "proud and boastful",
+      "timid and fearful"
+     ],
+     "explain": "She spent a whole winter 'drawing each tiny wheel in a notebook so that she would always know where it belonged,' which is slow, orderly work."
+    },
+    {
+     "type": "inference",
+     "stem": "Ilse's saying about a shared clock suggests that she most valued",
+     "correct": "the good of her community",
+     "wrong": [
+      "the wealth of the city",
+      "the fame of her teacher",
+      "the customs of shepherds"
+     ],
+     "explain": "She gave up growing wealthy, built the town a clock, 'asked no fee,' and spoke of a town that 'arrives together.'"
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"fee\" most nearly means",
+     "correct": "payment",
+     "wrong": [
+      "praise",
+      "permission",
+      "help"
+     ],
+     "explain": "The passage has just said she 'could have... grown wealthy' but chose otherwise; asking 'no fee' means she took no money for the clock."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, which of these happened first?",
+     "correct": "Ilse got a pocket watch ticking.",
+     "wrong": [
+      "Ilse walked to the city.",
+      "Ilse built the town clock.",
+      "Ilse became an apprentice."
+     ],
+     "explain": "She fixed the watch at eleven ('By spring it was ticking'), went to the city at sixteen to become an apprentice, and built the clock after returning."
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "title": "Six Dots",
+   "genre": "biography-style",
+   "text": "Louis Braille was born in a small French village in the early 1800s. His father made harnesses and saddles, and when Louis was a small child, an accident in the workshop cost him his sight. He proved to be a quick and determined student, and at ten he was sent to a school for blind children in Paris.\n\nThe school's library held only a few books. Their pages were printed with large raised letters that a reader traced with a finger, one at a time. The books were heavy, reading them was slow, and there was no practical way for students to write.\n\nThen a former army officer named Charles Barbier visited the school to demonstrate a code he had devised so that soldiers could read messages in the dark. It used patterns of raised dots instead of letters. Louis recognized its promise at once, but he also saw its weaknesses: the patterns were too large to feel with a single fingertip, and they stood for sounds rather than spelling.\n\nLouis set to work. Over several years, while still a teenager, he trimmed the system down to a small cell of six dots, enough to represent every letter, number, and punctuation mark. A reader could now recognize a character with one touch, and with a simple tool could write as well. Braille later became a teacher at the school. His system spread slowly, but today it is used around the world.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how Braille created a reading system for the blind",
+     "wrong": [
+      "how soldiers once sent messages in the dark",
+      "how a famous school in Paris was founded",
+      "how harnesses and saddles used to be made"
+     ],
+     "explain": "The passage follows Louis Braille from the problem of raised-letter books, to Barbier's code, to his own six-dot system."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Barbier first devised his code for",
+     "correct": "soldiers",
+     "wrong": [
+      "teachers",
+      "sailors",
+      "printers"
+     ],
+     "explain": "The third paragraph says Barbier devised the code 'so that soldiers could read messages in the dark.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, each cell in Braille's system is made up of",
+     "correct": "six dots",
+     "wrong": [
+      "four dots",
+      "ten dots",
+      "twelve dots"
+     ],
+     "explain": "The last paragraph says he 'trimmed the system down to a small cell of six dots.'"
+    },
+    {
+     "type": "inference",
+     "stem": "Louis's reaction to Barbier's code suggests that he was",
+     "correct": "appreciative but critical",
+     "wrong": [
+      "jealous and resentful",
+      "confused and discouraged",
+      "polite but uninterested"
+     ],
+     "explain": "He 'recognized its promise at once, but he also saw its weaknesses,' so he valued the idea while judging its faults."
+    },
+    {
+     "type": "inference",
+     "stem": "The statement that the system \"spread slowly\" suggests that it",
+     "correct": "was not adopted everywhere at once",
+     "wrong": [
+      "was kept secret by the school",
+      "was replaced by raised letters",
+      "was used mainly by soldiers"
+     ],
+     "explain": "Something that spreads slowly is taken up a little at a time; the contrast with 'today it is used around the world' shows wide acceptance came later."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"promise\" most nearly means",
+     "correct": "potential",
+     "wrong": [
+      "vow",
+      "agreement",
+      "secret"
+     ],
+     "explain": "Louis saw the code's 'promise' and also 'its weaknesses,' so 'promise' means what the code could become, its potential."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely wrote this passage to",
+     "correct": "describe an inventor's achievement",
+     "wrong": [
+      "persuade readers to learn braille",
+      "compare two schools in Paris",
+      "criticize the work of Barbier"
+     ],
+     "explain": "The passage tells what Braille made and why it mattered. It does not urge readers to act, and it credits Barbier's code with 'promise.'"
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "title": "Rivers of Ice",
+   "genre": "science",
+   "text": "High in the mountains and near the poles, there are places where more snow falls each winter than can melt each summer. Year after year the snow piles up. The weight of the new layers presses on the old ones, squeezing out the air until the fluffy snow becomes hard, dense ice. When the ice grows thick enough, it begins to move. A glacier has been born.\n\nA glacier may look as still as stone, but it flows slowly downhill under its own enormous weight, somewhat like a very stiff river. Most glaciers creep forward only a few inches or feet a day, far too slowly for a visitor to notice.\n\nAs it travels, a glacier reshapes the land. Rocks frozen into its underside scrape the ground like the grit on sandpaper, leaving long scratches in solid bedrock. A river cuts a narrow valley shaped like the letter V, but a glacier grinds away the valley's sides as well as its floor and leaves behind a broad trough shaped like a U. The glacier also carries along broken rock, which it drops in long ridges called moraines when the ice melts.\n\nGlaciers matter for more than scenery. Together with the great ice sheets of Greenland and Antarctica, they hold more than two-thirds of the fresh water on Earth. In many regions, the steady summer melting of mountain glaciers feeds the rivers that farms and cities depend on.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how glaciers form, move, and shape the land",
+     "wrong": [
+      "why glaciers are melting faster than before",
+      "how rivers carve valleys through mountains",
+      "where explorers first studied the polar ice"
+     ],
+     "explain": "The paragraphs explain in turn how a glacier is 'born,' how it flows, and how it 'reshapes the land.' Faster melting and explorers are never mentioned."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, a glacier leaves behind a valley shaped like",
+     "correct": "a broad U",
+     "wrong": [
+      "a narrow V",
+      "a shallow bowl",
+      "a steep stair"
+     ],
+     "explain": "The third paragraph says a glacier 'leaves behind a broad trough shaped like a U.' The narrow V is the shape cut by a river."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, moraines are",
+     "correct": "ridges of rock dropped by melting ice",
+     "wrong": [
+      "scratches left behind in solid bedrock",
+      "layers of snow pressed into dense ice",
+      "rivers fed by melting in the summer"
+     ],
+     "explain": "The glacier carries 'broken rock, which it drops in long ridges called moraines when the ice melts.'"
+    },
+    {
+     "type": "inference",
+     "stem": "A hiker who finds long scratches in the bedrock of a U-shaped valley could reasonably conclude that",
+     "correct": "a glacier once moved through the valley",
+     "wrong": [
+      "a river once flooded across the valley",
+      "an earthquake once split the valley",
+      "a forest once covered the whole valley"
+     ],
+     "explain": "Both clues are glacier marks: rocks in the ice leave 'long scratches in solid bedrock,' and a glacier leaves a trough 'shaped like a U.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that a glacier would begin to shrink if",
+     "correct": "summers melted more snow than winters brought",
+     "wrong": [
+      "winters brought more snow than summers melted",
+      "its ice pressed harder on the rock beneath it",
+      "its broken rock was dropped in longer ridges"
+     ],
+     "explain": "Glaciers form only where 'more snow falls each winter than can melt each summer.' If melting outpaced snowfall, the ice would lose more than it gained."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"creep\" most nearly means",
+     "correct": "move slowly",
+     "wrong": [
+      "melt away",
+      "break apart",
+      "grow thick"
+     ],
+     "explain": "Glaciers 'creep forward only a few inches or feet a day, far too slowly for a visitor to notice,' so the word describes very slow movement."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely includes the last paragraph to",
+     "correct": "show why glaciers are important to people",
+     "wrong": [
+      "explain how glaciers first begin to form",
+      "warn people against climbing on glaciers",
+      "compare glaciers with ordinary rivers"
+     ],
+     "explain": "The paragraph opens with 'Glaciers matter for more than scenery' and then points to fresh water and the rivers 'that farms and cities depend on.'"
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "title": "A Journey No One Remembers",
+   "genre": "science",
+   "text": "Each autumn, millions of monarch butterflies leave the fields of the eastern United States and Canada and head south. Their destination is a small group of mountain forests in central Mexico, as much as three thousand miles away. There they spend the winter clinging to fir trees in clusters so thick that the branches sag beneath them.\n\nWhat makes the trip astonishing is that none of the travelers has ever made it before. A monarch born in early summer lives only a few weeks. The butterflies that emerge at summer's end are different: they put off laying eggs, store fat, and live for as long as eight months. That is long enough to fly to Mexico, rest through the winter, and start north again in spring.\n\nThey do not complete the return. Somewhere in the southern United States, the weary migrants lay their eggs on milkweed, the only plant their caterpillars can eat, and die. Their offspring continue north, and so do the offspring of those butterflies. It takes several generations to reach the northern end of the range. Then the distant descendants of the butterflies that left Mexico turn south toward mountains they have never seen.\n\nHow do they find the way? Scientists have learned that monarchs steer by the position of the sun, correcting their course as it crosses the sky. But how each new generation knows where to go remains only partly understood.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "The Monarch's Remarkable Migration",
+     "wrong": [
+      "The Milkweed's Hidden Dangers",
+      "The Fir Forests of Central Mexico",
+      "The Short Life of a Caterpillar"
+     ],
+     "explain": "The whole passage follows the monarchs' yearly trip to Mexico and back, which the author calls 'astonishing.' Milkweed and fir trees are only details of that trip."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the migrating monarchs lay their eggs on",
+     "correct": "milkweed plants",
+     "wrong": [
+      "fir branches",
+      "field grasses",
+      "mountain flowers"
+     ],
+     "explain": "The third paragraph says the migrants 'lay their eggs on milkweed, the only plant their caterpillars can eat.' Fir trees are where they spend the winter."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, a monarch born in early summer lives",
+     "correct": "only a few weeks",
+     "wrong": [
+      "about eight months",
+      "three or four years",
+      "through one winter"
+     ],
+     "explain": "'A monarch born in early summer lives only a few weeks.' Eight months is the life span of the butterflies that emerge at summer's end."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that if milkweed vanished from the southern United States, the returning monarchs",
+     "correct": "could not raise their young there",
+     "wrong": [
+      "would lay their eggs on fir trees",
+      "would live for many more months",
+      "would steer by the stars at night"
+     ],
+     "explain": "Milkweed is 'the only plant their caterpillars can eat,' so without it the eggs laid in the South could not grow into the next generation."
+    },
+    {
+     "type": "inference",
+     "stem": "The fact that no monarch makes the trip twice suggests that the route is",
+     "correct": "not learned from older butterflies",
+     "wrong": [
+      "taught by parents to their young",
+      "changed completely every few years",
+      "marked by the scent of milkweed"
+     ],
+     "explain": "The butterflies that fly south are 'distant descendants' heading for 'mountains they have never seen,' so no experienced butterfly is alive to lead them."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"weary\" most nearly means",
+     "correct": "tired",
+     "wrong": [
+      "lost",
+      "hungry",
+      "young"
+     ],
+     "explain": "The 'weary migrants' have flown to Mexico, wintered there, and started north again, and they die soon after laying eggs. They are worn out."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, what do the migrants do soon after they start north in spring?",
+     "correct": "They lay eggs on milkweed.",
+     "wrong": [
+      "They cluster on fir trees.",
+      "They store fat for winter.",
+      "They reach the far north."
+     ],
+     "explain": "After starting north, the migrants 'lay their eggs on milkweed... and die.' They never reach the far north; that takes 'several generations.'"
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "title": "Seeing with Sound",
+   "genre": "science",
+   "text": "On a moonless night, a bat can chase a moth through a tangle of branches and snatch it from the air. It manages this feat not with sharp eyes but with sharp ears, using a skill called echolocation.\n\nAs it flies, the bat sends out a rapid series of calls. Most are pitched too high for human ears to detect, so a sky full of hunting bats seems silent to us. Each call spreads outward, strikes whatever lies ahead, and bounces back as an echo. The bat's large ears catch the returning sound, and its brain turns the echoes into a kind of map.\n\nThe echoes are rich in clues. The time an echo takes to return reveals how far away an object is, since sound from a distant tree needs longer to make the round trip than sound from a nearby one. Differences between what the two ears hear show whether the object lies to the left or the right. Even the fluttering wings of an insect leave a mark on the echo. As a bat closes in on its prey, it calls faster and faster, sometimes more than a hundred times a second, to follow every dodge.\n\nBats are not the only animals with this talent. Dolphins use clicks in the same way to find fish in murky water. Engineers have borrowed the idea as well: sonar lets ships map the seafloor by sending out pulses of sound and timing the echoes.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how bats find prey by listening to echoes",
+     "wrong": [
+      "why bats hunt only on moonless nights",
+      "how dolphins learn to catch their fish",
+      "how engineers build sonar for ships"
+     ],
+     "explain": "Three of the four paragraphs explain echolocation in bats. Dolphins and sonar appear only at the end as other users of the same idea."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the time an echo takes to return reveals",
+     "correct": "how far away an object is",
+     "wrong": [
+      "how large an object is",
+      "which side an object is on",
+      "how fast an object is moving"
+     ],
+     "explain": "'The time an echo takes to return reveals how far away an object is.' Left or right is shown by differences between the two ears."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, a sky full of hunting bats seems silent to people because",
+     "correct": "the calls are too high to hear",
+     "wrong": [
+      "the calls are too soft to hear",
+      "the bats call only after landing",
+      "the bats' wings muffle the sound"
+     ],
+     "explain": "The second paragraph says most calls 'are pitched too high for human ears to detect.' The problem is pitch, not loudness."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that an echo that returns to a bat almost at once has come from",
+     "correct": "an object close to the bat",
+     "wrong": [
+      "an object far from the bat",
+      "an object off to one side",
+      "an object larger than the bat"
+     ],
+     "explain": "Sound from a distant tree 'needs longer to make the round trip than sound from a nearby one,' so a very quick echo means a nearby object."
+    },
+    {
+     "type": "inference",
+     "stem": "A bat most likely calls faster as it nears an insect because the faster calls",
+     "correct": "let it track the insect's sudden turns",
+     "wrong": [
+      "frighten the insect into holding still",
+      "warn the other bats to keep away",
+      "give its ears a rest between echoes"
+     ],
+     "explain": "The bat calls faster 'to follow every dodge.' More calls each second mean more echoes, and so fresher news of where the insect has moved."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"murky\" most nearly means",
+     "correct": "cloudy",
+     "wrong": [
+      "shallow",
+      "salty",
+      "chilly"
+     ],
+     "explain": "Dolphins need clicks 'to find fish in murky water,' which suggests water too dark or cloudy to see through, just as bats hunt on a 'moonless night.'"
+    },
+    {
+     "type": "tone",
+     "stem": "The author's attitude toward the bat's ability can best be described as",
+     "correct": "impressed",
+     "wrong": [
+      "amused",
+      "uneasy",
+      "doubtful"
+     ],
+     "explain": "The author calls the bat's hunting a 'feat' and echolocation a 'talent,' and describes the echoes as 'rich in clues.' These are words of admiration."
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "title": "Three Ways to Cross a River",
+   "genre": "science",
+   "text": "Every bridge has the same job: to carry weight across a gap and pass that weight safely into the ground. Engineers have found several ways of doing it, and three of the oldest are still the most common.\n\nThe simplest is the beam bridge, which is little more than a flat deck resting on supports. A log laid across a stream is a beam bridge. When a load crosses, the beam bends slightly; its top is squeezed while its bottom is stretched. A long beam sags too much, so a beam bridge over a wide river needs many supports standing close together.\n\nAn arch bridge handles weight differently. The curve of the arch directs the load outward and downward into the solid ground at each end. Every part of the arch is squeezed, and almost nothing is stretched. This suits stone perfectly, for stone can bear tremendous squeezing but cracks easily when pulled. Some stone arches built by the Romans two thousand years ago still carry traffic.\n\nFor the widest gaps, engineers choose the suspension bridge. Its roadway hangs from thick steel cables that drape over tall towers and are anchored firmly in the ground at each end. Here the cables are stretched, and steel is superb at resisting a pull. Because the deck hangs from above instead of resting on many supports below, a suspension bridge can leap across a mile of open water in a single span.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "Three Ways a Bridge Can Carry Weight",
+     "wrong": [
+      "The Roman Builders and Their Stone",
+      "Why Steel Replaced Stone and Wood",
+      "The Dangers of Crossing Wide Rivers"
+     ],
+     "explain": "The passage describes beam, arch, and suspension bridges and how each passes weight 'safely into the ground.' Roman arches are a single example."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, a beam bridge over a wide river needs",
+     "correct": "many supports close together",
+     "wrong": [
+      "thick cables over tall towers",
+      "a single high curve of stone",
+      "anchors buried in each bank"
+     ],
+     "explain": "'A long beam sags too much, so a beam bridge over a wide river needs many supports standing close together.' Cables and towers belong to suspension bridges."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the curve of an arch directs the load",
+     "correct": "into the ground at each end",
+     "wrong": [
+      "into the cables above the deck",
+      "onto the supports under the deck",
+      "toward the middle of the curve"
+     ],
+     "explain": "The third paragraph says the curve 'directs the load outward and downward into the solid ground at each end.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that stone would be a poor material for the cables of a suspension bridge because stone",
+     "correct": "cracks easily when it is stretched",
+     "wrong": [
+      "weighs far less than steel does",
+      "wears away quickly in the water",
+      "cannot stand up to squeezing"
+     ],
+     "explain": "In a suspension bridge 'the cables are stretched,' and stone 'cracks easily when pulled.' Stone handles squeezing well, which is why it suits arches."
+    },
+    {
+     "type": "inference",
+     "stem": "A suspension bridge is most likely a good choice over a busy shipping channel because it",
+     "correct": "leaves the water below it open",
+     "wrong": [
+      "costs less than a row of logs",
+      "needs no anchors in the ground",
+      "bends less than a stone arch"
+     ],
+     "explain": "Its deck 'hangs from above instead of resting on many supports below,' so it crosses 'open water in a single span' and leaves room for ships."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"bear\" most nearly means",
+     "correct": "hold up under",
+     "wrong": [
+      "carry away",
+      "give rise to",
+      "turn toward"
+     ],
+     "explain": "Stone 'can bear tremendous squeezing but cracks easily when pulled.' The contrast with cracking shows that 'bear' means to withstand."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely mentions a log laid across a stream in order to",
+     "correct": "give a familiar example of a beam bridge",
+     "wrong": [
+      "show that wood is stronger than stone",
+      "explain how the first arches were built",
+      "prove that very old bridges were unsafe"
+     ],
+     "explain": "The sentence 'A log laid across a stream is a beam bridge' follows the definition of a beam bridge and gives a simple picture of one."
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "title": "Surviving on Almost No Rain",
+   "genre": "science",
+   "text": "A desert may receive less than ten inches of rain in an entire year, and much of that can fall in a few violent storms. Plants that live there cannot run from the dry months. Instead, they have developed three quite different ways of coping with them.\n\nSome plants are hoarders. The saguaro cactus of the American Southwest spreads its roots wide and shallow, only a few inches below the surface, so that it can drink quickly before rainwater sinks away or evaporates. Its trunk is folded into pleats that swell like an accordion as it fills. A waxy skin seals the moisture in, and in place of broad leaves, which would lose water to the air, the cactus has spines.\n\nOther plants are diggers. The mesquite tree sends a root straight down, sometimes dozens of feet, until it reaches water lying deep underground. With such a steady supply, it can stay green long after the surface has baked dry.\n\nStill others simply wait. The seeds of many desert wildflowers can lie in the soil for years. Only a truly soaking rain wakes them. Then they race: within a few weeks the plants sprout, bloom, and scatter fresh seeds before the ground dries again. For a short time the desert floor is covered in color, and then the flowers vanish, leaving the next generation asleep in the dust.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "three ways desert plants survive with little water",
+     "wrong": [
+      "why deserts receive so little rain in a year",
+      "how the saguaro cactus stores its water",
+      "which desert animals depend on wildflowers"
+     ],
+     "explain": "The first paragraph promises 'three quite different ways of coping,' and the next three paragraphs give them. The saguaro is only one of the three examples."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the roots of the saguaro cactus are",
+     "correct": "wide and shallow",
+     "wrong": [
+      "narrow and deep",
+      "thick and waxy",
+      "short and folded"
+     ],
+     "explain": "The saguaro 'spreads its roots wide and shallow, only a few inches below the surface.' The deep root belongs to the mesquite."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the mesquite tree can stay green in dry times because",
+     "correct": "its root reaches deep water",
+     "wrong": [
+      "its trunk swells with rain",
+      "its seeds sprout after storms",
+      "its spines seal in moisture"
+     ],
+     "explain": "The mesquite 'sends a root straight down... until it reaches water lying deep underground,' and that 'steady supply' keeps it green."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that the pleats of a saguaro's trunk would be folded most tightly",
+     "correct": "after a long dry season",
+     "wrong": [
+      "after a heavy rainstorm",
+      "when the trunk is full",
+      "when the roots are soaked"
+     ],
+     "explain": "The pleats 'swell like an accordion as it fills,' so they open when the cactus is full of water and fold up again as the stored water is used."
+    },
+    {
+     "type": "inference",
+     "stem": "Wildflower seeds that sprouted after only a light shower would most likely",
+     "correct": "die before making new seeds",
+     "wrong": [
+      "bloom for many more weeks",
+      "send roots to deep water",
+      "store water in their stems"
+     ],
+     "explain": "The plants need 'a few weeks' to 'sprout, bloom, and scatter fresh seeds before the ground dries again.' A light shower would dry up too soon."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"hoarders\" most nearly means",
+     "correct": "savers",
+     "wrong": [
+      "wasters",
+      "hunters",
+      "travelers"
+     ],
+     "explain": "The 'hoarder' is the saguaro, which drinks quickly, fills its trunk, and 'seals the moisture in.' It stores up water for later."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, which of these happens last?",
+     "correct": "The plants scatter fresh seeds.",
+     "wrong": [
+      "A soaking rain wakes the seeds.",
+      "The plants come into bloom.",
+      "The seeds sprout in the soil."
+     ],
+     "explain": "After the rain, 'the plants sprout, bloom, and scatter fresh seeds,' in that order. Scattering seeds is the final step before the flowers vanish."
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "title": "The Stone That Spoke",
+   "genre": "history",
+   "text": "For more than a thousand years, no one on Earth could read the writing of ancient Egypt. The walls of temples and tombs were covered with hieroglyphs, small pictures of birds, eyes, snakes, and reeds, but their meaning had been forgotten. Many scholars assumed that each picture stood for a whole idea, and their guesses led nowhere.\n\nIn 1799, French soldiers rebuilding a fort near the Egyptian town of Rosetta pulled a dark slab of stone from an old wall. One face was crowded with carving in three bands. The top band was in hieroglyphs. The middle was in another Egyptian script used for everyday writing. The bottom was in ancient Greek, which scholars could read. The Greek text, a decree honoring a young king, ended by stating that the same message was to be set up in all three scripts.\n\nHere at last was a key. If the three texts matched, the Greek could unlock the others. Even so, the puzzle resisted solution for two decades. The English scientist Thomas Young showed that some hieroglyphs enclosed in oval rings spelled the sounds of a royal name, Ptolemy. A young French scholar, Jean-François Champollion, went further. He knew Coptic, a late form of the Egyptian language, and in 1822 he showed that hieroglyphs recorded sounds as well as ideas.\n\nWith that discovery, three thousand years of Egyptian history, long silent, could be read again.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how a carved stone helped unlock Egyptian writing",
+     "wrong": [
+      "how French soldiers built a fort in Egypt",
+      "why the ancient Egyptians honored their kings",
+      "how the Greek language spread into Egypt"
+     ],
+     "explain": "The passage moves from the lost meaning of hieroglyphs to the finding of the stone to the solution of 1822. The fort is only where the stone turned up."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the bottom band of carving on the stone was written in",
+     "correct": "ancient Greek",
+     "wrong": [
+      "sacred hieroglyphs",
+      "everyday Egyptian",
+      "spoken Coptic"
+     ],
+     "explain": "'The bottom was in ancient Greek, which scholars could read.' Hieroglyphs were at the top and the everyday script was in the middle."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Thomas Young showed that certain hieroglyphs in oval rings",
+     "correct": "spelled a royal name",
+     "wrong": [
+      "stood for whole ideas",
+      "were copied from Greek",
+      "marked the end of a text"
+     ],
+     "explain": "Young 'showed that some hieroglyphs enclosed in oval rings spelled the sounds of a royal name, Ptolemy.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that the stone was valuable to scholars mainly because it",
+     "correct": "repeated one message in a known language",
+     "wrong": [
+      "was older than any other carving in Egypt",
+      "described the whole life of a famous king",
+      "was carved from a rare and costly stone"
+     ],
+     "explain": "The stone was 'a key' because 'if the three texts matched, the Greek could unlock the others.' Its worth lay in the readable Greek copy."
+    },
+    {
+     "type": "inference",
+     "stem": "Champollion's knowledge of Coptic most likely helped him because it",
+     "correct": "suggested how Egyptian words had sounded",
+     "wrong": [
+      "was the language the French soldiers spoke",
+      "had been invented by Thomas Young himself",
+      "was carved on the back of the same stone"
+     ],
+     "explain": "Coptic is called 'a late form of the Egyptian language,' and his discovery was that hieroglyphs 'recorded sounds.' Knowing the sounds of Egyptian words let him test that."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"decree\" most nearly means",
+     "correct": "official order",
+     "wrong": [
+      "private letter",
+      "ancient poem",
+      "royal tomb"
+     ],
+     "explain": "The decree honored a king and stated that the message 'was to be set up in all three scripts,' so it was a public command, not a letter or a poem."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, which of these happened first?",
+     "correct": "Soldiers found the stone in a wall.",
+     "wrong": [
+      "Young identified a royal name.",
+      "Champollion explained the script.",
+      "Egyptian history was read again."
+     ],
+     "explain": "The stone was found in 1799. Young's and Champollion's work came during the 'two decades' that followed, and the history could be read only after 1822."
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "title": "When the Soil Blew Away",
+   "genre": "history",
+   "text": "For thousands of years, the southern Great Plains were covered with tough native grasses. Their dense roots held the soil in place through wind and drought alike. Then, in the 1910s and 1920s, wheat prices rose, rain was plentiful, and farmers arrived with new tractors. In a few years they plowed up millions of acres of grass to plant grain.\n\nIn 1931 the rains stopped. The wheat withered, and the bare fields lay exposed to the constant prairie wind. With no roots to anchor it, the dry topsoil simply lifted into the air. Dust storms called “black blizzards” rolled across Kansas, Oklahoma, Texas, and neighboring states, turning noon as dark as night. Dust drifted against barns like snow, buried fences, and sifted through the cracks of every house. On April 14, 1935, a day remembered as Black Sunday, one of the worst storms of all swept the region. Soon afterward a reporter gave the area a lasting name: the Dust Bowl.\n\nHundreds of thousands of people gave up their farms. Many loaded their belongings onto old cars and drove west to look for work.\n\nThose who stayed had to farm differently. Government experts taught them to plow along the curves of the land instead of in straight rows, to plant long lines of trees as windbreaks, and to return the most fragile fields to grass. When steady rain finally came back in 1939, the land began to heal, and the lessons were not forgotten.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "The Causes and Lessons of the Dust Bowl",
+     "wrong": [
+      "The Rise of Wheat Prices in America",
+      "The Journey West in Search of Work",
+      "The Invention of the Farm Tractor"
+     ],
+     "explain": "The passage explains why the soil blew away, what the storms were like, and how farming changed afterward. Wheat prices and the move west are single details."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the native grasses were important because",
+     "correct": "their roots held the soil",
+     "wrong": [
+      "their seeds fed the cattle",
+      "their shade cooled the land",
+      "their stalks caught the rain"
+     ],
+     "explain": "The first paragraph says 'Their dense roots held the soil in place through wind and drought alike.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, farmers were taught to plant long lines of trees in order to",
+     "correct": "block the wind",
+     "wrong": [
+      "sell the wood",
+      "bring the rain",
+      "mark the fields"
+     ],
+     "explain": "The experts taught farmers 'to plant long lines of trees as windbreaks,' that is, as barriers against the wind."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that the dust storms would have been far less severe if",
+     "correct": "the native grass had been left in place",
+     "wrong": [
+      "the farmers had owned more tractors",
+      "the price of wheat had risen higher",
+      "the families had moved west sooner"
+     ],
+     "explain": "The soil lifted because there were 'no roots to anchor it.' Grass roots had held it 'through wind and drought alike' for thousands of years."
+    },
+    {
+     "type": "inference",
+     "stem": "The statement that \"the lessons were not forgotten\" suggests that farmers on the Plains",
+     "correct": "kept using the new methods afterward",
+     "wrong": [
+      "went back to plowing in straight rows",
+      "stopped growing any wheat at all",
+      "blamed the experts for the drought"
+     ],
+     "explain": "The 'lessons' are the methods just listed: curved plowing, windbreaks, and grass. Not forgetting them means farmers went on using them after the rain returned."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"anchor\" most nearly means",
+     "correct": "hold down",
+     "wrong": [
+      "weigh out",
+      "dig up",
+      "dry out"
+     ],
+     "explain": "'With no roots to anchor it, the dry topsoil simply lifted into the air.' The roots had been what kept the soil in place."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, which event happened last?",
+     "correct": "Steady rain returned to the Plains.",
+     "wrong": [
+      "Black Sunday darkened the region.",
+      "Farmers plowed up the native grass.",
+      "A reporter named the Dust Bowl."
+     ],
+     "explain": "The grass was plowed in the 1910s and 1920s, Black Sunday came in 1935, and the name followed 'soon afterward.' Steady rain did not return until 1939."
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "title": "The Woman Who Planted Forests",
+   "genre": "biography-style",
+   "text": "Wangari Maathai was born in 1940 in the green highlands of Kenya. As a child she fetched water from a clear stream shaded by fig trees. She was a gifted student, and she won a scholarship to study biology in the United States.\n\nWhen she returned home, she found the countryside changed. Forests had been cleared for large plantations. Rural women told her that streams were drying up, that firewood was scarce, and that their soil was washing away in the rains. Maathai, who in 1971 became the first woman in East and Central Africa to earn a doctoral degree, saw that all of these troubles shared a single cause, and a single remedy: trees.\n\nIn 1977 she founded the Green Belt Movement. It paid village women a small sum for each seedling they planted and kept alive. Officials scoffed that untrained women could not grow forests; the women proved otherwise, planting trees around farms, schools, and churches. In time the movement planted tens of millions of trees across Kenya.\n\nMaathai did not stop with planting. She spoke out when powerful leaders tried to build on public parks and forests, and for this she was jailed more than once. She refused to be silenced. In 2004 she became the first African woman to receive the Nobel Peace Prize. Peace, she argued, depends on caring for the land that people share.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how Maathai used tree planting to help her country",
+     "wrong": [
+      "how Maathai became a professor in the United States",
+      "why the streams of Kenya are shaded by fig trees",
+      "how winners of the Nobel Peace Prize are chosen"
+     ],
+     "explain": "The passage follows Maathai from her schooling to the Green Belt Movement and its 'tens of millions of trees.' She studied in the United States but did not stay."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the Green Belt Movement paid village women for",
+     "correct": "each seedling kept alive",
+     "wrong": [
+      "each tree cut for firewood",
+      "each speech given in public",
+      "each stream cleared of mud"
+     ],
+     "explain": "The movement 'paid village women a small sum for each seedling they planted and kept alive.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Maathai was jailed because she",
+     "correct": "opposed building on public land",
+     "wrong": [
+      "planted trees without permission",
+      "left her post at the university",
+      "took money from village women"
+     ],
+     "explain": "'She spoke out when powerful leaders tried to build on public parks and forests, and for this she was jailed more than once.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that Maathai saw trees as a remedy because trees",
+     "correct": "help keep water and soil in place",
+     "wrong": [
+      "bring high prices at city markets",
+      "keep plantations from spreading",
+      "attract visitors from other lands"
+     ],
+     "explain": "After forests were cleared, streams dried up, firewood ran short, and soil washed away. If lost trees were the 'single cause,' planting trees would reverse the damage."
+    },
+    {
+     "type": "inference",
+     "stem": "The statement that \"the women proved otherwise\" suggests that the officials had",
+     "correct": "underestimated the women",
+     "wrong": [
+      "trained the women well",
+      "paid the women fairly",
+      "joined the women's work"
+     ],
+     "explain": "The officials said 'untrained women could not grow forests,' yet the women planted trees by the millions. The officials had judged them wrongly."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"scoffed\" most nearly means",
+     "correct": "sneered",
+     "wrong": [
+      "boasted",
+      "pleaded",
+      "agreed"
+     ],
+     "explain": "The officials 'scoffed that untrained women could not grow forests,' a remark that mocks the women and that the women then prove wrong."
+    },
+    {
+     "type": "tone",
+     "stem": "The author's attitude toward Maathai can best be described as",
+     "correct": "admiring",
+     "wrong": [
+      "amused",
+      "disapproving",
+      "fearful"
+     ],
+     "explain": "The author calls her 'a gifted student,' says 'She refused to be silenced,' and lists her achievements. Nothing in the passage criticizes or makes light of her."
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "title": "The Fossil Hunter of Lyme Regis",
+   "genre": "biography-style",
+   "text": "Mary Anning was born in 1799 in Lyme Regis, a small town on the southern coast of England. The cliffs there are made of soft, crumbling rock packed with the remains of creatures that swam in ancient seas. Mary's father, a cabinetmaker, taught her to find these “curiosities” and sell them to summer visitors. When he died, leaving the family in debt, fossil hunting became their living.\n\nThe best time to search was just after a winter storm, when waves and landslides had torn fresh rock from the cliffs. It was also the most dangerous time. Mary went out anyway, hammer in hand. When she was about twelve, she uncovered the skeleton of a creature that looked like a cross between a fish and a lizard. Her brother had found its skull the year before. It was an ichthyosaur, an ancient sea reptile, and the find caught the attention of scientists in London. In 1823 she discovered something stranger still: the first complete skeleton of a long-necked plesiosaur.\n\nMary had little schooling, yet she taught herself anatomy and could often identify a creature from a single bone. Scientists traveled to her shop to buy specimens and ask her opinion. Then they wrote papers that rarely mentioned her name. As a woman, she was not permitted to join the Geological Society of London.\n\nRecognition came slowly, and mostly after her death in 1847. Today her fossils fill museum halls, and she is honored as a pioneer of her science.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "a skilled fossil hunter who received little credit",
+     "wrong": [
+      "a dangerous storm that struck the English coast",
+      "a scientific society that studied sea reptiles",
+      "a family business that sold cabinets to visitors"
+     ],
+     "explain": "The passage tells of Mary Anning's discoveries and of papers 'that rarely mentioned her name.' Storms and the Geological Society are details of her story."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the best time to search for fossils was",
+     "correct": "just after a winter storm",
+     "wrong": [
+      "early on a summer morning",
+      "during the lowest spring tide",
+      "before the visitors arrived"
+     ],
+     "explain": "'The best time to search was just after a winter storm, when waves and landslides had torn fresh rock from the cliffs.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the creature Mary discovered in 1823 had",
+     "correct": "a long neck",
+     "wrong": [
+      "a fishlike tail",
+      "a pair of wings",
+      "a heavy shell"
+     ],
+     "explain": "In 1823 she found 'the first complete skeleton of a long-necked plesiosaur.'"
+    },
+    {
+     "type": "inference",
+     "stem": "Searching just after a storm was most likely dangerous because",
+     "correct": "more rock might fall from the cliffs",
+     "wrong": [
+      "visitors might crowd the narrow beach",
+      "rival hunters might take her fossils",
+      "scientists might arrive from London"
+     ],
+     "explain": "The cliffs are 'soft, crumbling rock,' and storms brought 'landslides.' Cliffs that had just given way could easily give way again."
+    },
+    {
+     "type": "inference",
+     "stem": "The fact that scientists traveled to Mary's shop to ask her opinion suggests that they",
+     "correct": "respected her expert knowledge",
+     "wrong": [
+      "doubted her honest dealings",
+      "wanted her in their society",
+      "planned to open rival shops"
+     ],
+     "explain": "People seek the opinion of someone who knows a subject well, and Mary 'could often identify a creature from a single bone.' Yet the society did not admit her."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"specimens\" most nearly means",
+     "correct": "samples",
+     "wrong": [
+      "tools",
+      "drawings",
+      "letters"
+     ],
+     "explain": "Scientists came 'to buy specimens' from a fossil hunter's shop, so the specimens are the fossils themselves: examples of ancient creatures."
+    },
+    {
+     "type": "sequence",
+     "stem": "According to the passage, which of these happened first?",
+     "correct": "Mary's brother found a strange skull.",
+     "wrong": [
+      "Mary uncovered an ichthyosaur skeleton.",
+      "Mary found a complete plesiosaur.",
+      "Mary was honored as a pioneer."
+     ],
+     "explain": "Her brother 'had found its skull the year before' Mary uncovered the skeleton. The plesiosaur came in 1823, and the honors mostly after 1847."
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "title": "No Difference",
+   "genre": "narrative",
+   "text": "Noor had been certain. For three weeks she had tested her classmates, asking half of them to memorize a list of twenty words in silence and the other half to memorize it with quiet piano music playing. Her poster already had a title in purple letters: MUSIC MAKES MEMORY STRONGER.\n\nThe night before the science fair, she added up the scores. The silent group averaged 11.4 words. The music group averaged 11.3. She added them again. The numbers did not budge.\n\nHer brother Samir looked over her shoulder. “Just drop the two worst kids from the music group,” he said. “Nobody checks.” It would have been easy. Two pencil strokes, and the poster would be right. Noor looked at the purple letters for a long while. Then she took a clean sheet of paper and wrote a new title: DOES MUSIC HELP MEMORY? NOT IN MY TEST.\n\nAt the fair, the projects on either side of hers had bubbling volcanoes and blinking lights. A judge with a clipboard stopped at her table, read the title, and raised her eyebrows. “Most students hide a result like this,” she said. “What do you think went wrong?”\n\n“I don't think anything went wrong,” Noor said slowly. “I think that's just the answer.”\n\nThe judge wrote for a long time. Noor could not see the words, but she saw the woman smile as she walked on.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about a girl who",
+     "correct": "reports a result she did not expect",
+     "wrong": [
+      "wins first prize at a science fair",
+      "proves that music improves memory",
+      "quarrels with her brother over a poster"
+     ],
+     "explain": "Noor 'had been certain' music would help, found that it did not, and changed her title to say so. No prize is mentioned, and she never argues with Samir."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the group that listened to music remembered an average of",
+     "correct": "11.3 words",
+     "wrong": [
+      "11.4 words",
+      "12.3 words",
+      "10.4 words"
+     ],
+     "explain": "'The silent group averaged 11.4 words. The music group averaged 11.3.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Samir suggested that Noor",
+     "correct": "leave out two low scores",
+     "wrong": [
+      "test two more classes",
+      "change the list of words",
+      "ask the judge for advice"
+     ],
+     "explain": "Samir said, 'Just drop the two worst kids from the music group,' which would raise that group's average."
+    },
+    {
+     "type": "inference",
+     "stem": "Noor most likely added the scores a second time because she",
+     "correct": "hoped she had made a mistake",
+     "wrong": [
+      "wanted to impress her brother",
+      "had lost her first sheet of sums",
+      "enjoyed working with numbers"
+     ],
+     "explain": "She 'had been certain' and had already lettered her title, so the result was unwelcome. Adding again was a hope that the first total was wrong."
+    },
+    {
+     "type": "inference",
+     "stem": "The judge's smile at the end of the passage suggests that she",
+     "correct": "approved of Noor's honesty",
+     "wrong": [
+      "preferred the volcano projects",
+      "doubted Noor's arithmetic",
+      "pitied Noor for her failure"
+     ],
+     "explain": "The judge noted that 'Most students hide a result like this,' heard Noor's calm answer, 'wrote for a long time,' and smiled. She was pleased by what she found."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"budge\" most nearly means",
+     "correct": "change",
+     "wrong": [
+      "agree",
+      "matter",
+      "appear"
+     ],
+     "explain": "Noor 'added them again,' but 'the numbers did not budge.' They came out exactly the same the second time."
+    },
+    {
+     "type": "tone",
+     "stem": "The author's attitude toward Noor can best be described as",
+     "correct": "quietly approving",
+     "wrong": [
+      "sharply critical",
+      "openly mocking",
+      "deeply sorrowful"
+     ],
+     "explain": "The story shows Noor resisting an easy cheat and ends with a judge's smile. It presents her choice as a good one without any loud praise."
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "title": "Forty Minutes from the Top",
+   "genre": "narrative",
+   "text": "The summit of Granite Peak was forty minutes away when the fog came in. Kenji watched it pour over the ridge like milk into a bowl, swallowing first the far trees and then the near ones.\n\nHis sister Mika stopped and studied the trail ahead, where the painted markers were already fading into gray. “We're going down,” she said.\n\n“Down?” Kenji's voice cracked. He had talked about this climb since March. He had carried his own water for four hours without one complaint. “We're almost there. I can practically see it.”\n\n“That's the problem. You can't.” Mika was nineteen and had climbed the peak six times. She did not sound angry, only settled, the way their mother sounded about bedtimes. “The top will be here in August. I'd like us to be, too.”\n\nKenji kicked a stone and said nothing for the first mile of the descent. The fog thickened behind them until the mountain disappeared entirely, as though someone had erased it. Twice Mika had to stop and hunt for a marker, and once she found it only after walking a slow circle. Kenji noticed. He also noticed that his sister, who must have wanted the summit too, never once looked back at it.\n\nAt the trailhead he finally spoke. “August,” he said.\n\n“August,” Mika agreed, and handed him the last of the chocolate.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "A Sensible Retreat",
+     "wrong": [
+      "Lost on the Summit",
+      "The Sixth Ascent",
+      "A Summer Storm"
+     ],
+     "explain": "Mika wisely turns back when fog hides the trail, and Kenji comes to accept it. They never reach the summit, and there is fog but no storm."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, when the fog came in, the summit was",
+     "correct": "forty minutes away",
+     "wrong": [
+      "four hours away",
+      "one mile away",
+      "already in view"
+     ],
+     "explain": "The first sentence says the summit 'was forty minutes away when the fog came in.' Four hours is how long Kenji had carried his water."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, on the way down Mika had to",
+     "correct": "search for trail markers",
+     "wrong": [
+      "carry Kenji's water",
+      "stop to rest her legs",
+      "call out for help"
+     ],
+     "explain": "'Twice Mika had to stop and hunt for a marker, and once she found it only after walking a slow circle.'"
+    },
+    {
+     "type": "inference",
+     "stem": "When Mika says, \"I'd like us to be, too,\" she most likely means that she",
+     "correct": "thinks going on would be dangerous",
+     "wrong": [
+      "plans to move away before August",
+      "thinks Kenji is too tired to climb",
+      "wants to climb the peak by herself"
+     ],
+     "explain": "She has just said the top 'will be here in August.' Wanting the two of them to 'be here' too means she wants them to come through safely."
+    },
+    {
+     "type": "inference",
+     "stem": "Kenji's single word at the trailhead suggests that he",
+     "correct": "accepts his sister's decision",
+     "wrong": [
+      "has decided never to hike again",
+      "plans to climb alone next time",
+      "blames his sister for the fog"
+     ],
+     "explain": "After watching Mika struggle to find the markers, he repeats her own word, 'August,' agreeing to come back then. She answers by sharing her chocolate."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"settled\" most nearly means",
+     "correct": "firmly decided",
+     "wrong": [
+      "gently amused",
+      "fully rested",
+      "deeply worried"
+     ],
+     "explain": "Mika sounded 'settled, the way their mother sounded about bedtimes.' A parent's voice about bedtime is calm and not open to argument."
+    },
+    {
+     "type": "tone",
+     "stem": "Over the course of the passage, Kenji's mood changes from",
+     "correct": "disappointment to acceptance",
+     "wrong": [
+      "fear to anger",
+      "boredom to excitement",
+      "pride to shame"
+     ],
+     "explain": "At first his 'voice cracked' and he 'kicked a stone and said nothing.' By the trailhead he calmly says 'August,' agreeing to try again."
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "title": "The Rematch",
+   "genre": "narrative",
+   "text": "For as long as Amara could remember, she had beaten her grandfather at checkers. Every Sunday he set up the board on the porch, and every Sunday, after a good deal of sighing and chin-rubbing, he lost.\n\nThe summer she turned thirteen, she finally noticed how. He would slide a piece directly into the path of her jump, then slap his forehead as if a bee had stung him. He had been doing it, she realized, for eight years.\n\n“Grandpa,” she said the next Sunday, “play me for real.”\n\nHe looked at her over his glasses. “You're sure? It's a different game.”\n\n“I'm sure.”\n\nIt was a different game. He took four of her pieces before she had moved six times. He did not sigh or rub his chin; he sat perfectly still, and his hand moved only when it was certain. The first game lasted five minutes. So did the second. By the fifth, Amara's ears were hot, and she had stopped talking altogether.\n\nIn the sixth game, she saw a trap one move before it closed and stepped around it. Later she cornered one of his kings and captured it. She still lost. But her grandfather sat back and looked at the board for a moment as though it had surprised him.\n\n“There you are,” he said quietly. “I've been waiting to meet you.”\n\nAmara set up the pieces again.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about a girl who",
+     "correct": "chooses a real challenge over easy wins",
+     "wrong": [
+      "teaches her grandfather a new board game",
+      "finally defeats a champion at checkers",
+      "catches her grandfather breaking the rules"
+     ],
+     "explain": "Amara asks her grandfather to 'play me for real,' loses six games, and sets up the board again. She never wins, and he broke no rules by losing on purpose."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, Amara's grandfather used to lose by",
+     "correct": "moving pieces where she could jump them",
+     "wrong": [
+      "forgetting whose turn it was to move",
+      "leaving the board before the game ended",
+      "letting her take two turns in a row"
+     ],
+     "explain": "'He would slide a piece directly into the path of her jump, then slap his forehead' as though it had been an accident."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, in the sixth game Amara",
+     "correct": "captured one of his kings",
+     "wrong": [
+      "won for the first time",
+      "took four of his pieces",
+      "quit before the end"
+     ],
+     "explain": "'Later she cornered one of his kings and captured it. She still lost.' It was her grandfather who took four pieces, in the first real game."
+    },
+    {
+     "type": "inference",
+     "stem": "When the grandfather says, \"I've been waiting to meet you,\" he most likely means that he",
+     "correct": "is glad to see what she can really do",
+     "wrong": [
+      "has forgotten who his granddaughter is",
+      "wishes that she would visit more often",
+      "is sorry that he beat her so many times"
+     ],
+     "explain": "He says it just after her play makes him look at the board 'as though it had surprised him.' He is greeting the real player she has started to become."
+    },
+    {
+     "type": "inference",
+     "stem": "The last sentence of the passage suggests that Amara",
+     "correct": "wants to keep getting better",
+     "wrong": [
+      "hopes he will go easy again",
+      "thinks the last game was unfair",
+      "has decided to give up soon"
+     ],
+     "explain": "After six losses she 'set up the pieces again' without being asked. She wants another real game, not a return to the easy ones."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"cornered\" most nearly means",
+     "correct": "trapped",
+     "wrong": [
+      "crowned",
+      "traded",
+      "guarded"
+     ],
+     "explain": "She 'cornered one of his kings and captured it.' A piece must be left with no escape before it can be captured."
+    },
+    {
+     "type": "tone",
+     "stem": "The tone of the passage can best be described as",
+     "correct": "affectionate",
+     "wrong": [
+      "resentful",
+      "mournful",
+      "scornful"
+     ],
+     "explain": "The grandfather's forehead-slapping, his eight years of kindly losing, and his quiet 'There you are' are all described with warmth."
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "title": "Called to Serve",
+   "genre": "social studies",
+   "text": "In many countries, a judge alone decides whether a person accused of a crime is guilty. In the United States, an accused person has the right to have that decision made by a jury: a group of ordinary citizens with no special legal training.\n\nJurors are not volunteers. Courts draw names at random from public lists, such as lists of registered voters and licensed drivers, and send each person a summons, an official order to appear. At the courthouse, the judge and the lawyers for both sides question the candidates. Anyone who knows the people involved, or who has already formed an opinion about the case, is excused. The aim is a jury that is impartial.\n\nDuring the trial, jurors listen. They hear witnesses, examine evidence, and are told by the judge what the law requires. They may not look up the case on their own or discuss it with friends. Afterward they meet in a private room to deliberate. In a criminal trial, the accused is presumed innocent, and the jury may convict only if every member is convinced of guilt beyond a reasonable doubt.\n\nServing can be inconvenient. Jurors miss work and receive only modest pay. Yet the system rests on a powerful idea: that a person's freedom should not be taken away by the government alone, but only with the agreement of fellow citizens.",
+   "questions": [
+    {
+     "type": "best title",
+     "stem": "The best title for this passage is",
+     "correct": "How Juries Are Chosen and What They Do",
+     "wrong": [
+      "Why Judges Decide Most Trials Alone",
+      "How Lawyers Prepare Their Witnesses",
+      "What Happens after a Guilty Verdict"
+     ],
+     "explain": "The second paragraph explains how jurors are selected, and the third explains their work during and after a trial. The passage says nothing about what follows a verdict."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, a summons is",
+     "correct": "an official order to appear",
+     "wrong": [
+      "a list of registered voters",
+      "a question asked by a lawyer",
+      "a private room for the jurors"
+     ],
+     "explain": "The passage defines the word directly: courts 'send each person a summons, an official order to appear.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, a candidate is excused from a jury if he or she",
+     "correct": "knows the people involved",
+     "wrong": [
+      "has served on a jury before",
+      "has no training in the law",
+      "is a registered voter"
+     ],
+     "explain": "'Anyone who knows the people involved, or who has already formed an opinion about the case, is excused.' Jurors are expected to have no legal training."
+    },
+    {
+     "type": "inference",
+     "stem": "Jurors are most likely forbidden to look up the case on their own so that",
+     "correct": "they judge only what the trial presents",
+     "wrong": [
+      "the trial will come to an end sooner",
+      "the lawyers can ask fewer questions",
+      "they will not miss any extra work"
+     ],
+     "explain": "The aim is an 'impartial' jury that hears witnesses and examines evidence in court. Outside information could sway jurors with facts neither side could answer."
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that if one juror in a criminal trial is not convinced of guilt, the jury",
+     "correct": "cannot convict the accused",
+     "wrong": [
+      "must convict the accused",
+      "may question the witnesses",
+      "must excuse that juror"
+     ],
+     "explain": "The jury 'may convict only if every member is convinced of guilt beyond a reasonable doubt,' so a single unconvinced juror prevents a conviction."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"impartial\" most nearly means",
+     "correct": "fair to both sides",
+     "wrong": [
+      "chosen by chance",
+      "trained in the law",
+      "quick to decide"
+     ],
+     "explain": "People who know those involved or have 'already formed an opinion' are excused. What remains is a jury that favors neither side."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely includes the last paragraph to",
+     "correct": "explain why jury service is worth its cost",
+     "wrong": [
+      "complain that jurors are paid too little",
+      "describe how a verdict is announced",
+      "suggest that judges should replace juries"
+     ],
+     "explain": "The paragraph admits that serving 'can be inconvenient' and then turns with 'Yet' to the 'powerful idea' behind the system."
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "title": "Money That Grows",
+   "genre": "social studies",
+   "text": "Imagine that you put one hundred dollars in a savings account and leave it alone. The bank does not simply store your money; it lends it to other customers, and in return it pays you a fee called interest. If the rate is five percent a year, you will have $105 after twelve months.\n\nThe second year is where things get interesting. The bank now pays five percent on $105, not on your original $100. You earn $5.25 instead of $5.00. In the third year you earn a little more again. This process, in which interest is paid on earlier interest, is called compounding.\n\nAt first the difference seems trivial. A quarter is not much of a reward. But compounding is patient, and its effects build. At five percent, money left untouched doubles in about fourteen years and doubles again in the next fourteen. A hundred dollars saved by a fourteen-year-old would be roughly eight hundred dollars by the time that person turned fifty-six, without a single additional deposit.\n\nThe same arithmetic can work against you. When a person borrows money, the lender charges interest, often at a much higher rate. Unpaid interest is added to the debt, and soon the borrower owes interest on interest. The lesson is the same in both directions: time is the most powerful ingredient. Savers should start early, and borrowers should repay quickly.",
+   "questions": [
+    {
+     "type": "main idea",
+     "stem": "The passage is mainly about",
+     "correct": "how compounding makes savings and debts grow",
+     "wrong": [
+      "how banks decide which customers get loans",
+      "why borrowing is wiser than saving money",
+      "how to open a first savings account"
+     ],
+     "explain": "The passage defines compounding, shows its effect on savings over time, and then shows that 'the same arithmetic' enlarges a debt."
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, the interest earned in the second year is",
+     "correct": "$5.25",
+     "wrong": [
+      "$5.00",
+      "$5.50",
+      "$10.25"
+     ],
+     "explain": "In the second year the bank pays five percent on $105, so 'You earn $5.25 instead of $5.00.'"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, money left untouched at five percent doubles in about",
+     "correct": "fourteen years",
+     "wrong": [
+      "five years",
+      "twenty years",
+      "fifty-six years"
+     ],
+     "explain": "'At five percent, money left untouched doubles in about fourteen years and doubles again in the next fourteen.'"
+    },
+    {
+     "type": "inference",
+     "stem": "It can be inferred that, of two people who deposit the same amount at the same rate, the one who ends with more will be the one who",
+     "correct": "leaves the money in longer",
+     "wrong": [
+      "checks the balance more often",
+      "takes out the interest each year",
+      "uses the larger of two banks"
+     ],
+     "explain": "The passage says 'time is the most powerful ingredient' and that savers 'should start early.' Interest taken out each year could not earn interest itself."
+    },
+    {
+     "type": "inference",
+     "stem": "The passage suggests that a borrower who repays a debt quickly will",
+     "correct": "pay less interest in total",
+     "wrong": [
+      "be charged a higher rate",
+      "earn interest from the lender",
+      "owe interest on interest"
+     ],
+     "explain": "Unpaid interest 'is added to the debt,' and time makes it grow. Repaying quickly gives the debt less time to compound, so less interest is owed."
+    },
+    {
+     "type": "vocabulary in context",
+     "stem": "As used in the passage, the word \"trivial\" most nearly means",
+     "correct": "unimportant",
+     "wrong": [
+      "unfair",
+      "unexpected",
+      "unlimited"
+     ],
+     "explain": "The next sentence explains the word: 'A quarter is not much of a reward.' The early difference seems too small to matter."
+    },
+    {
+     "type": "author's purpose",
+     "stem": "The author most likely mentions a fourteen-year-old in order to",
+     "correct": "show how much early savings can grow",
+     "wrong": [
+      "prove that teenagers spend too much",
+      "explain how banks choose their rates",
+      "warn that young people cannot borrow"
+     ],
+     "explain": "The example turns one hundred dollars into 'roughly eight hundred' over forty-two years, which supports the advice that 'Savers should start early.'"
+    }
+   ]
+  }
+ ]
 }

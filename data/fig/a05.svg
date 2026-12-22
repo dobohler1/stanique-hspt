@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="420" height="300" fill="white"/>
+<circle cx="210" cy="150" r="110" fill="none" stroke="black" stroke-width="2"/>
+<line x1="100" y1="150" x2="320" y2="150" stroke="black" stroke-width="2"/>
+<line x1="210" y1="150" x2="265.0" y2="54.7" stroke="black" stroke-width="2"/>
+<circle cx="210" cy="150" r="4" fill="black"/>
+<text x="206" y="174" font-size="18" text-anchor="middle" fill="black">O</text>
+<text x="277.0" y="46.7" font-size="18" text-anchor="middle" fill="black">A</text>
+<text x="84" y="156" font-size="18" text-anchor="middle" fill="black">B</text>
+<text x="336" y="156" font-size="18" text-anchor="middle" fill="black">C</text>
+</svg>
