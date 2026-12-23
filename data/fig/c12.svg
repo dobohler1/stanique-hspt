@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="330" viewBox="0 0 420 330" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="420" height="330" fill="white"/>
+<circle cx="210" cy="165" r="125" fill="none" stroke="black" stroke-width="2.5"/>
+<line x1="210.0" y1="165.0" x2="210.0" y2="40.0" stroke="black" stroke-width="2" />
+<text x="243.7" y="91.7" font-size="24" text-anchor="middle" fill="black" >1</text>
+<line x1="210.0" y1="165.0" x2="298.4" y2="76.6" stroke="black" stroke-width="2" />
+<text x="291.3" y="139.3" font-size="24" text-anchor="middle" fill="black" >6</text>
+<line x1="210.0" y1="165.0" x2="335.0" y2="165.0" stroke="black" stroke-width="2" />
+<text x="291.3" y="206.7" font-size="24" text-anchor="middle" fill="black" >3</text>
+<line x1="210.0" y1="165.0" x2="298.4" y2="253.4" stroke="black" stroke-width="2" />
+<text x="243.7" y="254.3" font-size="24" text-anchor="middle" fill="black" >8</text>
+<line x1="210.0" y1="165.0" x2="210.0" y2="290.0" stroke="black" stroke-width="2" />
+<text x="176.3" y="254.3" font-size="24" text-anchor="middle" fill="black" >5</text>
+<line x1="210.0" y1="165.0" x2="121.6" y2="253.4" stroke="black" stroke-width="2" />
+<text x="128.7" y="206.7" font-size="24" text-anchor="middle" fill="black" >2</text>
+<line x1="210.0" y1="165.0" x2="85.0" y2="165.0" stroke="black" stroke-width="2" />
+<text x="128.7" y="139.3" font-size="24" text-anchor="middle" fill="black" >7</text>
+<line x1="210.0" y1="165.0" x2="121.6" y2="76.6" stroke="black" stroke-width="2" />
+<text x="176.3" y="91.7" font-size="24" text-anchor="middle" fill="black" >4</text>
+<line x1="210.0" y1="165.0" x2="186.3" y2="107.7" stroke="black" stroke-width="4" />
+<polygon points="180.9,94.8 178.0,111.2 194.6,104.3" fill="black"/>
+<circle cx="210" cy="165" r="7" fill="black"/>
+</svg>

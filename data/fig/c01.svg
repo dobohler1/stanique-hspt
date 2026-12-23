@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="Helvetica, Arial, sans-serif">
+<rect width="420" height="190" fill="white"/>
+<path d="M75.00,80.00 L75.00,22.00 A58,58 0 0 1 133.00,80.00 Z" fill="#808080"/>
+<path d="M75.00,80.00 L133.00,80.00 A58,58 0 0 1 75.00,138.00 Z" fill="#808080"/>
+<path d="M75.00,80.00 L17.00,80.00 A58,58 0 0 1 75.00,22.00 Z" fill="#808080"/>
+<circle cx="75" cy="80" r="58" fill="none" stroke="black" stroke-width="1.5"/>
+<line x1="75" y1="80" x2="75.00" y2="22.00" stroke="black" stroke-width="1.5"/>
+<line x1="75" y1="80" x2="133.00" y2="80.00" stroke="black" stroke-width="1.5"/>
+<line x1="75" y1="80" x2="75.00" y2="138.00" stroke="black" stroke-width="1.5"/>
+<line x1="75" y1="80" x2="17.00" y2="80.00" stroke="black" stroke-width="1.5"/>
+<text x="75.0" y="170.0" font-size="18" text-anchor="middle" font-weight="normal" fill="black">(a)</text>
+<path d="M210.00,80.00 L210.00,22.00 A58,58 0 0 1 251.01,38.99 Z" fill="#808080"/>
+<path d="M210.00,80.00 L251.01,38.99 A58,58 0 0 1 268.00,80.00 Z" fill="#808080"/>
+<path d="M210.00,80.00 L251.01,121.01 A58,58 0 0 1 210.00,138.00 Z" fill="#808080"/>
+<path d="M210.00,80.00 L210.00,138.00 A58,58 0 0 1 168.99,121.01 Z" fill="#808080"/>
+<path d="M210.00,80.00 L152.00,80.00 A58,58 0 0 1 168.99,38.99 Z" fill="#808080"/>
+<circle cx="210" cy="80" r="58" fill="none" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="210.00" y2="22.00" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="251.01" y2="38.99" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="268.00" y2="80.00" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="251.01" y2="121.01" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="210.00" y2="138.00" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="168.99" y2="121.01" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="152.00" y2="80.00" stroke="black" stroke-width="1.5"/>
+<line x1="210" y1="80" x2="168.99" y2="38.99" stroke="black" stroke-width="1.5"/>
+<text x="210.0" y="170.0" font-size="18" text-anchor="middle" font-weight="normal" fill="black">(b)</text>
+<path d="M345.00,80.00 L345.00,22.00 A58,58 0 0 1 395.23,51.00 Z" fill="#808080"/>
+<path d="M345.00,80.00 L395.23,109.00 A58,58 0 0 1 345.00,138.00 Z" fill="#808080"/>
+<path d="M345.00,80.00 L345.00,138.00 A58,58 0 0 1 294.77,109.00 Z" fill="#808080"/>
+<path d="M345.00,80.00 L294.77,51.00 A58,58 0 0 1 345.00,22.00 Z" fill="#808080"/>
+<circle cx="345" cy="80" r="58" fill="none" stroke="black" stroke-width="1.5"/>
+<line x1="345" y1="80" x2="345.00" y2="22.00" stroke="black" stroke-width="1.5"/>
+<line x1="345" y1="80" x2="395.23" y2="51.00" stroke="black" stroke-width="1.5"/>
+<line x1="345" y1="80" x2="395.23" y2="109.00" stroke="black" stroke-width="1.5"/>
+<line x1="345" y1="80" x2="345.00" y2="138.00" stroke="black" stroke-width="1.5"/>
+<line x1="345" y1="80" x2="294.77" y2="109.00" stroke="black" stroke-width="1.5"/>
+<line x1="345" y1="80" x2="294.77" y2="51.00" stroke="black" stroke-width="1.5"/>
+<text x="345.0" y="170.0" font-size="18" text-anchor="middle" font-weight="normal" fill="black">(c)</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="Helvetica, Arial, sans-serif">
+<rect width="420" height="190" fill="white"/>
+<polygon points="130.00,85.00 102.50,132.63 47.50,132.63 20.00,85.00 47.50,37.37 102.50,37.37" fill="none" stroke="black" stroke-width="2.5"/>
+<text x="75.0" y="152.6" font-size="16" text-anchor="middle" font-weight="normal" fill="black">4 cm</text>
+<text x="75.0" y="180.6" font-size="18" text-anchor="middle" font-weight="normal" fill="black">(a)</text>
+<polygon points="253.84,128.84 166.16,128.84 166.16,41.16 253.84,41.16" fill="none" stroke="black" stroke-width="2.5"/>
+<text x="210.0" y="148.8" font-size="16" text-anchor="middle" font-weight="normal" fill="black">6 cm</text>
+<text x="210.0" y="176.8" font-size="18" text-anchor="middle" font-weight="normal" fill="black">(b)</text>
+<polygon points="345.00,30.00 397.31,68.00 377.33,129.50 312.67,129.50 292.69,68.00" fill="none" stroke="black" stroke-width="2.5"/>
+<text x="345.0" y="149.5" font-size="16" text-anchor="middle" font-weight="normal" fill="black">5 cm</text>
+<text x="345.0" y="177.5" font-size="18" text-anchor="middle" font-weight="normal" fill="black">(c)</text>
+</svg>

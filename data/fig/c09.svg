@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="275" viewBox="0 0 420 275" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="420" height="275" fill="white"/>
+<polygon points="60,230 340,230 240,50" fill="none" stroke="black" stroke-width="2.5"/>
+<line x1="240.0" y1="50.0" x2="240.0" y2="230.0" stroke="black" stroke-width="1.5" stroke-dasharray="6,5"/>
+<polyline points="240,216 254,216 254,230" fill="none" stroke="black" stroke-width="1.5"/>
+<text x="226.0" y="150.0" font-size="18" text-anchor="middle" fill="black" >9</text>
+<text x="200.0" y="256.0" font-size="18" text-anchor="middle" fill="black" >14</text>
+</svg>
