@@ -146,3 +146,19 @@ details.diag summary { cursor: pointer; }
 .ptest { border-top: 1px solid var(--rule); padding: .55rem 0; } .ptest summary { cursor: pointer; display: flex; justify-content: space-between; gap: 1rem; }
 .ptest summary span { color: var(--muted); font-size: .9rem; } .ptest .steps { margin-top: .4rem; }
 .rt { border-top: 1.5px solid currentColor; padding: 0 .1em; }
+
+/* moving around a section, and time away from the page */
+.navrow { display: flex; gap: .6rem; margin-top: 1rem; flex-wrap: wrap; }
+.navrow .primary { flex: 1 1 9rem; } .navrow .ghost { flex: 0 1 auto; }
+.navrow button:disabled { opacity: .4; }
+.ghost.on { border-color: var(--accent); background: var(--soft); }
+.qmap { margin-top: 1rem; }
+.qgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.4rem, 1fr)); gap: .35rem; margin: .7rem 0 .4rem; }
+.qdot { display: inline-grid; place-items: center; min-width: 2.2rem; height: 2.2rem; padding: 0; border-radius: 8px; border: 2px solid var(--rule); background: var(--card); color: var(--muted); font-size: .82rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.qdot.ans { background: var(--soft); border-color: var(--accent); color: var(--ink); }
+.qdot.flag { border-style: dashed; border-color: var(--bad); color: var(--bad); }
+.qdot.cur { outline: 2px solid var(--ink); outline-offset: 1px; }
+.legend .qdot { min-width: 1.5rem; height: 1.5rem; font-size: .7rem; margin: 0 .25rem 0 .6rem; vertical-align: middle; }
+.legend .qdot:first-child { margin-left: 0; }
+.awaynote { margin: .6rem 0 0; padding: .6rem .8rem; border-radius: 10px; border: 1px solid var(--bad); background: color-mix(in srgb, var(--bad) 12%, transparent); font-size: .92rem; font-weight: 600; }
+.awayline { color: var(--bad); font-size: .92rem; }

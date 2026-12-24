@@ -264,3 +264,13 @@ test('each fixed practice test is full length with valid items', () => {
     assert.equal(s.blocks[0].items.length, 64); assert.equal(s.blocks[0].seconds, 45 * 60);
   }
 });
+
+test('a question that was visited but left blank counts as unanswered and wrong', async () => {
+  const s = buildSession('diag:quant', 'nav-test', { ...data, diag: load('diagnostic') }, []);
+  const items = s.blocks[0].items, answers = {};
+  items.forEach((it, i) => { answers[it.id] = i < 3 ? { pick: null, ms: 900 } : { pick: it.answer, ms: 1000 }; });
+  const r = score(s, answers, 600);
+  assert.equal(r.unanswered, 3);
+  assert.equal(r.correct, items.length - 3);
+  assert.equal(r.misses.filter((m) => m.pick == null).length, 3);
+});

@@ -32,7 +32,7 @@ let authNote = '';
 
 async function boot() {
   try {
-    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=7`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
+    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=8`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
     data = { verbal, language, reading, diag, forms: tests.forms || [] };
   } catch (e) {
     $app.innerHTML = '<main class="wrap"><h1>Something did not load</h1><p>Check your connection and refresh the page.</p></main>';
@@ -302,7 +302,7 @@ function intro(kind, seed) {
   const tip = kind.startsWith('drill:') && SKILLS[kind.slice(6)] ? `<p class="why">${esc(SKILLS[kind.slice(6)].tip)}</p>` : '';
   $app.innerHTML = `<main class="wrap narrow"><h1>${esc(title)}</h1>
     <section class="card"><p class="lead">${n} questions · ${mins(total)}</p>${tip}
-    <ul class="list"><li>The clock starts when you press Begin and does not pause.</li><li>Answer every question. There is no penalty for a wrong guess.</li><li>You can change an answer until you press Next.</li>
+    <ul class="list"><li>The clock starts when you press Begin and does not pause.</li><li>Answer every question. There is no penalty for a wrong guess.</li><li>You can go back and change any answer in this section until you finish it or time runs out.</li><li>Stay on this page. Leaving it is recorded, and the clock keeps running.</li>
     ${session.blocks.length > 1 ? '<li>Each section has its own time limit, like the real test.</li>' : ''}</ul>
     <div class="row"><button class="primary big" id="go">Begin</button><button class="ghost" data-act="home">Not now</button></div></section></main>`;
   document.getElementById('go').addEventListener('click', () => begin(session));
@@ -310,12 +310,12 @@ function intro(kind, seed) {
 }
 
 function begin(session) {
-  run = { session, bi: 0, qi: 0, answers: {}, started: Date.now(), used: 0, deadline: 0, qStart: 0, pick: null };
+  run = { session, bi: 0, qi: 0, answers: {}, flags: {}, away: { n: 0, ms: 0 }, awayAt: null, started: Date.now(), used: 0, deadline: 0, qStart: 0, pick: null };
   startBlock();
 }
 
 function persistRun() {
-  state.run = { kind: run.session.kind, seed: run.session.seed, only: run.session.only, seen: state.seen, bi: run.bi, qi: run.qi, answers: run.answers, deadline: run.deadline, used: run.used, blockStarted: run.blockStarted };
+  state.run = { kind: run.session.kind, seed: run.session.seed, only: run.session.only, seen: state.seen, bi: run.bi, qi: run.qi, answers: run.answers, flags: run.flags, away: run.away, awayAt: run.awayAt, deadline: run.deadline, used: run.used, blockStarted: run.blockStarted };
   save(state);
 }
 
@@ -323,9 +323,14 @@ function resume() {
   const r = state.run;
   try {
     const session = buildSession(r.kind, r.seed, data, r.seen, r.only || null);
-    run = { session, bi: r.bi, qi: r.qi, answers: r.answers || {}, used: r.used || 0, deadline: r.deadline, blockStarted: r.blockStarted, qStart: Date.now(), pick: null };
+    run = { session, bi: r.bi, qi: r.qi, answers: r.answers || {}, flags: r.flags || {}, away: r.away || { n: 0, ms: 0 }, awayAt: r.awayAt || null, used: r.used || 0, deadline: r.deadline, blockStarted: r.blockStarted, qStart: Date.now(), pick: null };
+    // The page was closed or reloaded mid-section: that counts as time away, up to the end of the clock.
+    const gone = run.awayAt ? Math.min(Date.now(), run.deadline) - run.awayAt : 0;
+    run.awayAt = null;
+    if (gone >= AWAY_MIN_MS) { run.away.n++; run.away.ms += gone; }
     if (Date.now() >= run.deadline) return endBlock(true);
     startTicker(); question();
+    if (gone >= AWAY_MIN_MS) awayNote(gone);
   } catch (e) { state.run = null; save(state); home(); }
 }
 
@@ -348,41 +353,127 @@ function startTicker() {
 }
 function stopTicker() { if (ticker) { clearInterval(ticker); ticker = null; } }
 
+// Within a section you can move freely, as on paper: back, forward, or straight to any question.
+const curItem = () => run.session.blocks[run.bi].items[run.qi];
+function leaveQuestion() {
+  if (run.onReview) return;
+  const a = (run.answers[curItem().id] ||= { pick: null, ms: 0 });
+  a.ms = (a.ms || 0) + (Date.now() - run.qStart); run.qStart = Date.now();
+}
+const answeredIn = (b) => b.items.filter((x) => run.answers[x.id] && run.answers[x.id].pick != null).length;
+const qMap = (b) => `<div class="qgrid">${b.items.map((x, i) => { const a = run.answers[x.id]; return `<button class="qdot${a && a.pick != null ? ' ans' : ''}${run.flags[x.id] ? ' flag' : ''}${!run.onReview && i === run.qi ? ' cur' : ''}" data-q="${i}" aria-label="Question ${i + 1}">${i + 1}</button>`; }).join('')}</div>
+  <p class="fine legend"><span class="qdot ans">1</span> answered <span class="qdot">2</span> blank <span class="qdot flag">3</span> marked</p>`;
+const sessionBar = (b, name, mid, left) => `<header class="sbar"><span class="sec">${esc(name)}</span><span class="qn">${mid}</span><span id="clock" class="clock ${left <= 60 ? 'low' : ''}">${clock(left)}</span></header>`;
+
 function question() {
   const b = run.session.blocks[run.bi], it = b.items[run.qi];
-  run.qStart = Date.now(); run.pick = null;
+  run.onReview = false; run.qStart = Date.now();
+  const prev = run.answers[it.id]; run.pick = prev ? prev.pick : null;
   const passage = passageOf(it.passage);
   const left = (run.deadline - Date.now()) / 1000;
   const secName = SECTION[it.section] ? SECTION[it.section].name : b.name;
+  const last = run.qi === b.items.length - 1;
   $app.innerHTML = `<main class="wrap session">
-    <header class="sbar"><span class="sec">${esc(secName)}</span><span class="qn">${run.qi + 1} of ${b.items.length}</span><span id="clock" class="clock ${left <= 60 ? 'low' : ''}">${clock(left)}</span></header>
-    <div class="track"><div class="q" style="width:${(100 * run.qi) / b.items.length}%"></div></div>
+    ${sessionBar(b, secName, `${run.qi + 1} of ${b.items.length}`, left)}
+    <div class="track"><div class="q" style="width:${(100 * answeredIn(b)) / b.items.length}%"></div></div>
     <div class="track time"><div id="timebar" style="width:${Math.max(0, 100 - (100 * left) / b.seconds)}%"></div></div>
     ${passage ? `<article class="passage">${passage.title ? `<h4>${esc(passage.title)}</h4>` : ''}${passageBody(passage)}</article>` : ''}
     <section class="qcard"><div class="stemwrap">${stemHtml(it)}</div>
-      <div class="choices">${it.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="letter">${LETTERS[i]}</span><span>${choiceHtml(it, c)}</span></button>`).join('')}</div>
-      <button class="primary big" id="next" disabled>${run.qi === b.items.length - 1 ? 'Finish' : 'Next'}</button></section>
+      <div class="choices">${it.choices.map((c, i) => `<button class="choice${i === run.pick ? ' sel' : ''}" data-i="${i}"><span class="letter">${LETTERS[i]}</span><span>${choiceHtml(it, c)}</span></button>`).join('')}</div>
+      <div class="navrow"><button class="ghost" id="back" ${run.qi === 0 ? 'disabled' : ''}>Back</button>
+        <button class="ghost${run.flags[it.id] ? ' on' : ''}" id="flag">${run.flags[it.id] ? 'Marked' : 'Mark for review'}</button>
+        <button class="primary" id="next">${last ? 'Review answers' : 'Next'}</button></div>
+      <details class="qmap" ${run.mapOpen ? 'open' : ''}><summary>All questions: ${answeredIn(b)} of ${b.items.length} answered</summary>${qMap(b)}</details></section>
   </main>`;
   window.scrollTo(0, 0);
   $app.querySelectorAll('.choice').forEach((el) => el.addEventListener('click', () => choose(+el.dataset.i)));
   document.getElementById('next').addEventListener('click', next);
+  document.getElementById('back').addEventListener('click', () => goTo(run.qi - 1));
+  document.getElementById('flag').addEventListener('click', toggleFlag);
+  $app.querySelector('.qmap').addEventListener('toggle', (e) => { run.mapOpen = e.target.open; });
+  $app.querySelectorAll('.qgrid .qdot').forEach((el) => el.addEventListener('click', () => goTo(+el.dataset.q)));
 }
 
+// A pick is saved the moment it is made, so nothing is lost if time runs out on this question.
 function choose(i) {
+  const it = curItem();
   run.pick = i;
+  run.answers[it.id] = { pick: i, ms: (run.answers[it.id] && run.answers[it.id].ms) || 0 };
+  persistRun();
   $app.querySelectorAll('.choice').forEach((el) => el.classList.toggle('sel', +el.dataset.i === i));
-  document.getElementById('next').disabled = false;
+  const dot = $app.querySelector(`.qgrid .qdot[data-q="${run.qi}"]`); if (dot) dot.classList.add('ans');
+}
+
+function toggleFlag() {
+  const it = curItem();
+  if (run.flags[it.id]) delete run.flags[it.id]; else run.flags[it.id] = 1;
+  persistRun();
+  const el = document.getElementById('flag'); el.classList.toggle('on', !!run.flags[it.id]); el.textContent = run.flags[it.id] ? 'Marked' : 'Mark for review';
+  const dot = $app.querySelector(`.qgrid .qdot[data-q="${run.qi}"]`); if (dot) dot.classList.toggle('flag', !!run.flags[it.id]);
+}
+
+function goTo(qi) {
+  const b = run.session.blocks[run.bi];
+  if (qi < 0 || qi >= b.items.length) return;
+  leaveQuestion(); run.qi = qi; persistRun(); question();
 }
 
 function next() {
-  if (run.pick == null) return;
-  const b = run.session.blocks[run.bi], it = b.items[run.qi];
-  run.answers[it.id] = { pick: run.pick, ms: Date.now() - run.qStart };
-  if (run.qi < b.items.length - 1) { run.qi++; persistRun(); question(); } else endBlock(false);
+  const b = run.session.blocks[run.bi];
+  if (run.qi < b.items.length - 1) goTo(run.qi + 1); else review();
 }
+
+// The last stop before a section is handed in: what is blank, what is marked, and the clock still running.
+function review() {
+  leaveQuestion(); persistRun();
+  run.onReview = true;
+  const b = run.session.blocks[run.bi];
+  const left = (run.deadline - Date.now()) / 1000;
+  const blank = b.items.length - answeredIn(b), marked = b.items.filter((x) => run.flags[x.id]).length;
+  $app.innerHTML = `<main class="wrap session">
+    ${sessionBar(b, b.name, 'Review', left)}
+    <div class="track time"><div id="timebar" style="width:${Math.max(0, 100 - (100 * left) / b.seconds)}%"></div></div>
+    <section class="card"><h2>Check your answers</h2>
+      <p class="lead">${blank ? `${blank} ${blank === 1 ? 'question is' : 'questions are'} blank.` : 'Every question is answered.'}${marked ? ` ${marked} marked for review.` : ''}</p>
+      <p>${blank ? 'A blank is always wrong, so pick an answer for each one. ' : ''}The clock is still running. Use the time you have left: tap a number to go back to that question.</p>
+      ${qMap(b)}
+      <div class="navrow"><button class="ghost" id="back">Back to the last question</button><button class="primary" id="done">Finish this section</button></div>
+      <p class="fine">Once you finish, you cannot come back to these questions.</p></section>
+  </main>`;
+  window.scrollTo(0, 0);
+  $app.querySelectorAll('.qgrid .qdot').forEach((el) => el.addEventListener('click', () => { run.onReview = false; run.qi = +el.dataset.q; persistRun(); question(); }));
+  document.getElementById('back').addEventListener('click', () => { run.onReview = false; question(); });
+  document.getElementById('done').addEventListener('click', () => endBlock(false));
+}
+
+// ---------- leaving the page ----------
+// Switching tabs or apps, or clicking into another window, is timed and counted. The clock never stops.
+const AWAY_MIN_MS = 2000;
+const timedNow = () => !!run && Number.isFinite(run.deadline) && Date.now() < run.deadline;
+function awayStart() { if (!timedNow() || run.awayAt) return; run.awayAt = Date.now(); persistRun(); }
+function awayEnd() {
+  if (!run || !run.awayAt) return;
+  const ms = Date.now() - run.awayAt; run.awayAt = null;
+  if (ms >= AWAY_MIN_MS) { run.away.n++; run.away.ms += ms; }
+  persistRun();
+  if (ms >= AWAY_MIN_MS) awayNote(ms);
+}
+function awayNote(ms) {
+  const main = $app.querySelector('main.session'); if (!main) return;
+  const old = main.querySelector('.awaynote'); if (old) old.remove();
+  const el = document.createElement('p'); el.className = 'awaynote'; el.setAttribute('role', 'status');
+  el.textContent = `You left this page for ${clock(ms / 1000)}. The clock kept running. Times away this session: ${run.away.n}. This is saved with your result.`;
+  main.insertBefore(el, main.children[1] || null);
+}
+document.addEventListener('visibilitychange', () => (document.hidden ? awayStart() : awayEnd()));
+window.addEventListener('blur', awayStart);
+window.addEventListener('focus', awayEnd);
+window.addEventListener('pagehide', awayStart);
 
 function endBlock(timeUp) {
   stopTicker();
+  if (document.querySelector('.qcard')) leaveQuestion();
+  run.onReview = false; run.awayAt = null; run.flags = {};
   const b = run.session.blocks[run.bi];
   run.used += Math.min(b.seconds, (Date.now() - run.blockStarted) / 1000);
   if (run.bi < run.session.blocks.length - 1) {
@@ -400,6 +491,7 @@ function endBlock(timeUp) {
 
 function finish(timeUp) {
   const result = score(run.session, run.answers, run.used);
+  result.away = { n: run.away.n, seconds: Math.round(run.away.ms / 1000) };
   const id = run.session.seed;
   const summary = recordResult(state, result, id, seenKeysOf(run.session));
   // Signed in: save it to the account now. If that fails (offline), the next visit sends it.
@@ -415,7 +507,7 @@ function results(id, timeUp = false) {
   if (!r) return home();
   const rows = SECTIONS.filter((s) => r.bySection[s.id]).map((s) => { const b = r.bySection[s.id]; return `<div class="bar-row"><span>${s.name}</span><div class="bar"><div style="width:${pct(b.correct, b.n)}%"></div></div><b>${b.correct}/${b.n}</b></div>`; }).join('');
   const share = r.secondsUsed / r.secondsAllowed;
-  const paceNote = r.unanswered ? `Time ran out with ${r.unanswered} ${r.unanswered === 1 ? 'question' : 'questions'} left. On test day, guess before the clock ends: a blank is always wrong.`
+  const paceNote = r.unanswered ? `${r.unanswered} ${r.unanswered === 1 ? 'question was' : 'questions were'} left blank. On test day, fill in a guess for every question before the clock ends: a blank is always wrong.`
     : share < 0.6 && r.correct < r.n ? `You finished in ${clock(r.secondsUsed)} of ${clock(r.secondsAllowed)}. You had time to spare, so slow down a little and check each answer.`
     : `You used ${clock(r.secondsUsed)} of ${clock(r.secondsAllowed)}.`;
   const miss = r.misses.map((m) => {
@@ -427,7 +519,7 @@ function results(id, timeUp = false) {
       ${m.pick == null ? '<p class="fine">Not answered.</p>' : ''}<p class="why">${whyHtml(m)}</p></article>`;
   }).join('');
   $app.innerHTML = `<main class="wrap">
-    <section class="card hero"><p class="eyebrow">${timeUp ? 'Time is up' : 'Finished'}</p><h1 class="scoreline">${r.correct} <span>of ${r.n}</span></h1><p>${paceNote}</p>${rows}
+    <section class="card hero"><p class="eyebrow">${timeUp ? 'Time is up' : 'Finished'}</p><h1 class="scoreline">${r.correct} <span>of ${r.n}</span></h1><p>${paceNote}</p>${r.away && r.away.n ? `<p class="awayline">You left the page ${r.away.n} ${r.away.n === 1 ? 'time' : 'times'}, for ${clock(r.away.seconds)} in all. On test day there is only the booklet in front of you, so practise the same way.</p>` : ''}${rows}
       <button class="primary big" data-act="home">Done</button></section>
     ${coachBlock(state.sessions, { title: 'Your coaching' })}
     ${r.misses.length ? `<h3>Your misses (${r.misses.length})</h3>${miss}<button class="primary big" data-act="home">Done</button>` : '<p class="lead">No misses. Nothing to review.</p>'}
@@ -450,8 +542,8 @@ async function coachView() {
   const didToday = new Set(d.days.filter((x) => x.day === today && x.daily > 0).map((x) => x.id));
   const people = d.learners.map((l) => `<tr><td>${esc(l.nick)}</td><td>${didToday.has(l.id) ? '<span class="yes">done</span>' : '<span class="no">not yet</span>'}</td><td>${ago(l.lastSeen)}</td><td>${esc(l.testDate || '')}</td><td>${l.paid ? 'paid' : ''}</td></tr>`).join('');
   let lastDay = '';
-  const lines = d.days.map((x) => { const head = x.day !== lastDay ? `<tr class="day"><th colspan="4">${esc(x.day)}${x.day === today ? ' (today)' : ''}</th></tr>` : ''; lastDay = x.day;
-    return `${head}<tr><td>${esc(x.nick)}</td><td>${x.sessions} ${x.sessions === 1 ? 'session' : 'sessions'}</td><td>${x.correct}/${x.n} (${pct(x.correct, x.n)}%)</td><td>${x.minutes} min</td></tr>`; }).join('');
+  const lines = d.days.map((x) => { const head = x.day !== lastDay ? `<tr class="day"><th colspan="5">${esc(x.day)}${x.day === today ? ' (today)' : ''}</th></tr>` : ''; lastDay = x.day;
+    return `${head}<tr><td>${esc(x.nick)}</td><td>${x.sessions} ${x.sessions === 1 ? 'session' : 'sessions'}</td><td>${x.correct}/${x.n} (${pct(x.correct, x.n)}%)</td><td>${x.minutes} min</td><td>${x.away ? `<span class="no">left page ${x.away}× (${clock(x.awaySeconds || 0)})</span>` : ''}</td></tr>`; }).join('');
   $app.innerHTML = `<main class="wrap"><header class="top"><p class="brand">${esc(CONFIG.name)} <span>Coach view</span></p><button class="link" data-act="home">Home</button></header>
     <section class="card"><h3>Learners (${d.learners.length})</h3><div class="scroll"><table class="tbl"><thead><tr><th>Name</th><th>Today's session</th><th>Last seen</th><th>Test date</th><th></th></tr></thead><tbody>${people}</tbody></table></div>
       <p class="fine">Only people who have signed in appear here. Anyone practising without signing in is not counted.</p></section>
@@ -480,8 +572,10 @@ document.addEventListener('keydown', (e) => {
   const k = e.key.toLowerCase();
   const n = run.session.blocks[run.bi].items[run.qi].choices.length;
   const i = LETTERS.indexOf(k) >= 0 ? LETTERS.indexOf(k) : ['1', '2', '3', '4'].indexOf(k);
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
   if (i >= 0 && i < n) choose(i);
-  else if (k === 'enter' && run.pick != null) { e.preventDefault(); next(); }
+  else if (k === 'enter' || k === 'arrowright') { e.preventDefault(); next(); }
+  else if (k === 'arrowleft') { e.preventDefault(); goTo(run.qi - 1); }
 });
 
 boot();

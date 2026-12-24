@@ -25,7 +25,7 @@ export function save(state) {
 export function recordResult(state, result, sessionId, seenKeys) {
   const day = localDay();
   const summary = { id: sessionId, day, at: new Date().toISOString(), kind: result.kind, n: result.n, correct: result.correct, unanswered: result.unanswered,
-    secondsUsed: result.secondsUsed, secondsAllowed: result.secondsAllowed, bySection: result.bySection, byType: result.byType };
+    secondsUsed: result.secondsUsed, secondsAllowed: result.secondsAllowed, bySection: result.bySection, byType: result.byType, away: result.away || { n: 0, seconds: 0 } };
   state.sessions.push(summary);
   state.results.push({ id: sessionId, day, ...result });
   if (state.results.length > 20) state.results = state.results.slice(-20);
