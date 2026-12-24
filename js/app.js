@@ -3,7 +3,7 @@ import { CONFIG } from './config.js';
 import { load, save, blank, localDay, recordResult, hasAccess, mergeSessions } from './store.js';
 import { cloudOn, currentUser, signIn, signOut, rpc, firstName } from './cloud.js';
 import { coach, skillName, SKILLS } from './coach.js';
-import { buildSession, score, seenKeysOf, streak, SECTIONS, SECTION, TYPE_NAMES } from './engine.js';
+import { buildSession, score, seenKeysOf, streak, fixBatch, SECTIONS, SECTION, TYPE_NAMES } from './engine.js';
 
 const $app = document.getElementById('app');
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -32,7 +32,7 @@ let authNote = '';
 
 async function boot() {
   try {
-    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=8`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
+    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=9`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
     data = { verbal, language, reading, diag, forms: tests.forms || [] };
   } catch (e) {
     $app.innerHTML = '<main class="wrap"><h1>Something did not load</h1><p>Check your connection and refresh the page.</p></main>';
@@ -163,6 +163,7 @@ function home() {
 
   $app.innerHTML = `<main class="wrap" data-view="home">
     <header class="top"><p class="brand">${esc(CONFIG.name)} <span>HSPT practice</span></p><p class="count">${countdown}</p></header>
+    ${fixCard()}
     ${diagCard()}
     ${todayCard}
     ${testsCard(dg, access)}
@@ -284,6 +285,8 @@ function start(kind) {
   const isDiag = kind.startsWith('diag:');
   const dg = diagDone(), nDiag = SECTIONS.filter((x) => dg[x.id]).length;
   if (isDiag && dg[kind.slice(5)]) return home();
+  // A finished section's misses are fixed before another test section is started.
+  if ((isDiag || kind.startsWith('test:')) && fixPending().length) return fixStart(fixPending()[0].kind);
   if (kind === 'daily' && !nDiag) return home();
   if (kind.startsWith('sprint:') && !dg[kind.slice(7)]) return home();
   if (kind === 'full' && nDiag < SECTIONS.length) return home();
@@ -528,6 +531,119 @@ function results(id, timeUp = false) {
   bind();
 }
 
+// ---------- fix your misses ----------
+// After a test section: (1) each missed question again, ending on the right answer; (2) new questions on
+// each kind that was missed, until 4 of the last 5 are right. Untimed, with the reason shown after every answer.
+const FIX_NEED = 4, FIX_WINDOW = 5, FIX_CAP = 40;
+const fixMastered = (h) => h.length >= FIX_NEED && h.slice(-FIX_WINDOW).filter(Boolean).length >= FIX_NEED;
+function fixPending() {
+  const done = new Set(state.sessions.filter((x) => x.kind.startsWith('fix:')).map((x) => x.kind.slice(4))), got = new Set();
+  return state.sessions.filter((x) => (x.kind.startsWith('diag:') || x.kind.startsWith('test:')) && x.correct < x.n && !done.has(x.kind) && !got.has(x.kind) && got.add(x.kind));
+}
+const kindTitle = (kind) => { const p = kind.split(':'); return p[0] === 'diag' ? `Diagnostic: ${SECTION[p[1]].name}` : `${(data.forms.find((f) => f.id === p[1]) || {}).name || 'Practice test'}: ${SECTION[p[2]].name}`; };
+const fixSkillsOf = (sum) => Object.entries(sum.byType || {}).filter(([k, v]) => SKILLS[k] && v.correct < v.n).map(([k, v]) => ({ skill: k, missed: v.n - v.correct })).sort((a, b) => b.missed - a.missed);
+const fixMisses = (kind) => { const r = state.results.filter((x) => x.kind === kind).pop(); return (r && r.misses) || []; };
+
+function fixCard() {
+  const pend = fixPending();
+  if (!pend.length) return '';
+  const rows = pend.map((x) => { const f = (state.fix || {})[x.kind], sk = fixSkillsOf(x), left = f ? f.skills.filter((s) => !s.done).length : sk.length;
+    return `<li class="next"><span>${esc(kindTitle(x.kind))}<br><span class="fine">${x.n - x.correct} missed · ${f ? `${left} of ${f.skills.length} kinds of question still to fix` : `${sk.length} ${sk.length === 1 ? 'kind' : 'kinds'} of question`}</span></span>
+      <span><button class="link" data-act="fix" data-kind="${esc(x.kind)}">${f ? 'Keep going' : 'Start'}</button></span></li>`; }).join('');
+  return `<section class="card hero fix"><p class="eyebrow">Do this first</p><h2>Fix your misses</h2>
+    <p>See each question you missed again, then answer new ones of the same kind until you get ${FIX_NEED} of ${FIX_WINDOW} right. No clock. The next test section opens when these are done.</p>
+    <ul class="steps">${rows}</ul>
+    <button class="primary big" data-act="fix" data-kind="${esc(pend[0].kind)}">${(state.fix || {})[pend[0].kind] ? 'Keep going' : 'Fix my misses'}: ${esc(kindTitle(pend[0].kind))}</button></section>`;
+}
+
+function fixStart(kind) {
+  stopTicker();
+  const sum = fixPending().find((x) => x.kind === kind);
+  if (!sum) return home();
+  state.fix ||= {};
+  if (!state.fix[kind]) {
+    state.fix[kind] = { ms: 0, ack: 0, ackRight: 0, draw: 0, used: [], cur: null, queue: [],
+      skills: fixSkillsOf(sum).map((x) => ({ ...x, hist: [], n: 0, correct: 0, tipSeen: false, done: false })) };
+    save(state);
+  }
+  fixStep(kind);
+}
+
+function fixStep(kind) {
+  const f = state.fix[kind], misses = fixMisses(kind);
+  if (f.ack < misses.length) return fixQuestion(kind, misses[f.ack], { part: `Part 1 · missed question ${f.ack + 1} of ${misses.length}`, note: 'You missed this one. Try it again.',
+    record: (ok) => { f.ack++; if (ok) f.ackRight++; } });
+  const sk = f.skills.find((x) => !x.done);
+  if (!sk) return fixDone(kind);
+  if (!sk.tipSeen) return fixTip(kind, sk);
+  if (!f.cur) {
+    if (!f.queue.length) { f.queue = fixBatch(sk.skill, `${state.id}:fix:${kind}:${sk.skill}:${f.draw++}`, data, [...state.seen, ...f.used]); f.used.push(...new Set(f.queue.map((x) => x.key))); }
+    f.cur = f.queue.shift(); save(state);
+  }
+  const marks = sk.hist.slice(-FIX_WINDOW).map((x) => (x ? '<b class="ok">✓</b>' : '<b class="no">✗</b>')).join('') || '<span class="fine">none yet</span>';
+  fixQuestion(kind, f.cur, { part: `Part 2 · ${esc(skillName(sk.skill))}`, note: `Get ${FIX_NEED} of your last ${FIX_WINDOW} right to finish this kind. Last answers: ${marks}`,
+    record: (ok) => { sk.hist.push(ok ? 1 : 0); sk.n++; if (ok) sk.correct++; f.cur = null;
+      if (fixMastered(sk.hist)) sk.done = true; else if (sk.n >= FIX_CAP) { sk.done = true; sk.stuck = true; }
+      if (sk.done) f.queue = []; } });
+}
+
+function fixTip(kind, sk) {
+  const f = state.fix[kind], i = f.skills.indexOf(sk);
+  $app.innerHTML = `<main class="wrap narrow"><p class="eyebrow">Fix your misses · ${esc(kindTitle(kind))} · kind ${i + 1} of ${f.skills.length}</p><h1>${esc(skillName(sk.skill))}</h1>
+    <section class="card"><p class="lead">You missed ${sk.missed} of these.</p><p class="why">${esc(SKILLS[sk.skill].tip)}</p>
+      <p>Now new questions of this kind, one at a time. You will see why after each one. This kind is finished when you get ${FIX_NEED} of your last ${FIX_WINDOW} right.</p>
+      <div class="row"><button class="primary big" id="go">Start</button><button class="ghost" data-act="home">Save and stop</button></div></section></main>`;
+  document.getElementById('go').addEventListener('click', () => { sk.tipSeen = true; save(state); fixStep(kind); });
+  window.scrollTo(0, 0); bind();
+}
+
+// One untimed question. The first pick is what counts. After a wrong pick the right answer and the
+// reason are shown, and the right answer has to be tapped before the next question.
+function fixQuestion(kind, it, { part, note, record }) {
+  const passage = passageOf(it.passage), t0 = Date.now(), f = state.fix[kind];
+  let first = null;
+  $app.innerHTML = `<main class="wrap session">
+    <header class="sbar"><span class="sec">Fix your misses</span><span class="qn">${part}</span><button class="link" data-act="home">Save and stop</button></header>
+    <p class="fixnote">${note}</p>
+    ${passage ? `<article class="passage">${passage.title ? `<h4>${esc(passage.title)}</h4>` : ''}${passageBody(passage)}</article>` : ''}
+    <section class="qcard fixq"><div class="stemwrap">${stemHtml(it)}</div>
+      <div class="choices">${it.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="letter">${LETTERS[i]}</span><span>${choiceHtml(it, c)}</span></button>`).join('')}</div>
+      <div id="fb"></div><button class="primary big" id="next" hidden>Next</button></section></main>`;
+  window.scrollTo(0, 0); bind();
+  const btns = [...$app.querySelectorAll('.choice')], fb = document.getElementById('fb'), nextBtn = document.getElementById('next');
+  const open = () => { nextBtn.hidden = false; nextBtn.focus(); };
+  btns.forEach((el) => el.addEventListener('click', () => {
+    const i = +el.dataset.i;
+    if (first == null) {
+      first = i; const ok = i === it.answer;
+      f.ms += Math.min(Date.now() - t0, 600000); record(ok); save(state);
+      btns[it.answer].classList.add('right'); if (!ok) el.classList.add('wrong');
+      fb.innerHTML = `<p class="verdict ${ok ? 'ok' : 'no'}">${ok ? 'Correct.' : `Not this time. The answer is ${LETTERS[it.answer].toUpperCase()}.`}</p><p class="why">${whyHtml(it)}</p>${ok ? '' : '<p class="fine" id="tapmsg">Read why, then tap the correct answer to go on.</p>'}`;
+      if (ok) open();
+    } else if (i === it.answer && nextBtn.hidden) { const m = document.getElementById('tapmsg'); if (m) m.remove(); open(); }
+  }));
+  nextBtn.addEventListener('click', () => fixStep(kind));
+}
+
+function fixDone(kind) {
+  const f = state.fix[kind], sec = kind.split(':').pop();
+  const byType = {}; for (const x of f.skills) if (x.n) byType[x.skill] = { n: x.n, correct: x.correct, section: sec };
+  const n = f.ack + f.skills.reduce((t, x) => t + x.n, 0), correct = f.ackRight + f.skills.reduce((t, x) => t + x.correct, 0);
+  const secs = Math.max(1, Math.min(20000, Math.round(f.ms / 1000)));
+  const result = { kind: 'fix:' + kind, n: Math.max(1, n), correct: Math.min(correct, Math.max(1, n)), unanswered: 0, secondsUsed: secs, secondsAllowed: secs, bySection: {}, byType, misses: [], away: { n: 0, seconds: 0 } };
+  const summary = recordResult(state, result, `${state.id}:${localDay()}:fix:${kind}`, f.used);
+  if (state.owner && signedIn !== false) rpc('sq_log', { p_summaries: [summary] }).catch(() => {});
+  const rows = f.skills.map((x) => `<div class="bar-row wide"><span>${esc(skillName(x.skill))}</span><div class="bar"><div style="width:${pct(x.correct, x.n)}%"></div></div><b>${x.correct}/${x.n}</b>${x.stuck ? ' <em class="awayline">not there yet</em>' : ''}</div>`).join('');
+  const stuck = f.skills.filter((x) => x.stuck);
+  delete state.fix[kind]; save(state);
+  const more = fixPending();
+  $app.innerHTML = `<main class="wrap narrow"><section class="card hero done"><p class="eyebrow">Fixed</p><h1>${esc(kindTitle(kind))}</h1>
+    <p>${f.ack ? `Your missed questions again: ${f.ackRight} of ${f.ack} right on the second try. ` : ''}New questions by kind:</p>${rows}
+    ${stuck.length ? `<p class="awayline">${stuck.map((x) => esc(skillName(x.skill))).join(', ')}: ${FIX_CAP} questions without getting ${FIX_NEED} of ${FIX_WINDOW}. Ask for help with ${stuck.length === 1 ? 'this one' : 'these'} before you practise more.</p>` : ''}
+    ${more.length ? `<button class="primary big" data-act="fix" data-kind="${esc(more[0].kind)}">Next: ${esc(kindTitle(more[0].kind))}</button>` : '<button class="primary big" data-act="home">Done</button>'}</section></main>`;
+  window.scrollTo(0, 0); bind();
+}
+
 // ---------- coach view (only for an account marked as coach in the database) ----------
 async function coachView() {
   stopTicker();
@@ -559,6 +675,7 @@ function bind() {
     if (a === 'start') start(el.dataset.kind);
     else if (a === 'home') home();
     else if (a === 'review') results(el.dataset.id);
+    else if (a === 'fix') fixStart(el.dataset.kind);
     else if (a === 'settings') settings();
     else if (a === 'coach') coachPage();
     else if (a === 'coachview') coachView();
@@ -568,7 +685,7 @@ function bind() {
 }
 
 document.addEventListener('keydown', (e) => {
-  if (!run || !document.querySelector('.qcard')) return;
+  if (!run || !document.querySelector('.qcard') || document.querySelector('.fixq')) return;
   const k = e.key.toLowerCase();
   const n = run.session.blocks[run.bi].items[run.qi].choices.length;
   const i = LETTERS.indexOf(k) >= 0 ? LETTERS.indexOf(k) : ['1', '2', '3', '4'].indexOf(k);

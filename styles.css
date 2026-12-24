@@ -162,3 +162,13 @@ details.diag summary { cursor: pointer; }
 .legend .qdot:first-child { margin-left: 0; }
 .awaynote { margin: .6rem 0 0; padding: .6rem .8rem; border-radius: 10px; border: 1px solid var(--bad); background: color-mix(in srgb, var(--bad) 12%, transparent); font-size: .92rem; font-weight: 600; }
 .awayline { color: var(--bad); font-size: .92rem; }
+
+/* fix your misses */
+.hero.fix { border-color: var(--bad); }
+.fixnote { margin: .5rem 0 0; font-size: .92rem; color: var(--muted); }
+.fixnote b { margin-left: .2rem; } .fixnote b.ok, .verdict.ok { color: var(--good); } .fixnote b.no, .verdict.no { color: var(--bad); }
+.choice.right { border-color: var(--good); background: color-mix(in srgb, var(--good) 14%, transparent); }
+.choice.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 12%, transparent); }
+.verdict { font-weight: 800; margin: 1rem 0 .4rem; }
+#fb .why { margin-bottom: .8rem; }
+.fixq #next[hidden] { display: none; }

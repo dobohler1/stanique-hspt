@@ -116,6 +116,20 @@ function drillItems(skill, n, rng, data, seen, used) {
   return many(makers[skill]);
 }
 
+// A few fresh questions on one skill, for the fix-your-misses loop. Passage skills come as one
+// passage with its questions of that kind (or all of them, if it has none of that kind).
+export function fixBatch(skill, seed, data, seenKeys = []) {
+  const rng = makeRng(String(seed)), seen = new Set(seenKeys), used = new Set();
+  const isPassage = skill.startsWith('passage');
+  let items = drillItems(skill, isPassage ? 1 : 5, rng, data, seen, used);
+  if (isPassage) {
+    items = items.filter((x) => x.passage === items[0].passage);
+    const own = items.filter((x) => skillOf(x) === skill);
+    if (own.length) items = own;
+  }
+  return items.map((it, i) => ({ ...it, id: `${seed}#${i}`, key: it.key || sig(it) }));
+}
+
 const DAILY = { verbal: 8, quant: 6, reading: 8, math: 6, language: 6 };
 
 /**

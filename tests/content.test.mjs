@@ -274,3 +274,17 @@ test('a question that was visited but left blank counts as unanswered and wrong'
   assert.equal(r.correct, items.length - 3);
   assert.equal(r.misses.filter((m) => m.pick == null).length, 3);
 });
+
+test('fix-your-misses batches: fresh questions for every skill, on that skill', async () => {
+  const { fixBatch } = await import('../js/engine.js');
+  for (const skill of Object.keys(SKILLS)) {
+    const a = fixBatch(skill, 'fix-a', data, []);
+    assert.ok(a.length >= 1, skill);
+    for (const it of a) {
+      assert.ok(it.id && it.key && it.stem && it.choices.length >= 3 && it.answer >= 0 && it.answer < it.choices.length && it.explain, skill);
+      assert.equal(it.section, SKILLS[skill].section, skill);
+      if (['usage:punctuation', 'usage:capitalization', 'usage:usage', 'spelling', 'comparison', 'series'].includes(skill)) assert.ok(skillOf(it) === skill || skillOf(it) === 'usage:none', skill + ' got ' + skillOf(it));
+    }
+    if (!skill.startsWith('passage')) { const b = fixBatch(skill, 'fix-b', data, a.map((x) => x.key)); assert.ok(b.some((x) => !a.find((y) => y.key === x.key)), skill + ' repeats'); }
+  }
+});
