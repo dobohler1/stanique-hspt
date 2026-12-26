@@ -172,3 +172,7 @@ details.diag summary { cursor: pointer; }
 .verdict { font-weight: 800; margin: 1rem 0 .4rem; }
 #fb .why { margin-bottom: .8rem; }
 .fixq #next[hidden] { display: none; }
+
+/* today's plan */
+.hero.plan .steps li span:last-child { white-space: nowrap; }
+.hero.plan .steps li.next span:first-child::before { content: "→ "; color: var(--accent); }

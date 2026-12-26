@@ -32,7 +32,7 @@ let authNote = '';
 
 async function boot() {
   try {
-    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=9`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
+    const [verbal, language, reading, diag, tests] = await Promise.all(['verbal', 'language', 'reading', 'diagnostic', 'tests'].map((f) => fetch(`data/${f}.json?v=10`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); })));
     data = { verbal, language, reading, diag, forms: tests.forms || [] };
   } catch (e) {
     $app.innerHTML = '<main class="wrap"><h1>Something did not load</h1><p>Check your connection and refresh the page.</p></main>';
@@ -163,9 +163,9 @@ function home() {
 
   $app.innerHTML = `<main class="wrap" data-view="home">
     <header class="top"><p class="brand">${esc(CONFIG.name)} <span>HSPT practice</span></p><p class="count">${countdown}</p></header>
-    ${fixCard()}
+    ${planCard()}
+    ${last ? todayCard : ''}
     ${diagCard()}
-    ${todayCard}
     ${testsCard(dg, access)}
     ${open.length ? `<section class="streak"><div class="dots">${dots}</div><p>${st > 0 ? `<b>${st}</b> ${st === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</p></section>` : ''}
     ${state.owner && signedIn !== false ? '' : accountBlock()}
@@ -180,6 +180,47 @@ function home() {
   bind();
 }
 
+// ---------- today's plan ----------
+// One ordered list for the day, worked out from what is already done: fix-ups first, then the next test
+// sections (weakest sections first), then the daily session. The big button is always the next step.
+const PLAN_SECTIONS = ['language', 'quant', 'math', 'verbal', 'reading'], PLAN_FORMS = ['C', 'A', 'B'];
+function planPath() {
+  const dg = diagDone(), td = testsDone();
+  const diag = PLAN_SECTIONS.filter((x) => !dg[x]).map((x) => 'diag:' + x);
+  const tests = PLAN_FORMS.filter((f) => data.forms.some((x) => x.id === f)).flatMap((f) => PLAN_SECTIONS.map((x) => `test:${f}:${x}`)).filter((k) => !td[k]);
+  return [...diag, ...(hasAccess(state) ? tests : [])];
+}
+function planCard() {
+  const today = localDay(), d = daysTo(state.testDate);
+  const pend = fixPending(), path = planPath();
+  const isTest = (k) => k.startsWith('diag:') || k.startsWith('test:');
+  const doneToday = state.sessions.filter((x) => x.day === today);
+  const testsToday = doneToday.filter((x) => isTest(x.kind)), fixedToday = doneToday.filter((x) => x.kind.startsWith('fix:'));
+  const quota = Math.min(3, Math.max(1, Math.ceil(path.length / Math.max(1, d - 1))));
+  const upcoming = path.slice(0, Math.max(0, quota - testsToday.length));
+  const anyDiag = Object.keys(diagDone()).length > 0, dailyDone = doneToday.some((x) => x.kind === 'daily');
+  const mix = anyDiag ? dailyMix(SECTIONS.filter((x) => diagDone()[x.id])) : null;
+  const minsOf = (k) => SECTION[k.split(':').pop()].minutes;
+  const steps = [
+    ...fixedToday.map((x) => ({ done: true, label: 'Fix your misses · ' + kindTitle(x.kind.slice(4)), right: 'done' })),
+    ...testsToday.map((x) => ({ done: true, label: kindTitle(x.kind), right: `${x.correct} of ${x.n}` })),
+    ...pend.map((x) => ({ act: 'fix', kind: x.kind, label: 'Fix your misses · ' + kindTitle(x.kind), right: `${x.n - x.correct} missed · no clock` })),
+    ...upcoming.map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
+    ...(mix ? [dailyDone ? { done: true, label: "Today's session", right: 'done' } : { act: 'start', kind: 'daily', label: "Today's session", right: `${mins(mix.seconds)}` }] : []),
+  ];
+  const next = steps.find((x) => !x.done);
+  const rows = steps.map((x) => `<li class="${x.done ? 'did' : x === next ? 'next' : ''}"><span>${x.done ? '✓ ' : ''}${esc(x.label)}</span><span>${esc(x.right)}</span></li>`).join('');
+  const dateLine = new Date(today + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
+  const pace = path.length && d > 1 ? `${path.length} test ${path.length === 1 ? 'section' : 'sections'} left and ${d} days to your test. ${quota} a day gets them done in time.` : '';
+  return `<section class="card hero plan${next ? '' : ' done'}"><p class="eyebrow">Today's plan · ${esc(dateLine)}</p>
+    <h2>${next ? (steps.some((x) => x.done) ? 'Next up' : 'Do these today, in order') : 'Done for today'}</h2>
+    <ul class="steps">${rows}</ul>
+    ${next ? `<button class="primary big" data-act="${next.act}" data-kind="${esc(next.kind)}">Start: ${esc(next.label)}</button>
+      ${next.act === 'start' && next.kind !== 'daily' ? '<p class="fine">Timed like the real test. Take a 10-minute break between timed sections.</p>' : ''}`
+      : `<p>Good work, ${esc(state.nick)}. ${path.length ? 'Come back tomorrow for the next sections.' : 'Every test section is done.'}</p>`}
+    ${pace ? `<p class="fine">${pace}</p>` : ''}</section>`;
+}
+
 // The diagnostic: one full-length test, taken a section at a time. First thing on the page until it is finished.
 function diagCard() {
   const done = diagDone(), k = SECTIONS.filter((x) => done[x.id]).length;
@@ -190,11 +231,10 @@ function diagCard() {
     const c = SECTIONS.reduce((t, x) => t + done[x.id].correct, 0), n = SECTIONS.reduce((t, x) => t + done[x.id].n, 0);
     return `<details class="card diag"><summary><b>Diagnostic complete:</b> ${c} of ${n}</summary><ul class="steps">${rows}</ul><p class="fine">This is a raw score. It cannot be turned into an HSPT percentile.</p></details>`;
   }
-  return `<section class="card hero diag"><p class="eyebrow">${k ? `Diagnostic · ${k} of 5 sections done` : 'Start here'}</p>
-    <h2>${k ? 'Keep going with your diagnostic' : 'Take the diagnostic'}</h2>
+  return `<section class="card diag"><p class="eyebrow">${k ? `Diagnostic · ${k} of 5 sections done` : 'Diagnostic'}</p>
+    <h3>${k ? 'Your diagnostic so far' : 'The diagnostic'}</h3>
     <p>A full-length practice test in five timed sections. Take the sections in any order, one at a time or several in a row. Each one you finish opens practice and coaching for that section.</p>
-    <ul class="steps">${rows}</ul>
-    <button class="primary big" data-act="start" data-kind="diag:${next.id}">${k ? 'Next' : 'Start'}: ${next.name} · ${next.minutes} min</button></section>`;
+    <ul class="steps">${rows}</ul></section>`;
 }
 
 // What the daily session holds while only some sections are diagnosed (mirrors the engine's mix).
