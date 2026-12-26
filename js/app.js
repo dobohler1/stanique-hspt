@@ -225,8 +225,9 @@ function planCard() {
 function diagCard() {
   const done = diagDone(), k = SECTIONS.filter((x) => done[x.id]).length;
   const next = SECTIONS.find((x) => !done[x.id]);
+  const held = fixPending();
   const rows = SECTIONS.map((x) => { const r = done[x.id];
-    return `<li class="${r ? 'did' : x === next ? 'next' : ''}"><span>${x.name}</span><span>${r ? `${r.correct} of ${r.n}` : `${x.n} questions · ${x.minutes} min <button class="link" data-act="start" data-kind="diag:${x.id}">Start</button>`}</span></li>`; }).join('');
+    return `<li class="${r ? 'did' : x === next ? 'next' : ''}"><span>${x.name}</span><span>${r ? `${r.correct} of ${r.n}` : `${x.n} questions · ${x.minutes} min ${held.length ? '· after Fix your misses' : `<button class="link" data-act="start" data-kind="diag:${x.id}">Start</button>`}`}</span></li>`; }).join('');
   if (!next) {
     const c = SECTIONS.reduce((t, x) => t + done[x.id].correct, 0), n = SECTIONS.reduce((t, x) => t + done[x.id].n, 0);
     return `<details class="card diag"><summary><b>Diagnostic complete:</b> ${c} of ${n}</summary><ul class="steps">${rows}</ul><p class="fine">This is a raw score. It cannot be turned into an HSPT percentile.</p></details>`;
@@ -234,7 +235,8 @@ function diagCard() {
   return `<section class="card diag"><p class="eyebrow">${k ? `Diagnostic · ${k} of 5 sections done` : 'Diagnostic'}</p>
     <h3>${k ? 'Your diagnostic so far' : 'The diagnostic'}</h3>
     <p>A full-length practice test in five timed sections. Take the sections in any order, one at a time or several in a row. Each one you finish opens practice and coaching for that section.</p>
-    <ul class="steps">${rows}</ul></section>`;
+    <ul class="steps">${rows}</ul>
+    ${held.length ? `<p class="fixnote">The next section opens after you fix your misses in ${held.map((x) => kindTitle(x.kind)).join(' and ')}. <button class="link" data-act="fix" data-kind="${held[0].kind}">Fix your misses</button></p>` : ''}</section>`;
 }
 
 // What the daily session holds while only some sections are diagnosed (mirrors the engine's mix).
@@ -248,11 +250,11 @@ function dailyOnly() { const dg = diagDone(), open = SECTIONS.filter((x) => dg[x
 // The fixed practice tests, a section at a time. A section opens once its diagnostic section is done.
 function testsCard(dg, access) {
   if (!data.forms.length || !SECTIONS.some((x) => dg[x.id])) return '';
-  const done = testsDone();
+  const done = testsDone(), heldT = fixPending().length > 0;
   const forms = data.forms.map((f) => {
     const got = SECTIONS.filter((x) => done[`test:${f.id}:${x.id}`]);
     const rows = SECTIONS.map((x) => { const r = done[`test:${f.id}:${x.id}`];
-      const right = r ? `${r.correct} of ${r.n}` : dg[x.id] ? `${x.n} questions · ${x.minutes} min <button class="link" data-act="start" data-kind="test:${f.id}:${x.id}">Start${access ? '' : ' 🔒'}</button>` : 'after its diagnostic';
+      const right = r ? `${r.correct} of ${r.n}` : !dg[x.id] ? 'after its diagnostic' : heldT ? `${x.n} questions · ${x.minutes} min · after Fix your misses` : `${x.n} questions · ${x.minutes} min <button class="link" data-act="start" data-kind="test:${f.id}:${x.id}">Start${access ? '' : ' 🔒'}</button>`;
       return `<li class="${r ? 'did' : ''}"><span>${x.name}</span><span>${right}</span></li>`; }).join('');
     const sum = got.length === SECTIONS.length ? `${got.reduce((t, x) => t + done[`test:${f.id}:${x.id}`].correct, 0)} of ${got.reduce((t, x) => t + done[`test:${f.id}:${x.id}`].n, 0)}` : got.length ? `${got.length} of 5 sections done` : '298 questions · 2 hours 21 minutes';
     return `<details class="ptest"${got.length && got.length < SECTIONS.length ? ' open' : ''}><summary><b>${esc(f.name)}</b> <span>${sum}</span></summary><ul class="steps">${rows}</ul></details>`; }).join('');
