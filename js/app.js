@@ -181,7 +181,7 @@ function home() {
 }
 
 // ---------- today's plan ----------
-// One ordered list for the day, worked out from what is already done: fix-ups first, then the next test
+// One ordered list for the day, worked out from what is already done: diagnostic sections first, then fix-ups, then practice-test
 // sections (weakest sections first), then the daily session. The big button is always the next step.
 const PLAN_SECTIONS = ['language', 'quant', 'math', 'verbal', 'reading'], PLAN_FORMS = ['C', 'A', 'B'];
 function planPath() {
@@ -204,8 +204,9 @@ function planCard() {
   const steps = [
     ...fixedToday.map((x) => ({ done: true, label: 'Fix your misses · ' + kindTitle(x.kind.slice(4)), right: 'done' })),
     ...testsToday.map((x) => ({ done: true, label: kindTitle(x.kind), right: `${x.correct} of ${x.n}` })),
+    ...upcoming.filter((k) => k.startsWith('diag:')).map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
     ...pend.map((x) => ({ act: 'fix', kind: x.kind, label: 'Fix your misses · ' + kindTitle(x.kind), right: `${x.n - x.correct} missed · no clock` })),
-    ...upcoming.map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
+    ...upcoming.filter((k) => !k.startsWith('diag:')).map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
     ...(mix ? [dailyDone ? { done: true, label: "Today's session", right: 'done' } : { act: 'start', kind: 'daily', label: "Today's session", right: `${mins(mix.seconds)}` }] : []),
   ];
   const next = steps.find((x) => !x.done);
@@ -225,7 +226,7 @@ function planCard() {
 function diagCard() {
   const done = diagDone(), k = SECTIONS.filter((x) => done[x.id]).length;
   const next = SECTIONS.find((x) => !done[x.id]);
-  const held = fixPending();
+  const held = [];   // diagnostic sections are never held back; only practice tests wait for fix-ups
   const rows = SECTIONS.map((x) => { const r = done[x.id];
     return `<li class="${r ? 'did' : x === next ? 'next' : ''}"><span>${x.name}</span><span>${r ? `${r.correct} of ${r.n}` : `${x.n} questions · ${x.minutes} min ${held.length ? '· after Fix your misses' : `<button class="link" data-act="start" data-kind="diag:${x.id}">Start</button>`}`}</span></li>`; }).join('');
   if (!next) {
@@ -327,8 +328,8 @@ function start(kind) {
   const isDiag = kind.startsWith('diag:');
   const dg = diagDone(), nDiag = SECTIONS.filter((x) => dg[x.id]).length;
   if (isDiag && dg[kind.slice(5)]) return home();
-  // A finished section's misses are fixed before another test section is started.
-  if ((isDiag || kind.startsWith('test:')) && fixPending().length) return fixStart(fixPending()[0].kind);
+  // Misses are fixed before a practice-test section is started. The diagnostic itself is never held back.
+  if (kind.startsWith('test:') && fixPending().length) return fixStart(fixPending()[0].kind);
   if (kind === 'daily' && !nDiag) return home();
   if (kind.startsWith('sprint:') && !dg[kind.slice(7)]) return home();
   if (kind === 'full' && nDiag < SECTIONS.length) return home();
