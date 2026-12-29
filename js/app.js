@@ -197,7 +197,9 @@ function planCard() {
   const isTest = (k) => k.startsWith('diag:') || k.startsWith('test:');
   const doneToday = state.sessions.filter((x) => x.day === today);
   const testsToday = doneToday.filter((x) => isTest(x.kind)), fixedToday = doneToday.filter((x) => x.kind.startsWith('fix:'));
-  const quota = 3;   // timed sections a day
+  const quota = 2, SETS = 3;   // timed sections a day, then practice sets on the weakest kinds of question
+  const drilledToday = doneToday.filter((x) => x.kind.startsWith('drill:'));
+  const weak = coach(state.sessions, { top: 8 }).focus.filter((f) => !drilledToday.some((x) => x.kind === 'drill:' + f.skill)).slice(0, Math.max(0, SETS - drilledToday.length));
   const upcoming = path.slice(0, Math.max(0, quota - testsToday.length));
   const anyDiag = Object.keys(diagDone()).length > 0, dailyDone = doneToday.some((x) => x.kind === 'daily');
   const mix = anyDiag ? dailyMix(SECTIONS.filter((x) => diagDone()[x.id])) : null;
@@ -207,6 +209,8 @@ function planCard() {
     ...testsToday.map((x) => ({ done: true, label: kindTitle(x.kind), right: `${x.correct} of ${x.n}` })),
     ...upcoming.filter((k) => k.startsWith('diag:')).map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
     ...upcoming.filter((k) => !k.startsWith('diag:')).map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
+    ...drilledToday.map((x) => ({ done: true, label: 'Practice: ' + skillName(x.kind.slice(6)), right: `${x.correct} of ${x.n}` })),
+    ...weak.map((f) => ({ act: 'start', kind: 'drill:' + f.skill, label: 'Practice: ' + f.name, right: '10 questions · weakest kinds' })),
     ...(mix ? [dailyDone ? { done: true, label: "Today's session", right: 'done' } : { act: 'start', kind: 'daily', label: "Today's session", right: `${mins(mix.seconds)}` }] : []),
   ];
   const next = steps.find((x) => !x.done);
@@ -217,7 +221,7 @@ function planCard() {
     <h2>${next ? (steps.some((x) => x.done) ? 'Next up' : 'Do these today, in order') : 'Done for today'}</h2>
     <ul class="steps">${rows}</ul>
     ${next ? `<button class="primary big" data-act="${next.act}" data-kind="${esc(next.kind)}">Start: ${esc(next.label)}</button>
-      ${next.act === 'start' && next.kind !== 'daily' ? '<p class="fine">Timed like the real test. Take a 10-minute break between timed sections.</p>' : ''}`
+      ${next.act === 'start' && isTest(next.kind) ? '<p class="fine">Timed like the real test. When it ends, read every miss and its reason before the next step, and take a 10-minute break between timed sections.</p>' : ''}`
       : `<p>Good work, ${esc(state.nick)}. ${path.length ? 'Come back tomorrow for the next sections.' : 'Every test section is done.'}</p>`}
     ${pace ? `<p class="fine">${pace}</p>` : ''}</section>`;
 }
