@@ -167,6 +167,7 @@ function home() {
     ${last ? todayCard : ''}
     ${diagCard()}
     ${testsCard(dg, access)}
+    ${fixCard()}
     ${open.length ? `<section class="streak"><div class="dots">${dots}</div><p>${st > 0 ? `<b>${st}</b> ${st === 1 ? 'day' : 'days'} in a row` : 'Start a streak today'}</p></section>` : ''}
     ${state.owner && signedIn !== false ? '' : accountBlock()}
     ${progressBlock()}
@@ -196,7 +197,7 @@ function planCard() {
   const isTest = (k) => k.startsWith('diag:') || k.startsWith('test:');
   const doneToday = state.sessions.filter((x) => x.day === today);
   const testsToday = doneToday.filter((x) => isTest(x.kind)), fixedToday = doneToday.filter((x) => x.kind.startsWith('fix:'));
-  const quota = Math.min(3, Math.max(1, Math.ceil(path.length / Math.max(1, d - 1))));
+  const quota = 3;   // timed sections a day
   const upcoming = path.slice(0, Math.max(0, quota - testsToday.length));
   const anyDiag = Object.keys(diagDone()).length > 0, dailyDone = doneToday.some((x) => x.kind === 'daily');
   const mix = anyDiag ? dailyMix(SECTIONS.filter((x) => diagDone()[x.id])) : null;
@@ -205,7 +206,6 @@ function planCard() {
     ...fixedToday.map((x) => ({ done: true, label: 'Fix your misses · ' + kindTitle(x.kind.slice(4)), right: 'done' })),
     ...testsToday.map((x) => ({ done: true, label: kindTitle(x.kind), right: `${x.correct} of ${x.n}` })),
     ...upcoming.filter((k) => k.startsWith('diag:')).map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
-    ...pend.map((x) => ({ act: 'fix', kind: x.kind, label: 'Fix your misses · ' + kindTitle(x.kind), right: `${x.n - x.correct} missed · no clock` })),
     ...upcoming.filter((k) => !k.startsWith('diag:')).map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
     ...(mix ? [dailyDone ? { done: true, label: "Today's session", right: 'done' } : { act: 'start', kind: 'daily', label: "Today's session", right: `${mins(mix.seconds)}` }] : []),
   ];
@@ -251,7 +251,7 @@ function dailyOnly() { const dg = diagDone(), open = SECTIONS.filter((x) => dg[x
 // The fixed practice tests, a section at a time. A section opens once its diagnostic section is done.
 function testsCard(dg, access) {
   if (!data.forms.length || !SECTIONS.some((x) => dg[x.id])) return '';
-  const done = testsDone(), heldT = fixPending().length > 0;
+  const done = testsDone(), heldT = false;   // fix-ups are optional and never hold a test back
   const forms = data.forms.map((f) => {
     const got = SECTIONS.filter((x) => done[`test:${f.id}:${x.id}`]);
     const rows = SECTIONS.map((x) => { const r = done[`test:${f.id}:${x.id}`];
@@ -329,7 +329,6 @@ function start(kind) {
   const dg = diagDone(), nDiag = SECTIONS.filter((x) => dg[x.id]).length;
   if (isDiag && dg[kind.slice(5)]) return home();
   // Misses are fixed before a practice-test section is started. The diagnostic itself is never held back.
-  if (kind.startsWith('test:') && fixPending().length) return fixStart(fixPending()[0].kind);
   if (kind === 'daily' && !nDiag) return home();
   if (kind.startsWith('sprint:') && !dg[kind.slice(7)]) return home();
   if (kind === 'full' && nDiag < SECTIONS.length) return home();
@@ -593,10 +592,9 @@ function fixCard() {
   const rows = pend.map((x) => { const f = (state.fix || {})[x.kind], sk = fixSkillsOf(x), left = f ? f.skills.filter((s) => !s.done).length : sk.length;
     return `<li class="next"><span>${esc(kindTitle(x.kind))}<br><span class="fine">${x.n - x.correct} missed · ${f ? `${left} of ${f.skills.length} kinds of question still to fix` : `${sk.length} ${sk.length === 1 ? 'kind' : 'kinds'} of question`}</span></span>
       <span><button class="link" data-act="fix" data-kind="${esc(x.kind)}">${f ? 'Keep going' : 'Start'}</button></span></li>`; }).join('');
-  return `<section class="card hero fix"><p class="eyebrow">Do this first</p><h2>Fix your misses</h2>
-    <p>See each question you missed again, then answer new ones of the same kind until you get ${FIX_NEED} of ${FIX_WINDOW} right. No clock. The next test section opens when these are done.</p>
-    <ul class="steps">${rows}</ul>
-    <button class="primary big" data-act="fix" data-kind="${esc(pend[0].kind)}">${(state.fix || {})[pend[0].kind] ? 'Keep going' : 'Fix my misses'}: ${esc(kindTitle(pend[0].kind))}</button></section>`;
+  return `<section class="card"><p class="eyebrow">Optional</p><h3>Fix your misses</h3>
+    <p>See each question you missed again, then answer new ones of the same kind until you get ${FIX_NEED} of ${FIX_WINDOW} right. No clock.</p>
+    <ul class="steps">${rows}</ul></section>`;
 }
 
 function fixStart(kind) {
