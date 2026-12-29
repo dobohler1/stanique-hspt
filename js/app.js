@@ -211,7 +211,6 @@ function planCard() {
     ...upcoming.filter((k) => !k.startsWith('diag:')).map((k) => ({ act: 'start', kind: k, label: kindTitle(k), right: `${minsOf(k)} min, timed` })),
     ...drilledToday.map((x) => ({ done: true, label: 'Practice: ' + skillName(x.kind.slice(6)), right: `${x.correct} of ${x.n}` })),
     ...weak.map((f) => ({ act: 'start', kind: 'drill:' + f.skill, label: 'Practice: ' + f.name, right: '10 questions · weakest kinds' })),
-    ...(mix ? [dailyDone ? { done: true, label: "Today's session", right: 'done' } : { act: 'start', kind: 'daily', label: "Today's session", right: `${mins(mix.seconds)}` }] : []),
   ];
   const next = steps.find((x) => !x.done);
   const rows = steps.map((x) => `<li class="${x.done ? 'did' : x === next ? 'next' : ''}"><span>${x.done ? '✓ ' : ''}${esc(x.label)}</span><span>${esc(x.right)}</span></li>`).join('');
@@ -223,7 +222,8 @@ function planCard() {
     ${next ? `<button class="primary big" data-act="${next.act}" data-kind="${esc(next.kind)}">Start: ${esc(next.label)}</button>
       ${next.act === 'start' && isTest(next.kind) ? '<p class="fine">Timed like the real test. When it ends, read every miss and its reason before the next step, and take a 10-minute break between timed sections.</p>' : ''}`
       : `<p>Good work, ${esc(state.nick)}. ${path.length ? 'Come back tomorrow for the next sections.' : 'Every test section is done.'}</p>`}
-    ${pace ? `<p class="fine">${pace}</p>` : ''}</section>`;
+    ${pace ? `<p class="fine">${pace}</p>` : ''}
+    ${mix && !dailyDone ? `<p class="fine">Optional: <button class="link" data-act="start" data-kind="daily">Today's session</button> · ${mins(mix.seconds)}, a mix of everything.</p>` : ''}</section>`;
 }
 
 // The diagnostic: one full-length test, taken a section at a time. First thing on the page until it is finished.
